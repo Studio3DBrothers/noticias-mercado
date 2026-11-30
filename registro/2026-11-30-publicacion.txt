@@ -3,3 +3,5 @@
 07:04 verificación opción 2: fecha (lunes 30/11, datos al cierre del viernes 27/11), leyenda y 'Fuentes:' presentes OK
 07:04 borrada hoja-2026-11-21.png (más de 7 días)
 07:04 copiadas hoja-2026-11-30.png, hoja.png y noticias.json (+hoja, hojaFecha); JSON validado OK (urls https, sin fechas en valores)
+07:04 push OK c292bf4 (verificado en origin/main con hoja-2026-11-30.png); aviso enviado
+07:04 análisis: sin análisis propuestos (no existe analisis/propuestos/2026-11-30/)
