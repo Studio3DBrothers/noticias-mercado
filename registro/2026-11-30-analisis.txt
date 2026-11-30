@@ -1,0 +1,5 @@
+07:36 corrida programada CONTROL (FECHA 2026-11-30)
+07:36 repo: ya clonado; git fetch + checkout de origin/main (257792f): OK (add_repo no está disponible)
+07:37 punto 0: propuestos de los últimos 4 días: ninguno (último 2026-11-24, ya en indice.json); no hay pendientes para publicar.
+07:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 27/11: BBD 6-K 27/11 (ya revisado el 27/11, no es balance). Sin balances trimestrales nuevos.
+07:38 no hay informes para armar en este turno. Fin de la corrida CONTROL.
