@@ -3,3 +3,8 @@
 07:37 punto 0: propuestos de los últimos 4 días: ninguno (último 2026-11-24, ya en indice.json); no hay pendientes para publicar.
 07:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 27/11: BBD 6-K 27/11 (ya revisado el 27/11, no es balance). Sin balances trimestrales nuevos.
 07:38 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+13:08 corrida programada PRE (FECHA 2026-11-30)
+13:08 repo: ya clonado; git fetch + checkout de origin/main (0c79236): OK (add_repo no está disponible)
+13:09 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
+13:10 SEC submissions (49 empresas, User-Agent autorizado) desde el 27/11: YPF 6-K 30/11 12:55 UTC (hecho relevante: FID del proyecto Argentina LNG, no es balance); BBD 6-K 27/11 (ya revisado). Sin balances trimestrales nuevos.
+13:10 no hay informes para armar en este turno. Fin de la corrida PRE.
