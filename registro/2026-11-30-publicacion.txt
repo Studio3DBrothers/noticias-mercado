@@ -1,0 +1,5 @@
+07:04 repo ya clonado en el entorno (HEAD ab98de3 'Propuestas del 30/11'); add_repo no disponible/necesario
+07:04 elección leída: opción 2, 2026-11-30T04:15:47Z (antes de 05:00Z) -> elegida por Adrián
+07:04 verificación opción 2: fecha (lunes 30/11, datos al cierre del viernes 27/11), leyenda y 'Fuentes:' presentes OK
+07:04 borrada hoja-2026-11-21.png (más de 7 días)
+07:04 copiadas hoja-2026-11-30.png, hoja.png y noticias.json (+hoja, hojaFecha); JSON validado OK (urls https, sin fechas en valores)
