@@ -18,3 +18,8 @@
 19:37 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
 19:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 27/11: WMT 10-Q 30/11 21:08 UTC (3T FY27, ya publicado como WMT-3T-FY27 con el 8-K del 19/11); YPF 6-K 30/11 y BBD 6-K 27/11 (ya revisados, no son balances). Sin balances trimestrales nuevos.
 19:38 no hay informes para armar en este turno. Fin de la corrida POST.
+21:31 corrida programada CONTROL (FECHA 2026-11-30)
+21:31 repo: ya clonado; git fetch + checkout de origin/main (73edadf): OK (add_repo no está disponible)
+21:31 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
+21:31 SEC submissions (49 empresas, User-Agent autorizado) desde el 27/11: solo WMT 10-Q 30/11 (ya publicado WMT-3T-FY27), YPF 6-K 30/11 y BBD 6-K 27/11 (ya revisados, no son balances). Sin balances trimestrales nuevos.
+21:31 no hay informes para armar en este turno. Fin de la corrida CONTROL.
