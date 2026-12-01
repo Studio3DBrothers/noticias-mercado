@@ -1,0 +1,334 @@
+{
+  "formato": "noticias-mercado/1",
+  "generado": "2026-12-01T05:45:38-03:00",
+  "titular": {
+    "titulo": "Wall Street cierra noviembre con rebote tecnológico: el Nasdaq sube 1,45% y Anthropic 15,9%; el Merval gana 2,2% y el Ibovespa 1%",
+    "bajada": "Las tecnológicas recortaron las pérdidas del mes y el S&P 500 sumó 0,65%. En Buenos Aires los ADR subieron hasta 9,5%, aunque el riesgo país volvió a 993 puntos. En San Pablo el índice cerró noviembre con un alza de 6,2%."
+  },
+  "noticias": [
+    {
+      "id": "wall-street",
+      "seccion": "eeuu",
+      "tickers": [],
+      "balance": false,
+      "titulo": "Wall Street termina noviembre en alza, con el Nasdaq al frente por Broadcom y Micron",
+      "resumen": "Las tecnológicas encabezaron el rebote del último día del mes; los rendimientos de los bonos del Tesoro quedaron mixtos y el petróleo osciló.",
+      "fuente": "La Nación (AP)",
+      "fecha": "2026-11-30",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-11302026-nid30112026/",
+      "cifras": [
+        {
+          "nombre": "S&P 500",
+          "valor": "7.344,73",
+          "variacion": "▲ 0,65%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "Dow Jones",
+          "valor": "50.823,73",
+          "variacion": "▲ 0,10%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "Nasdaq",
+          "valor": "24.479,21",
+          "variacion": "▲ 1,45%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "Russell 2000",
+          "valor": "2.751,26",
+          "variacion": "▲ 0,03%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        }
+      ],
+      "fuertes": [],
+      "debiles": []
+    },
+    {
+      "id": "anthropic",
+      "seccion": "cartera",
+      "tickers": [
+        "ANT"
+      ],
+      "balance": false,
+      "titulo": "Anthropic sube 15,9% y supera por primera vez los US$ 100 desde su salida a la bolsa",
+      "resumen": "Tercera suba seguida: la acción había tocado US$ 73,85 la semana pasada, por debajo del precio de colocación de US$ 83, y el lunes cerró en su máximo desde el debut.",
+      "fuente": "Yahoo Finance",
+      "fecha": "2026-11-30",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-above-100-share-222925563.html",
+      "cifras": [
+        {
+          "nombre": "ANT",
+          "valor": "US$ 106,45",
+          "variacion": "▲ 15,9%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        }
+      ],
+      "fuertes": [],
+      "debiles": []
+    },
+    {
+      "id": "merval-adr",
+      "seccion": "argentina",
+      "tickers": [
+        "COME",
+        "TRAN",
+        "EDN",
+        "BMA",
+        "SUPV",
+        "GGAL",
+        "YPFD"
+      ],
+      "balance": false,
+      "titulo": "Merval: sube 2,2% y los ADR ganan hasta 9,5%, pero el riesgo país vuelve a 993 puntos",
+      "resumen": "Comercial del Plata lideró en la bolsa porteña y Edenor en Nueva York. Los bonos en dólares bajaron y el riesgo país terminó noviembre con un alza de 25%.",
+      "fuente": "Infobae",
+      "fecha": "2026-11-30",
+      "url": "https://www.infobae.com/economia/2026/11/30/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-subieron-las-acciones-argentinas-en-wall-street/",
+      "cifras": [
+        {
+          "nombre": "Merval",
+          "valor": "85.708",
+          "variacion": "▲ 2,2%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "Riesgo país",
+          "valor": "993 pb",
+          "variacion": "▲ 3,4%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "EDN (ADR)",
+          "valor": "",
+          "variacion": "▲ 9,52%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "BMA (ADR)",
+          "valor": "",
+          "variacion": "▲ 5,17%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "SUPV (ADR)",
+          "valor": "",
+          "variacion": "▲ 4,78%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "GGAL (ADR)",
+          "valor": "",
+          "variacion": "▲ 3,99%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "YPF (ADR)",
+          "valor": "",
+          "variacion": "▲ 3,96%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "COME",
+          "valor": "",
+          "variacion": "▲ 20,17%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        }
+      ],
+      "fuertes": [],
+      "debiles": []
+    },
+    {
+      "id": "dolar",
+      "seccion": "argentina",
+      "tickers": [],
+      "balance": false,
+      "titulo": "Dólar: el mayorista cierra noviembre en $ 1.610 y el BCRA compra US$ 112 M",
+      "resumen": "El mayorista marcó un nuevo máximo nominal y subió casi 5% en el mes; el blue bajó $ 15 y las reservas cerraron en US$ 47.436 M.",
+      "fuente": "Ámbito",
+      "fecha": "2026-11-30",
+      "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-lunes-30-noviembre-n6350905",
+      "cifras": [
+        {
+          "nombre": "Mayorista",
+          "valor": "$ 1.610",
+          "variacion": "▲ $ 5",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "Oficial BNA (venta)",
+          "valor": "$ 1.630",
+          "variacion": "▲ $ 5",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "MEP",
+          "valor": "$ 1.657,89",
+          "variacion": "",
+          "dir": "flat",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "CCL",
+          "valor": "$ 1.748,68",
+          "variacion": "▼ 0,57%",
+          "dir": "down",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "Blue (venta)",
+          "valor": "$ 1.680",
+          "variacion": "▼ $ 15",
+          "dir": "down",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "Reservas BCRA",
+          "valor": "US$ 47.436 M",
+          "variacion": "",
+          "dir": "flat",
+          "cuando": "30/11"
+        },
+        {
+          "nombre": "Compras BCRA",
+          "valor": "US$ 112 M",
+          "variacion": "",
+          "dir": "flat",
+          "cuando": "30/11"
+        }
+      ],
+      "fuertes": [],
+      "debiles": []
+    },
+    {
+      "id": "brasil",
+      "seccion": "brasil",
+      "tickers": [],
+      "balance": false,
+      "titulo": "Ibovespa: sube 1% y cierra noviembre con 6,2% de ganancia, aunque el dólar avanza a R$ 5,57",
+      "resumen": "Magazine Luiza saltó 14,8%. El Focus elevó la inflación esperada para 2026 a 5,17% y el Banco Central vendió dólares sin frenar la suba.",
+      "fuente": "Exame",
+      "fecha": "2026-11-30",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-30-11-2026/",
+      "cifras": [
+        {
+          "nombre": "Ibovespa",
+          "valor": "178.348",
+          "variacion": "▲ 1,01%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "Ibovespa en noviembre",
+          "valor": "",
+          "variacion": "▲ 6,2%",
+          "dir": "up",
+          "cuando": "noviembre"
+        },
+        {
+          "nombre": "Dólar en Brasil",
+          "valor": "R$ 5,568",
+          "variacion": "▲ 0,97%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "Magazine Luiza",
+          "valor": "",
+          "variacion": "▲ 14,83%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        }
+      ],
+      "fuertes": [],
+      "debiles": []
+    }
+  ],
+  "balancesHoy": [],
+  "proximosBalances": [
+    {
+      "ticker": "CRM",
+      "nombre": "Salesforce",
+      "fecha": "2026-12-02",
+      "momento": "despues"
+    }
+  ],
+  "movimientos": [
+    {
+      "ticker": "COME",
+      "variacion": "▲ 20,17%",
+      "dir": "up",
+      "cuando": "cierre 30/11"
+    },
+    {
+      "ticker": "ANT",
+      "variacion": "▲ 15,9%",
+      "dir": "up",
+      "cuando": "cierre 30/11"
+    },
+    {
+      "ticker": "EDN",
+      "variacion": "▲ 9,52%",
+      "dir": "up",
+      "cuando": "cierre 30/11 (ADR)"
+    },
+    {
+      "ticker": "TRAN",
+      "variacion": "▲ 8,6%",
+      "dir": "up",
+      "cuando": "cierre 30/11"
+    },
+    {
+      "ticker": "BMA",
+      "variacion": "▲ 5,17%",
+      "dir": "up",
+      "cuando": "cierre 30/11 (ADR)"
+    },
+    {
+      "ticker": "SUPV",
+      "variacion": "▲ 4,78%",
+      "dir": "up",
+      "cuando": "cierre 30/11 (ADR)"
+    },
+    {
+      "ticker": "GGAL",
+      "variacion": "▲ 3,99%",
+      "dir": "up",
+      "cuando": "cierre 30/11 (ADR)"
+    },
+    {
+      "ticker": "YPFD",
+      "variacion": "▲ 3,96%",
+      "dir": "up",
+      "cuando": "cierre 30/11 (ADR)"
+    }
+  ],
+  "destacados": [
+    {
+      "titulo": "Petróleo: el Brent cierra en US$ 90,44",
+      "detalle": "Bajó 0,44% el lunes y cerca de 20% en noviembre; la OPEP+ postergó hasta junio su decisión sobre metas de producción."
+    },
+    {
+      "titulo": "Agenda de EE.UU. hasta la Fed",
+      "detalle": "ISM manufacturero y vacantes JOLTS el 1/12; Huang ante el Senado el 3/12; empleo de noviembre el 4/12; reunión de la Fed el 8 y 9/12."
+    }
+  ],
+  "hoja": "hoja-2026-12-01.png",
+  "hojaFecha": "2026-12-01"
+}

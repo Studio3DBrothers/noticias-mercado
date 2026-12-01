@@ -1,0 +1,7 @@
+05:42 Inicio corrida 5:41. hoja-2026-12-01.png NO está en origin/main → hago todo.
+05:42 Repo ya clonado, actualizado a origin/main 5e3a767.
+05:45 Contenido: leídas La Nación/AP (índices EE.UU. 30/11), Infobae (Merval, ADR, riesgo país, dólar, BCRA), Ámbito y El Cronista (dólar), Exame (Ibovespa, real, Brent; cruza índices EE.UU. y ANT), Yahoo Finance (Anthropic), TipRanks/Vanderbilt (agenda). Fallaron: CNBC (2 páginas), Benzinga, Money Times (error 4xx). Cruces: índices EE.UU. La Nación=Exame=Infobae; ANT Yahoo=Exame; mayorista 1.610 Ámbito=Infobae; reservas 47.436 M y compras 112 M Infobae=Cronista; blue 1.680 Ámbito=Cronista (Infobae decía 1.695, se usa 1.680); Merval/riesgo país solo Infobae (titulares de otros medios coinciden en ~1.000 pb).
+05:46 noticias.json generado y validado OK (JSON válido, urls https de dominios permitidos y sin repetir, sin fechas en valores, sin balances repetidos, sin duplicados de dólar/Fed/Merval, destacados sin repetir temas)
+05:46 hoja renderizada (Playwright 1080 px, escala 2, 2160x3378); revisión: corregido 'Dow 0,1%'→'0,10%' y salto de línea en riesgo país; re-render OK
+05:46 copiadas hoja-2026-12-01.png, hoja.png, noticias.json y propuestas/2026-12-01/; ninguna hoja de más de 7 días para borrar salvo las listadas
+05:46 commit y push a origin/main

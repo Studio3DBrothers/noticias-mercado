@@ -1,78 +1,73 @@
 {
   "formato": "noticias-mercado/1",
-  "generado": "2026-11-30T00:55:00-03:00",
+  "generado": "2026-12-01T05:45:38-03:00",
   "titular": {
-    "titulo": "Wall Street suma más de 5% en la semana, el Ibovespa 6,13% y los ADR argentinos rebotan hasta 28,6%; ahora llega el empleo de EE.UU.",
-    "bajada": "En la semana de Acción de Gracias el Nasdaq ganó 6,68% y el S&P 500 5,71%. En Brasil pesó la designación de Trabuco en Hacienda y el real se apreció 7%. Acá el riesgo país bajó 104 puntos a 960 y el Merval cerró el viernes en 83.719."
+    "titulo": "Wall Street cierra noviembre con rebote tecnológico: el Nasdaq sube 1,45% y Anthropic 15,9%; el Merval gana 2,2% y el Ibovespa 1%",
+    "bajada": "Las tecnológicas recortaron las pérdidas del mes y el S&P 500 sumó 0,65%. En Buenos Aires los ADR subieron hasta 9,5%, aunque el riesgo país volvió a 993 puntos. En San Pablo el índice cerró noviembre con un alza de 6,2%."
   },
   "noticias": [
     {
-      "id": "wall-street-semana",
+      "id": "wall-street",
       "seccion": "eeuu",
       "tickers": [],
       "balance": false,
-      "titulo": "Wall Street cierra una semana de subas de más de 5% en sus tres índices",
-      "resumen": "Con la media rueda del viernes por Black Friday, el Nasdaq encadenó la mayor ganancia semanal; el petróleo Brent terminó en baja.",
-      "fuente": "InfoMoney",
-      "fecha": "2026-11-27",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/",
+      "titulo": "Wall Street termina noviembre en alza, con el Nasdaq al frente por Broadcom y Micron",
+      "resumen": "Las tecnológicas encabezaron el rebote del último día del mes; los rendimientos de los bonos del Tesoro quedaron mixtos y el petróleo osciló.",
+      "fuente": "La Nación (AP)",
+      "fecha": "2026-11-30",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-11302026-nid30112026/",
       "cifras": [
         {
-          "nombre": "Nasdaq",
-          "valor": "",
-          "variacion": "▲ 6,68%",
-          "dir": "up",
-          "cuando": "semana al 27/11"
-        },
-        {
           "nombre": "S&P 500",
-          "valor": "",
-          "variacion": "▲ 5,71%",
+          "valor": "7.344,73",
+          "variacion": "▲ 0,65%",
           "dir": "up",
-          "cuando": "semana al 27/11"
+          "cuando": "cierre 30/11"
         },
         {
           "nombre": "Dow Jones",
-          "valor": "",
-          "variacion": "▲ 5,46%",
+          "valor": "50.823,73",
+          "variacion": "▲ 0,10%",
           "dir": "up",
-          "cuando": "semana al 27/11"
+          "cuando": "cierre 30/11"
         },
         {
-          "nombre": "Brent",
-          "valor": "US$ 95,44",
-          "variacion": "▼ 1,17%",
-          "dir": "down",
-          "cuando": "cierre 27/11"
+          "nombre": "Nasdaq",
+          "valor": "24.479,21",
+          "variacion": "▲ 1,45%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "Russell 2000",
+          "valor": "2.751,26",
+          "variacion": "▲ 0,03%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
         }
       ],
       "fuertes": [],
       "debiles": []
     },
     {
-      "id": "fed-empleo",
-      "seccion": "eeuu",
-      "tickers": [],
+      "id": "anthropic",
+      "seccion": "cartera",
+      "tickers": [
+        "ANT"
+      ],
       "balance": false,
-      "titulo": "Fed: el empleo de noviembre sale el viernes 4/12, con el mercado casi seguro de una suba de tasas",
-      "resumen": "El informe de la Oficina de Estadísticas Laborales es el último dato fuerte antes de la reunión de la Fed; las apuestas por una suba de 0,25 punto llegaron a 98,1%.",
-      "fuente": "Seeking Alpha",
-      "fecha": "2026-11-27",
-      "url": "https://seekingalpha.com/article/4972258-what-to-expect-from-november-2026s-job-report",
+      "titulo": "Anthropic sube 15,9% y supera por primera vez los US$ 100 desde su salida a la bolsa",
+      "resumen": "Tercera suba seguida: la acción había tocado US$ 73,85 la semana pasada, por debajo del precio de colocación de US$ 83, y el lunes cerró en su máximo desde el debut.",
+      "fuente": "Yahoo Finance",
+      "fecha": "2026-11-30",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-above-100-share-222925563.html",
       "cifras": [
         {
-          "nombre": "Prob. de suba en diciembre",
-          "valor": "98,1%",
-          "variacion": "",
-          "dir": "flat",
-          "cuando": "25/11"
-        },
-        {
-          "nombre": "PCE subyacente (interanual)",
-          "valor": "3,3%",
-          "variacion": "",
-          "dir": "flat",
-          "cuando": "octubre"
+          "nombre": "ANT",
+          "valor": "US$ 106,45",
+          "variacion": "▲ 15,9%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
         }
       ],
       "fuertes": [],
@@ -82,101 +77,76 @@
       "id": "merval-adr",
       "seccion": "argentina",
       "tickers": [
-        "GLOB",
-        "MELI",
+        "COME",
+        "TRAN",
+        "EDN",
+        "BMA",
         "SUPV",
         "GGAL",
-        "CRES",
-        "TECO2",
-        "EDN",
-        "VIST",
-        "PAMP",
         "YPFD"
       ],
       "balance": false,
-      "titulo": "Merval: los ADR rebotan hasta 28,6% en la semana, con Globant al frente; YPF queda en baja",
-      "resumen": "En Nueva York subieron casi todos los papeles argentinos en la semana; el Merval terminó el viernes con una baja leve en pesos.",
+      "titulo": "Merval: sube 2,2% y los ADR ganan hasta 9,5%, pero el riesgo país vuelve a 993 puntos",
+      "resumen": "Comercial del Plata lideró en la bolsa porteña y Edenor en Nueva York. Los bonos en dólares bajaron y el riesgo país terminó noviembre con un alza de 25%.",
       "fuente": "Infobae",
-      "fecha": "2026-11-28",
-      "url": "https://www.infobae.com/economia/2026/11/28/las-acciones-argentinas-tuvieron-una-fuerte-recuperacion-y-el-riesgo-pais-cayo-mas-de-100-puntos-en-una-semana-muy-volatil/",
+      "fecha": "2026-11-30",
+      "url": "https://www.infobae.com/economia/2026/11/30/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-subieron-las-acciones-argentinas-en-wall-street/",
       "cifras": [
         {
           "nombre": "Merval",
-          "valor": "83.719",
-          "variacion": "▼ 0,76%",
-          "dir": "down",
-          "cuando": "cierre 27/11"
+          "valor": "85.708",
+          "variacion": "▲ 2,2%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
         },
         {
-          "nombre": "GLOB (ADR)",
-          "valor": "",
-          "variacion": "▲ 28,6%",
+          "nombre": "Riesgo país",
+          "valor": "993 pb",
+          "variacion": "▲ 3,4%",
           "dir": "up",
-          "cuando": "semana al 27/11"
+          "cuando": "cierre 30/11"
         },
         {
-          "nombre": "MELI",
+          "nombre": "EDN (ADR)",
           "valor": "",
-          "variacion": "▲ 13,1%",
+          "variacion": "▲ 9,52%",
           "dir": "up",
-          "cuando": "semana al 27/11"
+          "cuando": "cierre 30/11"
+        },
+        {
+          "nombre": "BMA (ADR)",
+          "valor": "",
+          "variacion": "▲ 5,17%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
         },
         {
           "nombre": "SUPV (ADR)",
           "valor": "",
-          "variacion": "▲ 11,3%",
+          "variacion": "▲ 4,78%",
           "dir": "up",
-          "cuando": "semana al 27/11"
+          "cuando": "cierre 30/11"
         },
         {
           "nombre": "GGAL (ADR)",
           "valor": "",
-          "variacion": "▲ 11,1%",
+          "variacion": "▲ 3,99%",
           "dir": "up",
-          "cuando": "semana al 27/11"
+          "cuando": "cierre 30/11"
         },
         {
           "nombre": "YPF (ADR)",
-          "valor": "US$ 31,85",
-          "variacion": "▼ 1,5%",
-          "dir": "down",
-          "cuando": "semana al 27/11"
-        }
-      ],
-      "fuertes": [],
-      "debiles": []
-    },
-    {
-      "id": "riesgo-pais",
-      "seccion": "argentina",
-      "tickers": [],
-      "balance": false,
-      "titulo": "Riesgo país: cierra la semana en 960, aunque en noviembre sube 22%",
-      "resumen": "Tras tocar 1.094 el martes 24, bajó 10% el viernes con el rebote de los bonos. En enero vencen unos US$ 4.500 M de Globales y Bonares.",
-      "fuente": "iProfesional",
-      "fecha": "2026-11-27",
-      "url": "https://www.iprofesional.com/finanzas/470240-el-riesgo-pais-cayo-10-por-debajo-de-los-1000-puntos-y-los-adr-saltaron-hasta-6-5-por-ciento",
-      "cifras": [
-        {
-          "nombre": "Riesgo país",
-          "valor": "960 pb",
-          "variacion": "▼ 10%",
-          "dir": "down",
-          "cuando": "cierre 27/11"
-        },
-        {
-          "nombre": "Riesgo país en noviembre",
           "valor": "",
-          "variacion": "▲ 22%",
+          "variacion": "▲ 3,96%",
           "dir": "up",
-          "cuando": "al 27/11"
+          "cuando": "cierre 30/11"
         },
         {
-          "nombre": "Vencimientos de enero",
-          "valor": "US$ 4.500 M",
-          "variacion": "",
-          "dir": "flat",
-          "cuando": "enero 2027"
+          "nombre": "COME",
+          "valor": "",
+          "variacion": "▲ 20,17%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
         }
       ],
       "fuertes": [],
@@ -187,148 +157,103 @@
       "seccion": "argentina",
       "tickers": [],
       "balance": false,
-      "titulo": "Dólar: el mayorista sube $ 25 en la semana a $ 1.605 y el BCRA vuelve a comprar",
-      "resumen": "El mayorista ganó 4,6% en noviembre y quedó 23,7% debajo del techo de la banda. El Central compró US$ 61 M el viernes.",
-      "fuente": "La Nación",
-      "fecha": "2026-11-27",
-      "url": "https://www.lanacion.com.ar/economia/el-riesgo-pais-cae-por-debajo-de-los-1000-puntos-y-el-dolar-vuelve-a-bajar-nid27112026/",
+      "titulo": "Dólar: el mayorista cierra noviembre en $ 1.610 y el BCRA compra US$ 112 M",
+      "resumen": "El mayorista marcó un nuevo máximo nominal y subió casi 5% en el mes; el blue bajó $ 15 y las reservas cerraron en US$ 47.436 M.",
+      "fuente": "Ámbito",
+      "fecha": "2026-11-30",
+      "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-lunes-30-noviembre-n6350905",
       "cifras": [
         {
           "nombre": "Mayorista",
-          "valor": "$ 1.605",
-          "variacion": "▲ 0,2%",
+          "valor": "$ 1.610",
+          "variacion": "▲ $ 5",
           "dir": "up",
-          "cuando": "cierre 27/11"
-        },
-        {
-          "nombre": "Mayorista en noviembre",
-          "valor": "",
-          "variacion": "▲ 4,6%",
-          "dir": "up",
-          "cuando": "al 27/11"
+          "cuando": "cierre 30/11"
         },
         {
           "nombre": "Oficial BNA (venta)",
-          "valor": "$ 1.625",
-          "variacion": "=",
-          "dir": "flat",
-          "cuando": "cierre 27/11"
+          "valor": "$ 1.630",
+          "variacion": "▲ $ 5",
+          "dir": "up",
+          "cuando": "cierre 30/11"
         },
         {
           "nombre": "MEP",
-          "valor": "$ 1.659,79",
+          "valor": "$ 1.657,89",
           "variacion": "",
           "dir": "flat",
-          "cuando": "cierre 27/11"
+          "cuando": "cierre 30/11"
         },
         {
           "nombre": "CCL",
-          "valor": "$ 1.760",
-          "variacion": "",
-          "dir": "flat",
-          "cuando": "cierre 27/11, aprox."
+          "valor": "$ 1.748,68",
+          "variacion": "▼ 0,57%",
+          "dir": "down",
+          "cuando": "cierre 30/11"
         },
         {
           "nombre": "Blue (venta)",
-          "valor": "$ 1.695",
-          "variacion": "▲ 1,2%",
-          "dir": "up",
-          "cuando": "semana al 27/11"
+          "valor": "$ 1.680",
+          "variacion": "▼ $ 15",
+          "dir": "down",
+          "cuando": "cierre 30/11"
         },
         {
-          "nombre": "Techo de la banda",
-          "valor": "$ 1.985,38",
+          "nombre": "Reservas BCRA",
+          "valor": "US$ 47.436 M",
           "variacion": "",
           "dir": "flat",
-          "cuando": "27/11"
+          "cuando": "30/11"
         },
         {
-          "nombre": "Reservas brutas",
-          "valor": "US$ 48.698 M",
-          "variacion": "▼ US$ 664 M",
-          "dir": "down",
-          "cuando": "semana al 27/11"
+          "nombre": "Compras BCRA",
+          "valor": "US$ 112 M",
+          "variacion": "",
+          "dir": "flat",
+          "cuando": "30/11"
         }
       ],
       "fuertes": [],
       "debiles": []
     },
     {
-      "id": "brasil-pib",
+      "id": "brasil",
       "seccion": "brasil",
       "tickers": [],
       "balance": false,
-      "titulo": "Brasil: tras una semana de 6,13% del Ibovespa, el miércoles sale el PIB del tercer trimestre",
-      "resumen": "La designación de Trabuco en Hacienda impulsó la bolsa y el real. Para el PIB del 3T se espera una baja de 0,2% contra el trimestre anterior.",
-      "fuente": "InfoMoney",
-      "fecha": "2026-11-29",
-      "url": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/",
+      "titulo": "Ibovespa: sube 1% y cierra noviembre con 6,2% de ganancia, aunque el dólar avanza a R$ 5,57",
+      "resumen": "Magazine Luiza saltó 14,8%. El Focus elevó la inflación esperada para 2026 a 5,17% y el Banco Central vendió dólares sin frenar la suba.",
+      "fuente": "Exame",
+      "fecha": "2026-11-30",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-30-11-2026/",
       "cifras": [
         {
           "nombre": "Ibovespa",
-          "valor": "176.573",
-          "variacion": "▼ 0,13%",
-          "dir": "down",
-          "cuando": "cierre 27/11"
-        },
-        {
-          "nombre": "Ibovespa en la semana",
-          "valor": "",
-          "variacion": "▲ 6,13%",
+          "valor": "178.348",
+          "variacion": "▲ 1,01%",
           "dir": "up",
-          "cuando": "semana al 27/11"
+          "cuando": "cierre 30/11"
         },
         {
-          "nombre": "Dólar / real",
-          "valor": "R$ 5,515",
-          "variacion": "▼ 7,03%",
-          "dir": "down",
-          "cuando": "semana al 27/11"
+          "nombre": "Ibovespa en noviembre",
+          "valor": "",
+          "variacion": "▲ 6,2%",
+          "dir": "up",
+          "cuando": "noviembre"
         },
         {
-          "nombre": "PIB 3T esperado (trimestral)",
-          "valor": "−0,2%",
-          "variacion": "",
-          "dir": "flat",
-          "cuando": "sale el 2/12"
-        }
-      ],
-      "fuertes": [],
-      "debiles": []
-    },
-    {
-      "id": "bitcoin-etf",
-      "seccion": "cartera",
-      "tickers": [
-        "IBIT"
-      ],
-      "balance": false,
-      "titulo": "Bitcoin pierde los US$ 59.000 y los ETF tienen su peor mes de salidas",
-      "resumen": "Los ETF de bitcoin al contado acumularon salidas récord en noviembre y ocho ruedas seguidas de rescates; la cripto bajó el fin de semana.",
-      "fuente": "Yahoo Finance (Decrypt)",
-      "fecha": "2026-11-29",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-shatter-monthly-outflow-170102171.html",
-      "cifras": [
-        {
-          "nombre": "Bitcoin",
-          "valor": "US$ 59.300",
-          "variacion": "",
-          "dir": "down",
-          "cuando": "fin de semana 28-29/11, aprox."
+          "nombre": "Dólar en Brasil",
+          "valor": "R$ 5,568",
+          "variacion": "▲ 0,97%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
         },
         {
-          "nombre": "Salidas de ETF en noviembre",
-          "valor": "US$ 5.500 M",
-          "variacion": "",
-          "dir": "down",
-          "cuando": "al 27/11"
-        },
-        {
-          "nombre": "Salidas del viernes",
-          "valor": "US$ 389 M",
-          "variacion": "",
-          "dir": "down",
-          "cuando": "27/11"
+          "nombre": "Magazine Luiza",
+          "valor": "",
+          "variacion": "▲ 14,83%",
+          "dir": "up",
+          "cuando": "cierre 30/11"
         }
       ],
       "fuertes": [],
@@ -346,82 +271,64 @@
   ],
   "movimientos": [
     {
-      "ticker": "GGAL",
-      "variacion": "▲ 5,33%",
+      "ticker": "COME",
+      "variacion": "▲ 20,17%",
       "dir": "up",
-      "cuando": "cierre 27/11"
+      "cuando": "cierre 30/11"
     },
     {
-      "ticker": "CEPU",
-      "variacion": "▲ 5,09%",
+      "ticker": "ANT",
+      "variacion": "▲ 15,9%",
       "dir": "up",
-      "cuando": "cierre 27/11"
+      "cuando": "cierre 30/11"
     },
     {
-      "ticker": "SUPV",
-      "variacion": "▲ 5,02%",
+      "ticker": "EDN",
+      "variacion": "▲ 9,52%",
       "dir": "up",
-      "cuando": "cierre 27/11"
-    },
-    {
-      "ticker": "CRES",
-      "variacion": "▲ 4,75%",
-      "dir": "up",
-      "cuando": "cierre 27/11"
-    },
-    {
-      "ticker": "MELI",
-      "variacion": "▲ 4,47%",
-      "dir": "up",
-      "cuando": "cierre 27/11"
-    },
-    {
-      "ticker": "BMA",
-      "variacion": "▲ 4,03%",
-      "dir": "up",
-      "cuando": "cierre 27/11"
-    },
-    {
-      "ticker": "IRSA",
-      "variacion": "▲ 3,89%",
-      "dir": "up",
-      "cuando": "cierre 27/11"
+      "cuando": "cierre 30/11 (ADR)"
     },
     {
       "ticker": "TRAN",
-      "variacion": "▲ 3,7%",
+      "variacion": "▲ 8,6%",
       "dir": "up",
-      "cuando": "cierre 27/11"
+      "cuando": "cierre 30/11"
     },
     {
-      "ticker": "TECO2",
-      "variacion": "▼ 3,4%",
-      "dir": "down",
-      "cuando": "cierre 27/11"
+      "ticker": "BMA",
+      "variacion": "▲ 5,17%",
+      "dir": "up",
+      "cuando": "cierre 30/11 (ADR)"
+    },
+    {
+      "ticker": "SUPV",
+      "variacion": "▲ 4,78%",
+      "dir": "up",
+      "cuando": "cierre 30/11 (ADR)"
+    },
+    {
+      "ticker": "GGAL",
+      "variacion": "▲ 3,99%",
+      "dir": "up",
+      "cuando": "cierre 30/11 (ADR)"
     },
     {
       "ticker": "YPFD",
-      "variacion": "▼ 2,5%",
-      "dir": "down",
-      "cuando": "cierre 27/11"
-    },
-    {
-      "ticker": "LOMA",
-      "variacion": "▼ 2,4%",
-      "dir": "down",
-      "cuando": "cierre 27/11"
+      "variacion": "▲ 3,96%",
+      "dir": "up",
+      "cuando": "cierre 30/11 (ADR)"
     }
   ],
   "destacados": [
     {
-      "titulo": "Huang, ante el Congreso de EE.UU.",
-      "detalle": "El CEO de Nvidia, restituido en el cargo el 23/11, tiene una entrevista con tres comisiones de la Cámara de Representantes el 1/12 y declara ante la Comisión Bancaria del Senado el 3/12."
+      "titulo": "Petróleo: el Brent cierra en US$ 90,44",
+      "detalle": "Bajó 0,44% el lunes y cerca de 20% en noviembre; la OPEP+ postergó hasta junio su decisión sobre metas de producción."
     },
     {
-      "titulo": "Presupuesto 2027, al Senado",
-      "detalle": "Diputados le dio media sanción el jueves 26/11; ahora lo trata el Senado."
+      "titulo": "Agenda de EE.UU. hasta la Fed",
+      "detalle": "ISM manufacturero y vacantes JOLTS el 1/12; Huang ante el Senado el 3/12; empleo de noviembre el 4/12; reunión de la Fed el 8 y 9/12."
     }
   ],
-  "hoja": "hoja-2026-11-30.png",
-  "hojaFecha": "2026-11-30"
+  "hoja": "hoja-2026-12-01.png",
+  "hojaFecha": "2026-12-01"
 }
