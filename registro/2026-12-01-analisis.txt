@@ -3,3 +3,8 @@
 07:32 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
 07:33 SEC submissions (49 empresas, User-Agent autorizado) desde el 30/11: solo WMT 10-Q 30/11 (ya publicado WMT-3T-FY27) e YPF 6-K 30/11 (ya revisado, no es balance). Sin balances trimestrales nuevos.
 07:33 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+13:37 corrida programada PRE (FECHA 2026-12-01)
+13:37 repo: ya clonado; git fetch + checkout de origin/main (c1d402e): OK (add_repo no está disponible)
+13:38 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
+13:39 SEC submissions (49 empresas, User-Agent autorizado) desde el 30/11: WMT 10-Q 30/11 (ya publicado), YPF 6-K 30/11 (ya revisado, no es balance), BABA 6-K 01/12 12:32 UTC = Interim Report de Hong Kong del 1er semestre FY27 (mismo trimestre ya publicado como BABA-2T-FY27): no es balance nuevo.
+13:40 no hay informes para armar en este turno. Fin de la corrida PRE.
