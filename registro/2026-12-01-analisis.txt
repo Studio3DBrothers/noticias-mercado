@@ -13,3 +13,8 @@
 15:36 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
 15:37 SEC submissions (49 empresas, User-Agent autorizado) desde el 30/11: WMT 10-Q 30/11 (ya publicado), YPF 6-K 30/11 (ya revisado, no es balance), BABA 6-K 01/12 (Interim Report del mismo trimestre ya publicado BABA-2T-FY27). Sin balances trimestrales nuevos.
 15:37 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+19:36 corrida programada POST (FECHA 2026-12-01)
+19:36 repo: ya clonado; git fetch + checkout de origin/main (ce91d3c): OK (add_repo no está disponible)
+19:37 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
+19:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 30/11: WMT 10-Q 30/11 (ya publicado), YPF 6-K 30/11 (ya revisado, no es balance), BABA 6-K 01/12 (Interim Report del mismo trimestre ya publicado BABA-2T-FY27). Ningún 8-K/6-K nuevo después del cierre. Sin balances trimestrales nuevos.
+19:38 no hay informes para armar en este turno. Fin de la corrida POST.
