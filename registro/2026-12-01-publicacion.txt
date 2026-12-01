@@ -5,3 +5,4 @@
 05:46 hoja renderizada (Playwright 1080 px, escala 2, 2160x3378); revisión: corregido 'Dow 0,1%'→'0,10%' y salto de línea en riesgo país; re-render OK
 05:46 copiadas hoja-2026-12-01.png, hoja.png, noticias.json y propuestas/2026-12-01/; ninguna hoja de más de 7 días para borrar salvo las listadas
 05:46 commit y push a origin/main
+05:46 push OK 1fbed61; verificado con git ls-tree: hoja-2026-12-01.png y noticias.json en origin/main. Sin aviso (publicación correcta).
