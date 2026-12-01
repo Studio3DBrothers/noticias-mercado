@@ -1,0 +1,5 @@
+07:31 corrida programada CONTROL (FECHA 2026-12-01)
+07:31 repo: ya clonado; git fetch + checkout de origin/main (d33a979): OK (add_repo no está disponible)
+07:32 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
+07:33 SEC submissions (49 empresas, User-Agent autorizado) desde el 30/11: solo WMT 10-Q 30/11 (ya publicado WMT-3T-FY27) e YPF 6-K 30/11 (ya revisado, no es balance). Sin balances trimestrales nuevos.
+07:33 no hay informes para armar en este turno. Fin de la corrida CONTROL.
