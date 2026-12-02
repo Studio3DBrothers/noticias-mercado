@@ -8,3 +8,8 @@
 13:38 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
 13:39 SEC submissions (49 empresas, User-Agent autorizado) desde el 01/12: solo BABA 6-K 01/12 (ya cubierto por BABA-2T-FY27) y formularios no contables (424B2, FWP, 4, 144, DEFA14A). Sin 8-K Item 2.02 ni 6-K de resultados nuevos.
 13:39 no hay informes para armar en este turno. Fin de la corrida PRE.
+15:37 corrida programada CONTROL (FECHA 2026-12-02)
+15:37 repo: ya clonado; git fetch + checkout de origin/main (80446a2): OK
+15:37 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
+15:37 SEC submissions (49 empresas, User-Agent autorizado) desde el 01/12: solo BABA 6-K 01/12 (ya cubierto por BABA-2T-FY27). Sin 8-K Item 2.02 ni 6-K de resultados nuevos.
+15:37 no hay informes para armar en este turno. Fin de la corrida CONTROL.
