@@ -5,3 +5,4 @@
 05:46 hoja renderizada (Playwright 1080 px, escala 2, 2160x3412); revisión: sin textos cortados ni temas repetidos; corregida la columna del dólar (alto igual a la ventana del Merval); re-render OK
 05:46 copiadas hoja-2026-12-02.png, hoja.png, noticias.json y propuestas/2026-12-02/; borrada hoja-2026-11-24.png (más de 7 días)
 05:46 commit y push a origin/main
+05:46 push OK 213f5f3; verificado con git ls-tree: hoja-2026-12-02.png y noticias.json en origin/main. Sin aviso (publicación correcta).
