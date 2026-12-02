@@ -13,3 +13,10 @@
 15:37 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
 15:37 SEC submissions (49 empresas, User-Agent autorizado) desde el 01/12: solo BABA 6-K 01/12 (ya cubierto por BABA-2T-FY27). Sin 8-K Item 2.02 ni 6-K de resultados nuevos.
 15:37 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+19:37 corrida programada POST (FECHA 2026-12-02)
+19:37 repo: ya clonado; git fetch + checkout de origin/main (876e057): OK
+19:37 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
+19:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 01/12: CRM 8-K Item 2.02 presentado 02/12 21:06 UTC (después del cierre); BABA 6-K 01/12 ya cubierto. Se arma CRM.
+19:41 CRM-3T-FY27: datos del EX-99.1 (8-K 0001108524-26-000258) + companyfacts (10-K FY26) + Data912 (cierre US$ 192,73; CEDEAR 18:1); 12 meses calculados a mano porque el 10-Q del 3er trimestre todavía no está en companyfacts.
+19:41 CRM-3T-FY27: controles del punto 6 OK (sin palabras prohibidas, links https, sin fechas en el semáforo); PDF de 2 hojas y JPG revisados (sin cortes).
+19:41 publicado: analisis/CRM-3T-FY27/ + propuestos/2026-12-02/CRM-3T-FY27/; indice.json validado (todas las carpetas con sus 4 archivos).

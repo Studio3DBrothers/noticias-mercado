@@ -1,7 +1,21 @@
 {
  "formato": "analisis-mercado/1",
- "actualizado": "2026-11-24T15:23:01-03:00",
+ "actualizado": "2026-12-02T19:40:57-03:00",
  "informes": [
+  {
+   "id": "CRM-3T-FY27",
+   "ticker": "CRM",
+   "nombre": "Salesforce, Inc.",
+   "trimestre": "3er Trimestre FY27",
+   "fechaBalance": "2026-12-02",
+   "publicado": "2026-12-02",
+   "carpeta": "analisis/CRM-3T-FY27/",
+   "pdf": "informe.pdf",
+   "hojas": [
+    "hoja-1.jpg",
+    "hoja-2.jpg"
+   ]
+  },
   {
    "id": "GGAL-3T-2026",
    "ticker": "GGAL",

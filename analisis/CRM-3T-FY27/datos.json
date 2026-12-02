@@ -1,0 +1,365 @@
+{
+ "formato": "analisis/1",
+ "ticker": "CRM",
+ "nombre": "Salesforce, Inc.",
+ "trimestre": "3er Trimestre FY27",
+ "periodo": "Agosto-Octubre 2026",
+ "fechaBalance": "2026-12-02",
+ "fechaDatos": "2026-12-02",
+ "datosAl": "cierre del 2/12/26",
+ "ultimos12MesesHasta": "2026-10-31",
+ "indicadores": {
+  "columnas": [
+   "Hoy",
+   "Prom. 5 años"
+  ],
+  "filas": [
+   [
+    "PER (precio/ganancia)",
+    "17,2",
+    "217,0"
+   ],
+   [
+    "EV/EBITDA",
+    "14,4",
+    "33,6"
+   ],
+   [
+    "EBITDA 12 meses",
+    "US$ 13,2 mil M",
+    "US$ 8,1 mil M"
+   ],
+   [
+    "ROE",
+    "23,5%",
+    "6,5%"
+   ]
+  ],
+  "nota": "Años fiscales 2022 a 2026 (10-K); el PER promedio sube por el año 2023 (784,9)."
+ },
+ "semaforo": [
+  {
+   "id": "valuacion",
+   "nombre": "Valuación",
+   "estado": "verde",
+   "calificacion": "Moderada",
+   "dato": "P/E 12 meses 17,2 (precio US$ 192,73 ÷ ganancia por acción US$ 11,22)"
+  },
+  {
+   "id": "rentabilidad",
+   "nombre": "Rentabilidad",
+   "estado": "verde",
+   "calificacion": "Alta",
+   "dato": "Margen operativo 20% · ROE 23%"
+  },
+  {
+   "id": "balance",
+   "nombre": "Balance",
+   "estado": "amarillo",
+   "calificacion": "Moderado",
+   "dato": "Deuda neta US$ 32,0 mil M · 2,4 veces la ganancia operativa antes de amortizaciones"
+  },
+  {
+   "id": "flujo",
+   "nombre": "Flujo de caja",
+   "estado": "verde",
+   "calificacion": "Alto",
+   "dato": "Flujo libre 12 meses US$ 14,4 mil M (32% de los ingresos)"
+  },
+  {
+   "id": "crecimiento",
+   "nombre": "Crecimiento",
+   "estado": "verde",
+   "calificacion": "Alto",
+   "dato": "Ingresos 12 meses US$ 45,3 mil M (+12,4%)"
+  },
+  {
+   "id": "dividendos",
+   "nombre": "Dividendos y recompras",
+   "estado": "verde",
+   "calificacion": "Alto",
+   "dato": "Dividendos 0,9% + recompras 19,7% = 20,7% de la capitalización"
+  }
+ ],
+ "notaSalud": null,
+ "margenNombre": "Margen operativo",
+ "fuenteAnual": "informes anuales 10-K ante la SEC",
+ "sankey": {
+  "segmentos": [
+   {
+    "nombre": "Aplicaciones",
+    "oficial": "Apps",
+    "valor": 7397000000.0,
+    "var": 9.1
+   },
+   {
+    "nombre": "Plataforma y datos",
+    "oficial": "Data 360, Platform, and Other",
+    "valor": 3695000000.0,
+    "var": 25.3
+   },
+   {
+    "nombre": "Servicios profesionales",
+    "oficial": "Professional services and other",
+    "valor": 530000000.0,
+    "var": -0.6,
+    "servicio": true
+   }
+  ],
+  "grupo": null,
+  "ingresos": 11630000000.0,
+  "varIngresos": 13.4,
+  "costo": 2581000000.0,
+  "bruta": 9049000000.0,
+  "gastos": [
+   {
+    "nombre": "Comercialización",
+    "valor": 3865000000.0
+   },
+   {
+    "nombre": "I+D",
+    "valor": 1704000000.0
+   },
+   {
+    "nombre": "Administración",
+    "valor": 752000000.0
+   },
+   {
+    "nombre": "Reestructuración",
+    "valor": 71000000.0
+   }
+  ],
+  "operativa": 2657000000.0,
+  "otros": 60000000.0,
+  "otrosNombre": "Intereses y otros",
+  "impuestos": 683000000.0,
+  "neta": 2034000000.0,
+  "netaConsolidada": 2034000000.0
+ },
+ "nota": "Informatica aportó US$ 0,47 mil M de ingresos; coberturas cambiarias, US$ 0,008 mil M (fuera de los segmentos). Los gastos incluyen US$ 0,99 mil M de pagos en acciones. Intereses de la deuda: US$ 0,467 mil M; ganancias de inversiones estratégicas: US$ 0,482 mil M. Otros ingresos netos (intereses, participaciones y otros): +0,06 mil M.",
+ "diezAnios": [
+  {
+   "fin": "2017-01-31",
+   "ingresos": 8437000000,
+   "margenOp": 2.6,
+   "margenNeto": 3.8,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2019-03-08",
+   "precioCierre": 77.62
+  },
+  {
+   "fin": "2018-01-31",
+   "ingresos": 10540000000,
+   "margenOp": 4.3,
+   "margenNeto": 3.4,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2020-03-05",
+   "precioCierre": 111.78
+  },
+  {
+   "fin": "2019-01-31",
+   "ingresos": 13282000000,
+   "margenOp": 4.0,
+   "margenNeto": 8.4,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2021-03-17",
+   "precioCierre": 149.12
+  },
+  {
+   "fin": "2020-01-31",
+   "ingresos": 17098000000,
+   "margenOp": 1.7,
+   "margenNeto": 0.7,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2022-03-11",
+   "precioCierre": 178.89
+  },
+  {
+   "fin": "2021-01-31",
+   "ingresos": 21252000000,
+   "margenOp": 2.1,
+   "margenNeto": 19.2,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2023-03-08",
+   "precioCierre": 221.33
+  },
+  {
+   "fin": "2022-01-31",
+   "ingresos": 26492000000,
+   "margenOp": 2.1,
+   "margenNeto": 5.5,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2024-03-06",
+   "precioCierre": 228.27
+  },
+  {
+   "fin": "2023-01-31",
+   "ingresos": 31352000000,
+   "margenOp": 3.3,
+   "margenNeto": 0.7,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2025-03-05",
+   "precioCierre": 164.82
+  },
+  {
+   "fin": "2024-01-31",
+   "ingresos": 34857000000,
+   "margenOp": 14.4,
+   "margenNeto": 11.9,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-03-02",
+   "precioCierre": 275.82
+  },
+  {
+   "fin": "2025-01-31",
+   "ingresos": 37895000000,
+   "margenOp": 19.0,
+   "margenNeto": 16.4,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-03-02",
+   "precioCierre": 337.17
+  },
+  {
+   "fin": "2026-01-31",
+   "ingresos": 41525000000,
+   "margenOp": 20.1,
+   "margenNeto": 18.0,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-03-02",
+   "precioCierre": 210.84
+  }
+ ],
+ "ultimoBalance": "Ingresos récord de US$ 11,6 mil M (+13,4%), por encima de la previsión de US$ 11,42 a 11,50 mil M, con Plataforma y datos (Data 360, Platform, and Other) +25,3% y US$ 0,47 mil M de Informatica. El margen operativo fue 22,8% (21,3% un año antes) y la ganancia por acción subió 13%, a US$ 2,47, con menos acciones; la ganancia neta bajó 2,5%, a US$ 2,03 mil M. El flujo libre del trimestre cayó 32,7%, a US$ 1,47 mil M.",
+ "ultimoFilas": {
+  "filas": [
+   [
+    "Ingresos",
+    "US$ 11,6 mil M",
+    "+13,4%"
+   ],
+   [
+    "Plataforma y datos (Data 360)",
+    "US$ 3,70 mil M",
+    "+25,3%"
+   ],
+   [
+    "cRPO (a 12 meses)",
+    "US$ 33,6 mil M",
+    "+14%"
+   ],
+   [
+    "Flujo libre",
+    "US$ 1,47 mil M",
+    "−32,7%"
+   ]
+  ],
+  "nota": "Incluye US$ 0,47 mil M de Informatica. Terminó la recompra acelerada de US$ 25 mil M."
+ },
+ "fortalezas": [
+  "Ingresos de 12 meses de US$ 45,3 mil M, 12,4% más que los 12 meses anteriores; Plataforma y datos creció 25,3% en el trimestre.",
+  "Flujo de caja libre de US$ 14,4 mil M en 12 meses, el 32% de los ingresos, con inversiones en bienes de uso de US$ 0,63 mil M.",
+  "Margen operativo contable de 20% en 12 meses, contra 2% en el año fiscal 2022; en el trimestre llegó a 22,8%."
+ ],
+ "debilidades": [
+  "La deuda pasó de US$ 14,4 mil M en enero a US$ 39,3 mil M: tomó US$ 24,8 mil M y recompró acciones por US$ 27,3 mil M en 9 meses.",
+  "Intereses de US$ 0,467 mil M en el trimestre, contra US$ 0,067 mil M un año antes; la ganancia neta bajó 2,5%.",
+  "La ganancia neta de 12 meses (US$ 9,6 mil M) incluye US$ 3,65 mil M de ganancias de inversiones estratégicas de los últimos 9 meses."
+ ],
+ "cedear": {
+  "ticker": "CRM",
+  "ratio": "18:1",
+  "precioArs": 18820.0,
+  "dolarImplicito": 1757.69,
+  "fuente": "Data912 (BYMA) y ratio BYMA"
+ },
+ "cotizacion": {
+  "var12m": -17.19,
+  "distMax": -27.11,
+  "precio": 192.73,
+  "variacionDia": -0.9,
+  "rango52": [
+   149.86,
+   264.42
+  ],
+  "capitalizacion": 158616790000.0,
+  "proximoBalance": null
+ },
+ "prevision": {
+  "periodo": "4to Trimestre FY27 (Noviembre 2026-Enero 2027)",
+  "items": [
+   {
+    "nombre": "Ingresos 4to trimestre",
+    "actual": "US$ 12,14 a 12,29 mil M",
+    "ref": "+8% a +10% interanual"
+   },
+   {
+    "nombre": "Ingresos año FY27",
+    "actual": "US$ 46,25 a 46,40 mil M",
+    "ref": "antes: US$ 46,1 a 46,4 mil M"
+   },
+   {
+    "nombre": "Margen operativo año FY27",
+    "actual": "20,0%",
+    "ref": "antes: 20,1% (contable)"
+   }
+  ],
+  "resumen": "Salesforce subió el piso de su previsión de ingresos para el año fiscal 2027 y bajó una décima la de margen operativo contable; para el cuarto trimestre espera crecer 8% a 10%, menos que el 13,4% de este trimestre. El balance salió después del cierre del 2/12, día en que la acción cerró en US$ 192,73 (−0,9%, Data912); la reacción se verá en la rueda del 3/12.",
+  "fuente": null
+ },
+ "conclusion": "Salesforce cerró el tercer trimestre de su año fiscal 2027 con ingresos récord de US$ 11,6 mil M (+13,4%), por encima de su previsión, con Plataforma y datos creciendo 25% y el aporte de Informatica. En la década, sus ingresos anuales pasaron de US$ 8,4 a 41,5 mil M y el margen operativo contable de 3% a 20%. El flujo libre de 12 meses fue US$ 14,4 mil M, el 32% de los ingresos. En 2026 tomó US$ 24,8 mil M de deuda y recompró el 14% de sus acciones: la deuda neta quedó en 2,4 veces su ganancia operativa antes de amortizaciones y los intereses se multiplicaron por siete. Para el cuarto trimestre espera crecer entre 8% y 10%.",
+ "noticiaClave": null,
+ "calculos": {
+  "ingresos": 45309000000.0,
+  "ingresosAnt": 40317000000.0,
+  "operativa": 9204000000.0,
+  "neta": 9610000000.0,
+  "eps": 11.219999999999999,
+  "flujoOperativo": 15068000000.0,
+  "inversiones": 625000000.0,
+  "dividendos": 1486000000.0,
+  "recompras": 31271000000.0,
+  "amortizaciones": 3996000000.0,
+  "patrimonio": 40963000000.0,
+  "deuda": 39295000000.0,
+  "deudaDetalle": {
+   "Deuda no corriente": 39295000000.0,
+   "Deuda corriente": 0
+  },
+  "caja": 7326000000.0,
+  "cajaDetalle": {
+   "Caja y equivalentes": 6624000000.0,
+   "Títulos negociables": 702000000.0
+  },
+  "acciones": 823000000.0,
+  "fechaAcciones": "2026-08-20",
+  "fechaBalance": "2026-10-31",
+  "como": "FY 31/01/26 (10-K) + 9 meses FY27 − 9 meses FY26 (EX-99.1 del 8-K del 2/12/26); amortizaciones del estado de flujo de efectivo; acciones de la portada del 10-Q del 2do trimestre (20/08/26)"
+ },
+ "fuentes": [
+  {
+   "nombre": "Comunicado del balance (SEC, 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+   "fecha": "2026-12-02"
+  },
+  {
+   "nombre": "SEC XBRL companyfacts",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001108524.json",
+   "fecha": "2026-10-31"
+  },
+  {
+   "nombre": "Data912 (precios)",
+   "url": "https://data912.com/live/usa_stocks",
+   "fecha": "2026-12-02"
+  },
+  {
+   "nombre": "Comunicado del 2do trimestre FY27 (SEC, 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-q2fy27xexhibit991.htm",
+   "fecha": "2026-08-26"
+  },
+  {
+   "nombre": "Data912 (CEDEARs en BYMA)",
+   "url": "https://data912.com/live/arg_cedears",
+   "fecha": "2026-12-02"
+  }
+ ]
+}
