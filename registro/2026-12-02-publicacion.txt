@@ -1,0 +1,7 @@
+05:41 Inicio corrida 5:41. hoja-2026-12-02.png NO está en origin/main → hago todo.
+05:41 Repo ya clonado, actualizado a origin/main ceec971.
+05:44 Contenido: leídas La Nación/AP (índices EE.UU. 1/12), Infobae e iProfesional (Merval, ADR, riesgo país, dólar, BCRA), Ámbito (dólar), Exame e InfoMoney (Ibovespa, real, Trabuco, Brent), Investing.com y Seoul Economic Daily (bonos del Tesoro, Fed), Motley Fool (cierre, JOLTS, NVDA), Forbes (Nvidia), Broadcom IR / Salesforce IR / Breakaway (agenda). Fallaron: CNBC (2 páginas, client_error), Benzinga (client_error). Cruces: índices EE.UU. La Nación=Exame=Fool; Merval 83.941 Infobae=iProfesional; riesgo país 968 Infobae (iProfesional 969, se usa 968); mayorista 1.617 Infobae=Ámbito; MEP/CCL Ámbito vs Infobae difieren <0,4% (se usa Ámbito); 10 años 5,06% Seoul Economic=Investing (5,05% intradía; Fool decía 4,93%, descartado); Ibovespa -2,08% Exame=InfoMoney; NVDA +2,7% Fool=heygotrade.
+05:45 noticias.json generado y validado OK (JSON válido, urls https de dominios permitidos y sin repetir, sin fechas en valores, sin balances (ninguno hoy), sin duplicados de dólar/Fed/Merval, destacados sin repetir temas; se quitó la Fed del destacado de agenda)
+05:46 hoja renderizada (Playwright 1080 px, escala 2, 2160x3412); revisión: sin textos cortados ni temas repetidos; corregida la columna del dólar (alto igual a la ventana del Merval); re-render OK
+05:46 copiadas hoja-2026-12-02.png, hoja.png, noticias.json y propuestas/2026-12-02/; borrada hoja-2026-11-24.png (más de 7 días)
+05:46 commit y push a origin/main
