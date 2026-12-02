@@ -1,0 +1,5 @@
+07:37 corrida programada CONTROL (FECHA 2026-12-02)
+07:37 repo: ya clonado; git fetch + checkout de origin/main (ac4b036): OK (add_repo no está disponible)
+07:38 punto 0: propuestos de los últimos 4 días: ninguno; no hay pendientes para publicar.
+07:39 SEC submissions (49 empresas, User-Agent autorizado) desde el 01/12: solo BABA 6-K 01/12 (Interim Report del mismo trimestre ya publicado BABA-2T-FY27). Sin balances trimestrales nuevos.
+07:39 no hay informes para armar en este turno. Fin de la corrida CONTROL.
