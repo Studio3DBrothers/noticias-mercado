@@ -20,3 +20,4 @@
 19:41 CRM-3T-FY27: datos del EX-99.1 (8-K 0001108524-26-000258) + companyfacts (10-K FY26) + Data912 (cierre US$ 192,73; CEDEAR 18:1); 12 meses calculados a mano porque el 10-Q del 3er trimestre todavía no está en companyfacts.
 19:41 CRM-3T-FY27: controles del punto 6 OK (sin palabras prohibidas, links https, sin fechas en el semáforo); PDF de 2 hojas y JPG revisados (sin cortes).
 19:41 publicado: analisis/CRM-3T-FY27/ + propuestos/2026-12-02/CRM-3T-FY27/; indice.json validado (todas las carpetas con sus 4 archivos).
+19:41 commit bdf1771 subido a main y verificado con git ls-tree (analisis/CRM-3T-FY27/ con sus 4 archivos). Fin de la corrida POST.
