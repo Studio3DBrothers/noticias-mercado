@@ -1,0 +1,444 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-03T05:51:26-03:00",
+ "titular": {
+  "titulo": "Wall Street se parte en dos: el Dow encadena siete subas y el Nasdaq cae con los chips; el Merval y el Ibovespa retroceden",
+  "bajada": "La rotación de tecnológicas a salud y finanzas llevó al Dow a 51.257 puntos. En Buenos Aires bajaron los bancos y el riesgo país subió a 996; en San Pablo pesó un PIB que se contrajo 0,4%."
+ },
+ "noticias": [
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Wall Street dividida: el Dow suma siete subas seguidas y el Nasdaq cae con los chips",
+   "resumen": "El dinero salió de tecnológicas y semiconductores hacia salud y finanzas. Nvidia bajó antes de la declaración de su CEO en el Senado; Amgen, UnitedHealth y Visa empujaron al Dow.",
+   "fuente": "Yahoo Noticias (AFP)",
+   "fecha": "2026-12-02",
+   "url": "https://es-us.noticias.yahoo.com/dow-jones-lig%C3%B3-sesiones-alza-025229887.html",
+   "cifras": [
+    {
+     "nombre": "Dow Jones",
+     "valor": "51.257,32",
+     "variacion": "▲ 0,63%",
+     "dir": "up",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "S&P 500",
+     "valor": "7.401,26",
+     "variacion": "▼ 0,04%",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "24.689,01",
+     "variacion": "▼ 0,45%",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "NVDA",
+     "valor": "",
+     "variacion": "▼ 3%",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "INTC",
+     "valor": "",
+     "variacion": "▼ 3,3%",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "V",
+     "valor": "",
+     "variacion": "▲ 1,9%",
+     "dir": "up",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "UNH",
+     "valor": "",
+     "variacion": "▲ 2,5%",
+     "dir": "up",
+     "cuando": "cierre 2/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "BMA",
+    "BBAR",
+    "GGAL",
+    "MELI",
+    "LOMA",
+    "TRAN",
+    "TECO2",
+    "COME"
+   ],
+   "balance": false,
+   "titulo": "Merval: baja leve con los bancos y el riesgo país sube a 996 puntos",
+   "resumen": "Los ADR de bancos cayeron cerca de 3% en Nueva York; Loma Negra y Telecom subieron. El riesgo país subió aunque los bonos ganaron, porque los del Tesoro de EE.UU. subieron más.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-02",
+   "url": "https://www.infobae.com/economia/2026/12/02/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-las-acciones-argentinas-operaron-a-la-baja/",
+   "cifras": [
+    {
+     "nombre": "Merval",
+     "valor": "83.388",
+     "variacion": "▼ 0,6%",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "Riesgo país",
+     "valor": "996 pb",
+     "variacion": "▲ 28 pb",
+     "dir": "up",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "BMA (ADR)",
+     "valor": "",
+     "variacion": "▼ 2,9%",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "BBAR (ADR)",
+     "valor": "",
+     "variacion": "▼ 2,9%",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "GGAL (ADR)",
+     "valor": "",
+     "variacion": "▼ 2,2%",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "MELI",
+     "valor": "",
+     "variacion": "▼ 1,7%",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "LOMA (ADR)",
+     "valor": "",
+     "variacion": "▲ 3%",
+     "dir": "up",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "TEO (ADR)",
+     "valor": "",
+     "variacion": "▲ 2,9%",
+     "dir": "up",
+     "cuando": "cierre 2/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": [],
+   "motivo": "Pesaron los bancos y las acciones de mayor ponderación; persisten las dudas por el financiamiento de 2027."
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el mayorista baja $ 2 tras tres subas y el BCRA vuelve a comprar",
+   "resumen": "El mayorista tocó $ 1.623 en la rueda y cerró en $ 1.615. El BCRA compró US$ 38 M, pero las reservas cayeron US$ 570 M y quedaron debajo de US$ 49.000 M.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-02",
+   "url": "https://www.ambito.com/finanzas/el-bcra-retomo-las-compras-ritmo-moderado-y-ya-acumulo-mas-us16500-millones-el-ano-n6351882",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.615",
+     "variacion": "▼ $ 2",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.653,76",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "CCL",
+     "valor": "$ 1.746,88",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "Blue (venta)",
+     "valor": "$ 1.670",
+     "variacion": "▲ $ 5",
+     "dir": "up",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "Brecha (CCL)",
+     "valor": "8,2%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "Compras BCRA",
+     "valor": "US$ 38 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "Reservas",
+     "valor": "US$ 48.803 M",
+     "variacion": "▼ US$ 570 M",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "bid",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "El BID prevé financiar a la Argentina con unos US$ 6.000 M en 2027",
+   "resumen": "Unos US$ 4.000 M irían a Nación y provincias con garantía soberana y US$ 2.000 M al sector privado vía BID Invest. El anuncio impulsó a los Bonares en la apertura.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-02",
+   "url": "https://www.ambito.com/los-bonos-argentinos-extienden-el-rebote-el-anuncio-del-bid-el-riesgo-pais-al-borde-los-1000-puntos-n6351626",
+   "cifras": [
+    {
+     "nombre": "Financiamiento BID 2027",
+     "valor": "US$ 6.000 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "anuncio 2/12"
+    },
+    {
+     "nombre": "Apoyo total 2025-2027",
+     "valor": "US$ 18.000 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "anuncio 2/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "brasil",
+   "seccion": "brasil",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Ibovespa cae 1,15% tras la contracción de 0,4% del PIB brasileño",
+   "resumen": "La economía se achicó en el tercer trimestre más de lo esperado. Los bancos (Itaú, Bradesco) fueron los que más pesaron; las tasas futuras bajaron.",
+   "fuente": "InfoMoney",
+   "fecha": "2026-12-02",
+   "url": "https://www.infomoney.com.br/mercados/pib-fraco-traria-uma-boa-noticia-para-bolsa-mas-nao-foi-o-que-aconteceu-entenda/",
+   "cifras": [
+    {
+     "nombre": "Ibovespa",
+     "valor": "172.625",
+     "variacion": "▼ 1,15%",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "PIB 3er trimestre",
+     "valor": "-0,4%",
+     "variacion": "",
+     "dir": "down",
+     "cuando": "dato del 2/12"
+    },
+    {
+     "nombre": "Dólar (R$)",
+     "valor": "5,5873",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 2/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "salesforce-balance",
+   "seccion": "cartera",
+   "tickers": [
+    "CRM"
+   ],
+   "balance": true,
+   "titulo": "Salesforce: ingresos récord, pero la guía del 4° trimestre la hunde 11% fuera de hora",
+   "resumen": "Superó lo esperado en ventas y ganancia por acción y subió la guía anual, pero proyectó menos crecimiento para el último trimestre y para los contratos a 12 meses (cRPO).",
+   "fuente": "Investing.com",
+   "fecha": "2026-12-02",
+   "url": "https://www.investing.com/news/company-news/salesforce-q3-fy27-slides-record-results-ai-surge-shares-sink-on-outlook-93CH-5062908",
+   "cifras": [
+    {
+     "nombre": "CRM",
+     "valor": "US$ 192,37",
+     "variacion": "▼ 10,9% fuera de hora",
+     "dir": "down",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "Ingresos 3T",
+     "valor": "US$ 11.600 M",
+     "variacion": "▲ 13% anual",
+     "dir": "up",
+     "cuando": "balance 2/12"
+    },
+    {
+     "nombre": "Ganancia por acción ajustada",
+     "valor": "US$ 4,14",
+     "variacion": "",
+     "dir": "up",
+     "cuando": "balance 2/12"
+    },
+    {
+     "nombre": "Guía ingresos 4T",
+     "valor": "US$ 12.140-12.290 M",
+     "variacion": "",
+     "dir": "down",
+     "cuando": "balance 2/12"
+    }
+   ],
+   "fuertes": [
+    "Ganancia por acción ajustada de US$ 4,14 contra US$ 3,45 esperados",
+    "Guía anual de ganancia por acción subida a US$ 17,31-17,33"
+   ],
+   "debiles": [
+    "Guía de ingresos del 4T (US$ 12.140-12.290 M) debajo de los US$ 12.340 M esperados",
+    "Flujo de caja libre de US$ 1.500 M, 33% menos que un año antes"
+   ],
+   "motivo": "La guía del 4° trimestre y la desaceleración del cRPO (de 15% a cerca de 10%) quedaron debajo de lo esperado."
+  },
+  {
+   "id": "berkshire",
+   "seccion": "cartera",
+   "tickers": [
+    "BRKB"
+   ],
+   "balance": false,
+   "titulo": "Murió Warren Buffett a los 96 años; Berkshire cerró casi sin cambios en la primera rueda",
+   "resumen": "El anuncio llegó el martes después del cierre. La acción B arrancó en baja y se recuperó; Greg Abel conduce la empresa desde enero.",
+   "fuente": "Fortune",
+   "fecha": "2026-12-02",
+   "url": "https://fortune.com/2026/12/02/warren-buffett-berkshire-hathaway-share-price-day-after-death-prediction/",
+   "cifras": [
+    {
+     "nombre": "BRKB",
+     "valor": "",
+     "variacion": "▲ 0,4%",
+     "dir": "up",
+     "cuando": "cierre 2/12"
+    },
+    {
+     "nombre": "Mínimo de la rueda",
+     "valor": "US$ 567,13",
+     "variacion": "",
+     "dir": "down",
+     "cuando": "9:52 del 2/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [
+  {
+   "ticker": "AVGO",
+   "nombre": "Broadcom",
+   "fecha": "2026-12-09",
+   "momento": "despues"
+  }
+ ],
+ "movimientos": [
+  {
+   "ticker": "CRM",
+   "variacion": "▼ 10,9%",
+   "dir": "down",
+   "cuando": "fuera de hora 2/12"
+  },
+  {
+   "ticker": "INTC",
+   "variacion": "▼ 3,3%",
+   "dir": "down",
+   "cuando": "cierre 2/12"
+  },
+  {
+   "ticker": "NVDA",
+   "variacion": "▼ 3%",
+   "dir": "down",
+   "cuando": "cierre 2/12"
+  },
+  {
+   "ticker": "BMA",
+   "variacion": "▼ 2,9%",
+   "dir": "down",
+   "cuando": "cierre 2/12 (ADR)"
+  },
+  {
+   "ticker": "BBAR",
+   "variacion": "▼ 2,9%",
+   "dir": "down",
+   "cuando": "cierre 2/12 (ADR)"
+  },
+  {
+   "ticker": "LOMA",
+   "variacion": "▲ 3%",
+   "dir": "up",
+   "cuando": "cierre 2/12 (ADR)"
+  },
+  {
+   "ticker": "UNH",
+   "variacion": "▲ 2,5%",
+   "dir": "up",
+   "cuando": "cierre 2/12"
+  },
+  {
+   "ticker": "GGAL",
+   "variacion": "▼ 2,2%",
+   "dir": "down",
+   "cuando": "cierre 2/12 (ADR)"
+  },
+  {
+   "ticker": "V",
+   "variacion": "▲ 1,9%",
+   "dir": "up",
+   "cuando": "cierre 2/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Empleo privado ADP: 76.000 puestos en noviembre",
+   "detalle": "El informe oficial de empleo de EE.UU. se publica el viernes 4/12."
+  },
+  {
+   "titulo": "Agenda de la semana próxima",
+   "detalle": "Decisión de la Fed el miércoles 9/12 e inflación (IPC) de EE.UU. el jueves 10/12."
+  }
+ ],
+ "hoja": "hoja-2026-12-03.png",
+ "hojaFecha": "2026-12-03"
+}
