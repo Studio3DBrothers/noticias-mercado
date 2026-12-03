@@ -21,3 +21,8 @@
 19:41 CRM-3T-FY27: controles del punto 6 OK (sin palabras prohibidas, links https, sin fechas en el semáforo); PDF de 2 hojas y JPG revisados (sin cortes).
 19:41 publicado: analisis/CRM-3T-FY27/ + propuestos/2026-12-02/CRM-3T-FY27/; indice.json validado (todas las carpetas con sus 4 archivos).
 19:41 commit bdf1771 subido a main y verificado con git ls-tree (analisis/CRM-3T-FY27/ con sus 4 archivos). Fin de la corrida POST.
+21:37 corrida programada CONTROL (FECHA 2026-12-02)
+21:37 repo: ya clonado; git fetch + checkout de origin/main (bd7ccf6): OK
+21:37 punto 0: propuestos de los últimos 4 días: solo 2026-12-02/CRM-3T-FY27, ya publicado en indice.json; no hay pendientes.
+21:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 01/12: CRM 8-K Item 2.02 02/12 (ya publicado CRM-3T-FY27) y BABA 6-K 01/12 (ya cubierto por BABA-2T-FY27). Sin balances nuevos.
+21:38 no hay informes para armar en este turno. Fin de la corrida CONTROL.
