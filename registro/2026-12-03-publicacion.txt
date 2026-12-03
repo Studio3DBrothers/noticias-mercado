@@ -5,3 +5,4 @@
 05:52 copiadas hoja-2026-12-03.png, hoja.png, noticias.json y propuestas/2026-12-03/; borradas hojas de más de 7 días (anteriores al 26/11)
 05:52 commit y push a origin/main
 05:52 push OK 5c403c0; verificado con git ls-tree: hoja-2026-12-03.png y noticias.json en origin/main. Sin aviso (publicación correcta).
+08:42:46 [control 8:41] hoja-2026-12-03.png ya está en origin/main: ya publicada, no se hace nada más.
