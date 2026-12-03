@@ -1,0 +1,5 @@
+07:36 corrida programada CONTROL (FECHA 2026-12-03)
+07:36 repo: ya clonado; git fetch + checkout de origin/main (05ae148): OK (add_repo no está disponible)
+07:37 punto 0: propuestos de los últimos 4 días: solo 2026-12-02/CRM-3T-FY27, ya publicado en indice.json; no hay pendientes.
+07:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 02/12: solo CRM 8-K Item 2.02 02/12 (ya publicado CRM-3T-FY27). Sin balances nuevos.
+07:38 no hay informes para armar en este turno. Fin de la corrida CONTROL.
