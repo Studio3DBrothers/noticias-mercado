@@ -18,3 +18,8 @@
 19:37 punto 0: propuestos de los últimos 4 días: solo 2026-12-02/CRM-3T-FY27, ya publicado en indice.json; no hay pendientes.
 19:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 02/12: CRM 8-K Item 2.02 02/12 (ya publicado) y 10-Q 03/12; AXP 8-K 03/12 Items 5.02/7.01 y DIS 8-K 03/12 Items 5.02/8.01 (no son balances); ningún 6-K. Sin balances nuevos.
 19:38 no hay informes para armar en este turno. Fin de la corrida POST.
+21:36 corrida programada CONTROL (FECHA 2026-12-03)
+21:36 repo: ya clonado; git fetch + checkout de origin/main (d27677f): OK (add_repo no está disponible)
+21:37 punto 0: propuestos de los últimos 4 días: solo 2026-12-02/CRM-3T-FY27, ya publicado en indice.json; no hay pendientes.
+21:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 02/12: CRM 8-K Item 2.02 02/12 (ya publicado) y 10-Q 03/12; AXP 8-K 03/12 Items 5.02/7.01 y DIS 8-K 03/12 Items 5.02/8.01 (no son balances); ningún 6-K. Sin balances nuevos.
+21:38 no hay informes para armar en este turno. Fin de la corrida CONTROL.
