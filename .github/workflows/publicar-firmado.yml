@@ -52,7 +52,7 @@ jobs:
     # NOTICIAS_FIRMA es secreto del environment github-pages (Deployment branches: solo main).
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -95,5 +95,16 @@ jobs:
         with:
           path: _sitio
 
+      # El 04/12 la publicación falló dos veces seguidas con "No artifacts named github-pages" (demora de GitHub en
+      # registrar el artefacto recién subido; al re-correr salió bien). Se espera y se reintenta una vez en la misma corrida.
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+      - name: Esperar antes de reintentar
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
