@@ -8,9 +8,9 @@ on:
   push:
     branches: [main]
   # Los push que hacen las tareas automáticas (la hoja diaria) no disparan workflows:
-  # cada 10 minutos se mira si main cambió desde lo publicado y, si cambió, se publica firmado.
+  # cada hora (minuto 17) se mira si main cambió desde lo publicado y, si cambió, se publica firmado.
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
