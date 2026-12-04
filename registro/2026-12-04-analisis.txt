@@ -8,3 +8,8 @@
 13:37 punto 0: propuestos de los últimos 4 días: solo 2026-12-02/CRM-3T-FY27, ya publicado en indice.json; no hay pendientes.
 13:39 SEC submissions (49 empresas, User-Agent autorizado) desde el 03/12: TSLA 8-K 04/12 Item 5.07; GGAL 6-K 04/12 (demanda colectiva contra Banco Galicia, no es balance); BABA 6-K 04/12 (Monthly Return de acciones de Hong Kong, no es balance); CRM 10-Q, AXP y DIS 8-K del 03/12 ya revisados. Sin balances nuevos.
 13:40 no hay informes para armar en este turno. Fin de la corrida PRE.
+15:36 corrida programada CONTROL (FECHA 2026-12-04)
+15:36 repo: ya clonado; git fetch + checkout de origin/main (06d2c9f): OK
+15:37 punto 0: propuestos de los últimos 4 días: solo 2026-12-02/CRM-3T-FY27, ya publicado en indice.json; no hay pendientes.
+15:39 SEC submissions (49 empresas, User-Agent autorizado) desde el 03/12: sin presentaciones nuevas desde el turno PRE (TSLA 8-K Item 5.07; GGAL y BABA 6-K sin balance; CRM 10-Q, AXP y DIS 8-K del 03/12 ya revisados). Sin balances nuevos.
+15:39 no hay informes para armar en este turno. Fin de la corrida CONTROL.
