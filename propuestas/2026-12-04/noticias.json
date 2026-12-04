@@ -1,0 +1,426 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-04T05:49:44-03:00",
+ "titular": {
+  "titulo": "El Merval cae 2,7% con el dólar en su máximo del año y el ruido de Brasil; Wall Street queda mixta y el Dow corta su racha",
+  "bajada": "En Buenos Aires bajaron Telecom, YPF y los bancos, aunque el riesgo país cedió desde 1.054 puntos. En Nueva York subieron los chips y la ciberseguridad tras una alerta sobre cifrado; el Ibovespa perdió 1,11% por dudas fiscales."
+ },
+ "noticias": [
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "TECO2",
+    "YPFD",
+    "SUPV",
+    "BBAR",
+    "BMA",
+    "CEPU",
+    "GLOB",
+    "IRSA",
+    "LOMA",
+    "METR",
+    "PAMP"
+   ],
+   "balance": false,
+   "titulo": "Merval: baja de 2,7% con Telecom, YPF y los bancos; el riesgo país se aleja de los 1.000",
+   "resumen": "El panel líder cayó junto con la suba del dólar y el contagio de Brasil. El riesgo país tocó 1.054 puntos en la apertura y luego bajó a 984; los bonos en dólares cedieron 0,3% en promedio.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-03",
+   "url": "https://www.infobae.com/economia/2026/12/03/jornada-financiera-el-riesgo-pais-se-alejo-de-los-1000-puntos-y-las-acciones-argentinas-cayeron-hasta-6-en-wall-street/",
+   "cifras": [
+    {
+     "nombre": "Merval",
+     "valor": "81.279",
+     "variacion": "▼ 2,7%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "Riesgo país",
+     "valor": "984 pb",
+     "variacion": "▼ 12 pb",
+     "dir": "down",
+     "cuando": "tarde 3/12"
+    },
+    {
+     "nombre": "TEO (ADR)",
+     "valor": "",
+     "variacion": "▼ 6%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "YPF (ADR)",
+     "valor": "",
+     "variacion": "▼ 4,9%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "SUPV (ADR)",
+     "valor": "",
+     "variacion": "▼ 4,3%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "GLOB",
+     "valor": "",
+     "variacion": "▼ 3%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "IRS (ADR)",
+     "valor": "",
+     "variacion": "▲ 2,5%",
+     "dir": "up",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "LOMA (ADR)",
+     "valor": "",
+     "variacion": "▲ 0,9%",
+     "dir": "up",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "TECO2",
+     "valor": "",
+     "variacion": "▼ 6,5%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "BBAR",
+     "valor": "",
+     "variacion": "▼ 3,8%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "BMA",
+     "valor": "",
+     "variacion": "▼ 3,2%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "CEPU",
+     "valor": "",
+     "variacion": "▼ 3,2%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "METR",
+     "valor": "",
+     "variacion": "▲ 1,3%",
+     "dir": "up",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "PAMP",
+     "valor": "",
+     "variacion": "▲ 0,9%",
+     "dir": "up",
+     "cuando": "cierre 3/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": [],
+   "motivo": "Pesaron la suba del dólar a un máximo del año y el contagio de Brasil, donde el gobierno descartó recortar gastos."
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el mayorista marca un nuevo máximo del año y el BCRA compra US$ 61 M",
+   "resumen": "El mayorista subió $ 3 y el minorista del Nación llegó a un récord nominal. El BCRA hiló su segunda compra y las reservas subieron US$ 363 M, ayudadas por el oro.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-03",
+   "url": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us100-millones-el-mes-y-las-reservas-volvieron-superar-los-us49000-millones-n6352342",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.618",
+     "variacion": "▲ $ 3",
+     "dir": "up",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "Oficial BNA (venta)",
+     "valor": "$ 1.645",
+     "variacion": "▲ $ 5",
+     "dir": "up",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.656,21",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "CCL",
+     "valor": "$ 1.751,99",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "Brecha (CCL)",
+     "valor": "8,3%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "Compras BCRA",
+     "valor": "US$ 61 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "Reservas",
+     "valor": "US$ 49.166 M",
+     "variacion": "▲ US$ 363 M",
+     "dir": "up",
+     "cuando": "cierre 3/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [
+    "AMD",
+    "NVDA",
+    "CRM"
+   ],
+   "balance": false,
+   "titulo": "Wall Street mixta: el Dow corta siete subas y los chips y la ciberseguridad empujan al Nasdaq",
+   "resumen": "Una alerta oficial sobre vulnerabilidades de cifrado impulsó a las firmas de ciberseguridad. El índice de semiconductores subió 3,9%; Salesforce pesó sobre el Dow y salud quedó atrás.",
+   "fuente": "The Motley Fool",
+   "fecha": "2026-12-03",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
+   "cifras": [
+    {
+     "nombre": "Dow Jones",
+     "valor": "51.156,87",
+     "variacion": "▼ 0,20%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "S&P 500",
+     "valor": "7.405,98",
+     "variacion": "▲ 0,06%",
+     "dir": "up",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "24.773,02",
+     "variacion": "▲ 0,34%",
+     "dir": "up",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "AMD",
+     "valor": "",
+     "variacion": "▲ 7,14%",
+     "dir": "up",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "CRM",
+     "valor": "",
+     "variacion": "▼ 4,93%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "NVDA",
+     "valor": "",
+     "variacion": "▼ 0,81%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "fed-tasas",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Fed: el mercado da por hecha una suba de 0,25 punto el 9 de diciembre",
+   "resumen": "La tasa está entre 3,75% y 4% y los futuros asignan casi toda la probabilidad a una suba. El bono del Tesoro a 10 años sigue por encima de 5%.",
+   "fuente": "24/7 Wall St.",
+   "fecha": "2026-11-30",
+   "url": "https://247wallst.com/investing/2026/11/30/bond-buyers-are-pulling-the-10-year-treasury-yield-lower-even-as-the-fed-gets-ready-to-hike/",
+   "cifras": [
+    {
+     "nombre": "Tasa Fed",
+     "valor": "3,75% a 4%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "vigente"
+    },
+    {
+     "nombre": "Bono 10 años",
+     "valor": "5,07%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 3/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "brasil",
+   "seccion": "brasil",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Ibovespa cae 1,11% y el dólar salta 1,77% tras descartar Lula un freno al gasto",
+   "resumen": "El gobierno frenó la propuesta de limitar el crecimiento del gasto en salud y educación. Se sumó a un PIB en baja y a una producción industrial débil; subieron las tasas futuras.",
+   "fuente": "Exame",
+   "fecha": "2026-12-03",
+   "url": "https://exame.com/invest/mercados/ibovespa-hoje-03-12-2026/",
+   "cifras": [
+    {
+     "nombre": "Ibovespa",
+     "valor": "170.703",
+     "variacion": "▼ 1,11%",
+     "dir": "down",
+     "cuando": "cierre 3/12"
+    },
+    {
+     "nombre": "Dólar (R$)",
+     "valor": "5,686",
+     "variacion": "▲ 1,77%",
+     "dir": "up",
+     "cuando": "cierre 3/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [
+  {
+   "ticker": "AVGO",
+   "nombre": "Broadcom",
+   "fecha": "2026-12-09",
+   "momento": "despues"
+  }
+ ],
+ "movimientos": [
+  {
+   "ticker": "AMD",
+   "variacion": "▲ 7,14%",
+   "dir": "up",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "TECO2",
+   "variacion": "▼ 6,5%",
+   "dir": "down",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "YPFD",
+   "variacion": "▼ 4,9%",
+   "dir": "down",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "CRM",
+   "variacion": "▼ 4,93%",
+   "dir": "down",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "SUPV",
+   "variacion": "▼ 4,5%",
+   "dir": "down",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "BBAR",
+   "variacion": "▼ 3,8%",
+   "dir": "down",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "BMA",
+   "variacion": "▼ 3,2%",
+   "dir": "down",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "CEPU",
+   "variacion": "▼ 3,2%",
+   "dir": "down",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "GLOB",
+   "variacion": "▼ 3%",
+   "dir": "down",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "IRSA",
+   "variacion": "▲ 2,5%",
+   "dir": "up",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "METR",
+   "variacion": "▲ 1,3%",
+   "dir": "up",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "LOMA",
+   "variacion": "▲ 1,1%",
+   "dir": "up",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "PAMP",
+   "variacion": "▲ 0,9%",
+   "dir": "up",
+   "cuando": "cierre 3/12"
+  },
+  {
+   "ticker": "NVDA",
+   "variacion": "▼ 0,81%",
+   "dir": "down",
+   "cuando": "cierre 3/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Bitcoin se hunde más de 12%",
+   "detalle": "Perforó US$ 53.000 tras un llamado de grandes tecnológicas a migrar a cifrado poscuántico."
+  },
+  {
+   "titulo": "El oro sube más de 2%",
+   "detalle": "Avanzó en la rueda del jueves mientras se desplomaba el bitcoin."
+  }
+ ],
+ "hoja": "hoja-2026-12-04.png",
+ "hojaFecha": "2026-12-04"
+}
