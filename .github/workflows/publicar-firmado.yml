@@ -1,0 +1,72 @@
+# Publica el sitio (GitHub Pages) con noticias.json FIRMADO.
+# La firma se genera en el mismo despliegue que la hoja: nunca hay hoja nueva con firma vieja.
+# noticias.sig = base64 de los 64 bytes de la firma Ed25519 sobre los bytes exactos de noticias.json.
+# Cada imagen hoja*.png lleva su hoja*.png.sig con el mismo formato.
+name: Publicar sitio firmado
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  firmar-y-publicar:
+    # Solo main: workflow_dispatch deja elegir rama y no se firma la hoja de otra.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    # NOTICIAS_FIRMA es secreto del environment github-pages (Deployment branches: solo main).
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Firmar noticias.json
+        env:
+          NOTICIAS_FIRMA: ${{ secrets.NOTICIAS_FIRMA }}
+        run: |
+          node --input-type=module -e '
+            import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+            import { createPrivateKey, createPublicKey, sign, verify } from "node:crypto";
+            const pem = process.env.NOTICIAS_FIRMA;
+            if (!pem) { console.error("Falta el secreto NOTICIAS_FIRMA"); process.exit(1); }
+            const clave = createPrivateKey(pem);
+            if (clave.asymmetricKeyType !== "ed25519") { console.error("La clave no es Ed25519"); process.exit(1); }
+            const archivos = ["noticias.json", ...readdirSync(".").filter((f) => /^hoja[a-z0-9-]*\.png$/.test(f))];
+            for (const f of archivos) {
+              const datos = readFileSync(f);
+              if (f === "noticias.json") {
+                try { JSON.parse(datos.toString("utf8")); } catch { console.error("noticias.json no es JSON válido: no se firma ni se publica"); process.exit(1); }
+              }
+              const firma = sign(null, datos, clave);
+              if (firma.length !== 64 || !verify(null, datos, createPublicKey(clave), firma)) { console.error("La firma no verifica: " + f); process.exit(1); }
+              writeFileSync(f === "noticias.json" ? "noticias.sig" : f + ".sig", firma.toString("base64") + "\n");
+            }
+            console.log("Firmados:", archivos.length);
+            const pub = createPublicKey(clave).export({ format: "der", type: "spki" }).subarray(-32).toString("base64");
+            console.log("Firmado. Clave pública:", pub);
+          '
+
+      - name: Armar el sitio
+        run: |
+          mkdir -p _sitio
+          rsync -a --exclude='.git' --exclude='.github' --exclude='_sitio' ./ _sitio/
+          touch _sitio/.nojekyll
+
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _sitio
+
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
