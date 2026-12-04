@@ -4,3 +4,4 @@
 05:50:45 hoja renderizada (Playwright 1080 px, escala 2, 2160x3380); Merval -2,7% = día movido, ventana doble; revisión: corregidos 'US$ 61 M' partido, etiqueta de Brasil cortada (choque de clase CSS), índices repetidos en Wall Street y título valorativo de Brasil; re-render OK
 05:50:45 copiadas hoja-2026-12-04.png, hoja.png, noticias.json y propuestas/2026-12-04/; borradas hojas de más de 7 días (anteriores al 27/11)
 05:50:45 commit y push a origin/main
+05:50:52 push OK 75602c4; verificado con git ls-tree: hoja-2026-12-04.png y noticias.json en origin/main. Sin aviso (publicación correcta).
