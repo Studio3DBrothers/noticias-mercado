@@ -5,3 +5,4 @@
 05:55 hoja renderizada (Playwright 1080 px, escala 2); Merval +2,5% = día movido, ventana doble; revisión: corregidos precio de Nvidia partido, etiqueta de Brasil corrida (choque de clase CSS .br), hueco en Wall Street y 'US$ 50.000' partido; re-render OK
 05:55 copiadas hoja-2026-12-05.png, hoja.png, noticias.json y propuestas/2026-12-05/; borradas hojas de más de 7 días (anteriores al 28/11)
 05:55 commit y push a origin/main
+05:55 push OK bf33df1; verificado con git ls-tree: hoja-2026-12-05.png y noticias.json en origin/main. Sin aviso (publicación correcta).
