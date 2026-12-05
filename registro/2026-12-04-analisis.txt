@@ -18,3 +18,8 @@
 19:37 punto 0: propuestos de los últimos 4 días: solo 2026-12-02/CRM-3T-FY27, ya publicado en indice.json; no hay pendientes.
 19:37 SEC submissions (49 empresas, User-Agent autorizado) desde el 03/12: nuevos desde el turno CONTROL: NVDA NT 10-Q 04/12 (aviso de presentación tardía del 10-Q del trimestre cerrado el 25/10/2026 por una investigación independiente del directorio; no es un balance nuevo); AMZN 8-K 04/12 Items 8.01/9.01 (no es Item 2.02). Ningún 8-K Item 2.02 ni 6-K con balance. Sin balances nuevos.
 19:37 no hay informes para armar en este turno. Fin de la corrida POST.
+21:36 corrida programada CONTROL (FECHA 2026-12-04)
+21:36 repo: ya clonado; git fetch + checkout de origin/main (e0ff51e): OK
+21:37 punto 0: propuestos de los últimos 4 días: solo 2026-12-02/CRM-3T-FY27, ya publicado en indice.json; no hay pendientes.
+21:36 SEC submissions (49 empresas, User-Agent autorizado) desde el 03/12: sin presentaciones relevantes nuevas desde el turno POST (solo formularios 4, 144 y 424B2/FWP de BAC; NVDA NT 10-Q y AMZN 8-K Items 8.01/9.01 ya revisados). Ningún 8-K Item 2.02 ni 6-K con balance. Sin balances nuevos.
+21:36 no hay informes para armar en este turno. Fin de la corrida CONTROL.
