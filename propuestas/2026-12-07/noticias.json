@@ -1,0 +1,342 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-07T06:40:00-03:00",
+ "titular": {
+  "titulo": "Wall Street cierra una semana plana tras el golpe a los chips, el Merval cede 0,7% y el Ibovespa 3,56%; el miércoles deciden la Fed y el Copom",
+  "bajada": "El viernes el Nasdaq cayó 2,37% y borró lo ganado; acá el Merval rebotó 2,5% y el riesgo país terminó la semana en 923. Semana corta en Argentina: el martes 8 es feriado y el jueves sale la inflación de EE.UU."
+ },
+ "noticias": [
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "SUPV",
+    "BMA"
+   ],
+   "balance": false,
+   "titulo": "Merval: el rebote de 2,5% del viernes no alcanza y cierra la semana con baja de 0,7%",
+   "resumen": "El índice terminó en 83.318 puntos tras una semana de tensión con los bonos. El riesgo país bajó 37 puntos en la semana, a 923, luego de tocar los 1.000 el jueves.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-05",
+   "url": "https://www.infobae.com/economia/2026/12/05/semana-financiera-el-riesgo-pais-bajo-tras-varias-ruedas-de-tension-el-dolar-siguio-firme-y-las-acciones-rebotaron-al-cierre/",
+   "cifras": [
+    {
+     "nombre": "Merval",
+     "valor": "83.318",
+     "variacion": "▲ 2,5%",
+     "dir": "up",
+     "cuando": "cierre 4/12"
+    },
+    {
+     "nombre": "Merval semana",
+     "valor": "",
+     "variacion": "▼ 0,7%",
+     "dir": "down",
+     "cuando": "semana al 4/12"
+    },
+    {
+     "nombre": "Riesgo país",
+     "valor": "923 pb",
+     "variacion": "▼ 37 pb",
+     "dir": "down",
+     "cuando": "semana al 4/12"
+    },
+    {
+     "nombre": "SUPV (ADR)",
+     "valor": "",
+     "variacion": "▲ 8,8%",
+     "dir": "up",
+     "cuando": "cierre 4/12"
+    },
+    {
+     "nombre": "BMA (ADR)",
+     "valor": "",
+     "variacion": "▲ 4,7%",
+     "dir": "up",
+     "cuando": "cierre 4/12"
+    },
+    {
+     "nombre": "AO29 semana",
+     "valor": "",
+     "variacion": "▼ 4,6%",
+     "dir": "down",
+     "cuando": "semana al 4/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el mayorista sube $ 16 en la semana a $ 1.621 y el BCRA compra US$ 241 M",
+   "resumen": "El oficial siguió firme mientras los financieros quedaron estables. Las reservas subieron US$ 553 M en la semana. El lunes no hay liquidación y el martes es feriado.",
+   "fuente": "Perfil",
+   "fecha": "2026-12-04",
+   "url": "https://www.perfil.com/economia/el-riesgo-pais-baja-a-969-puntos-y-el-dolar-vuelve-a-1645-mientras-el-mercado-se-prepara-para-los-feriados-aeXHT8I7ljiE",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.621",
+     "variacion": "▲ $ 16",
+     "dir": "up",
+     "cuando": "semana al 4/12"
+    },
+    {
+     "nombre": "Oficial BNA (venta)",
+     "valor": "$ 1.645",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 4/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.659",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 4/12"
+    },
+    {
+     "nombre": "CCL",
+     "valor": "$ 1.750",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 4/12"
+    },
+    {
+     "nombre": "Reservas",
+     "valor": "US$ 49.251 M",
+     "variacion": "▲ US$ 553 M",
+     "dir": "up",
+     "cuando": "semana al 4/12"
+    },
+    {
+     "nombre": "Compras BCRA",
+     "valor": "US$ 241 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "semana al 4/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "wall-street-semana",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Wall Street termina la semana sin cambios: la caída de los chips del viernes borra las subas",
+   "resumen": "El S&P 500 y el Dow cerraron la semana prácticamente planos y el Nasdaq apenas arriba, luego de que la venta de tecnológicas del viernes anulara lo ganado.",
+   "fuente": "AP (Yahoo Finance)",
+   "fecha": "2026-12-04",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
+   "cifras": [
+    {
+     "nombre": "S&P 500",
+     "valor": "7.297,07",
+     "variacion": "▼ 0,01%",
+     "dir": "flat",
+     "cuando": "semana al 4/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "24.186,78",
+     "variacion": "▲ 0,2%",
+     "dir": "up",
+     "cuando": "semana al 4/12"
+    },
+    {
+     "nombre": "Dow Jones",
+     "valor": "50.760,79",
+     "variacion": "▼ 0,03%",
+     "dir": "flat",
+     "cuando": "semana al 4/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.772,90",
+     "variacion": "▲ 0,8%",
+     "dir": "up",
+     "cuando": "semana al 4/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "fed",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Fed: el miércoles 9/12 decide tasas y el mercado da casi por hecha una suba de 0,25 punto",
+   "resumen": "Los futuros asignan cerca de 96% a una suba que llevaría la tasa a 4%-4,25%. El jueves 10/12 sale la inflación minorista de noviembre.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-06",
+   "url": "https://www.ambito.com/economia/la-inflacion-eeuu-sigue-firme-y-el-mercado-se-prepara-una-suba-tasas-diciembre-n6349170",
+   "cifras": [
+    {
+     "nombre": "Chances de suba 0,25",
+     "valor": "96%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "CME FedWatch"
+    },
+    {
+     "nombre": "Tasa actual",
+     "valor": "3,75%-4%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "desde octubre"
+    },
+    {
+     "nombre": "PCE núcleo (oct.)",
+     "valor": "3,3% anual",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "dato de octubre"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "brasil",
+   "seccion": "brasil",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Ibovespa: cuarta baja seguida y semana de -3,56%; el miércoles decide el Copom",
+   "resumen": "Pesó la postergación al lunes 7/12 del envío de la segunda parte del ajuste fiscal y la caída de los bancos. El real se debilitó cerca de 3,5% en la semana.",
+   "fuente": "Money Times",
+   "fecha": "2026-12-04",
+   "url": "https://moneytimes.com.br/ibovespa-4-12-26-lils",
+   "cifras": [
+    {
+     "nombre": "Ibovespa",
+     "valor": "170.284",
+     "variacion": "▼ 0,25%",
+     "dir": "down",
+     "cuando": "cierre 4/12"
+    },
+    {
+     "nombre": "Ibovespa semana",
+     "valor": "",
+     "variacion": "▼ 3,56%",
+     "dir": "down",
+     "cuando": "semana al 4/12"
+    },
+    {
+     "nombre": "Dólar / real",
+     "valor": "R$ 5,7084",
+     "variacion": "▲ 0,39%",
+     "dir": "up",
+     "cuando": "cierre 4/12"
+    },
+    {
+     "nombre": "Selic",
+     "valor": "13,75%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "Copom 9/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "bitcoin",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Bitcoin rebota a más de US$ 48.000 tras tocar US$ 41.400",
+   "resumen": "OpenAI y Anthropic bajaron el tono a los temores sobre la seguridad del cifrado y el bitcoin se recuperó el fin de semana, después de perder cerca de 25% en la semana.",
+   "fuente": "CoinDesk",
+   "fecha": "2026-12-06",
+   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+   "cifras": [
+    {
+     "nombre": "Bitcoin",
+     "valor": "más de US$ 48.000",
+     "variacion": "",
+     "dir": "up",
+     "cuando": "6/12"
+    },
+    {
+     "nombre": "Mínimo de la semana",
+     "valor": "US$ 41.400",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "5/12"
+    },
+    {
+     "nombre": "Bitcoin semana",
+     "valor": "",
+     "variacion": "▼ 25%",
+     "dir": "down",
+     "cuando": "semana al 5/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "meli-banco",
+   "seccion": "cartera",
+   "tickers": [
+    "MELI"
+   ],
+   "balance": false,
+   "titulo": "Mercado Libre obtiene la autorización del BCRA para crear su banco",
+   "resumen": "Es la primera licencia bancaria nueva desde 2020. La empresa estima empezar a operar como banco digital a fines de 2027 o en 2028, con cuenta sueldo como primer producto.",
+   "fuente": "Forbes Argentina",
+   "fecha": "2026-12-01",
+   "url": "https://www.forbesargentina.com/negocios/mercado-libre-ya-banco-una-licencia-inedita-2020-empezara-operar-fines-2027-n103720",
+   "cifras": [],
+   "fuertes": [],
+   "debiles": []
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [
+  {
+   "ticker": "AVGO",
+   "nombre": "Broadcom",
+   "fecha": "2026-12-09",
+   "momento": "despues"
+  },
+  {
+   "ticker": "ORCL",
+   "nombre": "Oracle",
+   "fecha": "2026-12-14",
+   "momento": "despues"
+  }
+ ],
+ "movimientos": [
+  {
+   "ticker": "SUPV",
+   "variacion": "▲ 8,8%",
+   "dir": "up",
+   "cuando": "cierre 4/12"
+  },
+  {
+   "ticker": "BMA",
+   "variacion": "▲ 4,7%",
+   "dir": "up",
+   "cuando": "cierre 4/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "BID: US$ 4.000 M en garantías",
+   "detalle": "El organismo anunció garantías para emisiones de deuda, lo que despeja dudas sobre los pagos de 2027."
+  },
+  {
+   "titulo": "FMI: desembolso pendiente",
+   "detalle": "Un giro de US$ 900 M depende de la aprobación de la tercera revisión del acuerdo."
+  }
+ ],
+ "hoja": "hoja-2026-12-07.png",
+ "hojaFecha": "2026-12-07"
+}

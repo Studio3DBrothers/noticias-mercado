@@ -1,9 +1,9 @@
 {
  "formato": "noticias-mercado/1",
- "generado": "2026-12-05T06:20:00-03:00",
+ "generado": "2026-12-07T06:40:00-03:00",
  "titular": {
-  "titulo": "El Nasdaq cae 2,37% por la venta de chips e IA y Nvidia se hunde 7,8%; el Merval se despega y sube 2,5%",
-  "bajada": "Un dato de empleo flojo bajó las tasas del Tesoro y alivió a los bonos argentinos: el riesgo país cayó a 923. El Ibovespa cedió 0,25% y cerró una semana de -3,56% a la espera del paquete fiscal."
+  "titulo": "Wall Street cierra una semana plana tras el golpe a los chips, el Merval cede 0,7% y el Ibovespa 3,56%; el miércoles deciden la Fed y el Copom",
+  "bajada": "El viernes el Nasdaq cayó 2,37% y borró lo ganado; acá el Merval rebotó 2,5% y el riesgo país terminó la semana en 923. Semana corta en Argentina: el martes 8 es feriado y el jueves sale la inflación de EE.UU."
  },
  "noticias": [
   {
@@ -11,108 +11,56 @@
    "seccion": "argentina",
    "tickers": [
     "SUPV",
-    "BMA",
-    "LOMA",
-    "GGAL",
-    "GLOB",
-    "BBAR",
-    "YPFD",
-    "BYMA",
-    "TGNO4",
-    "MELI",
-    "TECO2",
-    "ALUA"
+    "BMA"
    ],
    "balance": false,
-   "titulo": "Merval: sube 2,5% y los ADR rebotan hasta 8,7% mientras el riesgo país baja a 923",
-   "resumen": "Los activos argentinos se despegaron de la caída de Wall Street: el alivio en las tasas del Tesoro tras el dato de empleo impulsó a bancos y bonos. Los Globales subieron hasta 3,3%.",
+   "titulo": "Merval: el rebote de 2,5% del viernes no alcanza y cierra la semana con baja de 0,7%",
+   "resumen": "El índice terminó en 83.318 puntos tras una semana de tensión con los bonos. El riesgo país bajó 37 puntos en la semana, a 923, luego de tocar los 1.000 el jueves.",
    "fuente": "Infobae",
-   "fecha": "2026-12-04",
-   "url": "https://www.infobae.com/economia/2026/12/04/jornada-financiera-el-riesgo-pais-bajo-con-fuerza-y-las-acciones-argentinas-rebotaron-hasta-8-en-wall-street/",
+   "fecha": "2026-12-05",
+   "url": "https://www.infobae.com/economia/2026/12/05/semana-financiera-el-riesgo-pais-bajo-tras-varias-ruedas-de-tension-el-dolar-siguio-firme-y-las-acciones-rebotaron-al-cierre/",
    "cifras": [
     {
      "nombre": "Merval",
-     "valor": "83.337",
+     "valor": "83.318",
      "variacion": "▲ 2,5%",
      "dir": "up",
      "cuando": "cierre 4/12"
     },
     {
+     "nombre": "Merval semana",
+     "valor": "",
+     "variacion": "▼ 0,7%",
+     "dir": "down",
+     "cuando": "semana al 4/12"
+    },
+    {
      "nombre": "Riesgo país",
      "valor": "923 pb",
-     "variacion": "▼ 61 pb",
+     "variacion": "▼ 37 pb",
      "dir": "down",
-     "cuando": "cierre 4/12"
+     "cuando": "semana al 4/12"
     },
     {
      "nombre": "SUPV (ADR)",
      "valor": "",
-     "variacion": "▲ 8,7%",
+     "variacion": "▲ 8,8%",
      "dir": "up",
      "cuando": "cierre 4/12"
     },
     {
      "nombre": "BMA (ADR)",
-     "valor": "US$ 52,08",
-     "variacion": "▲ 4,6%",
-     "dir": "up",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "LOMA (ADR)",
-     "valor": "US$ 9,48",
-     "variacion": "▲ 4,6%",
-     "dir": "up",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "GGAL (ADR)",
-     "valor": "US$ 27,41",
-     "variacion": "▲ 4,2%",
-     "dir": "up",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "GLOB",
      "valor": "",
-     "variacion": "▲ 3,7%",
+     "variacion": "▲ 4,7%",
      "dir": "up",
      "cuando": "cierre 4/12"
     },
     {
-     "nombre": "MELI",
-     "valor": "US$ 1.480,21",
-     "variacion": "▼ 1,1%",
+     "nombre": "AO29 semana",
+     "valor": "",
+     "variacion": "▼ 4,6%",
      "dir": "down",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "SUPV",
-     "valor": "",
-     "variacion": "▲ 7,6%",
-     "dir": "up",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "BYMA",
-     "valor": "",
-     "variacion": "▲ 3,7%",
-     "dir": "up",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "TECO2",
-     "valor": "",
-     "variacion": "▼ 1,7%",
-     "dir": "down",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "ALUA",
-     "valor": "",
-     "variacion": "▼ 1,6%",
-     "dir": "down",
-     "cuando": "cierre 4/12"
+     "cuando": "semana al 4/12"
     }
    ],
    "fuertes": [],
@@ -123,220 +71,147 @@
    "seccion": "argentina",
    "tickers": [],
    "balance": false,
-   "titulo": "Dólar: el mayorista sube $ 3 a otro máximo nominal y el BCRA compra US$ 30 M",
-   "resumen": "El mayorista cerró en un récord nominal mientras el minorista del Nación quedó estable. Los dólares financieros casi no se movieron y la brecha con el CCL rondó el 8%.",
-   "fuente": "Infobae",
+   "titulo": "Dólar: el mayorista sube $ 16 en la semana a $ 1.621 y el BCRA compra US$ 241 M",
+   "resumen": "El oficial siguió firme mientras los financieros quedaron estables. Las reservas subieron US$ 553 M en la semana. El lunes no hay liquidación y el martes es feriado.",
+   "fuente": "Perfil",
    "fecha": "2026-12-04",
-   "url": "https://www.infobae.com/economia/2026/12/05/semana-financiera-el-riesgo-pais-bajo-tras-varias-ruedas-de-tension-el-dolar-siguio-firme-y-las-acciones-rebotaron-al-cierre/",
+   "url": "https://www.perfil.com/economia/el-riesgo-pais-baja-a-969-puntos-y-el-dolar-vuelve-a-1645-mientras-el-mercado-se-prepara-para-los-feriados-aeXHT8I7ljiE",
    "cifras": [
     {
      "nombre": "Mayorista",
      "valor": "$ 1.621",
-     "variacion": "▲ $ 3",
+     "variacion": "▲ $ 16",
      "dir": "up",
-     "cuando": "cierre 4/12"
+     "cuando": "semana al 4/12"
     },
     {
      "nombre": "Oficial BNA (venta)",
      "valor": "$ 1.645",
-     "variacion": "=",
+     "variacion": "",
      "dir": "flat",
      "cuando": "cierre 4/12"
     },
     {
      "nombre": "MEP",
-     "valor": "$ 1.658,94",
-     "variacion": "▲ 0,1%",
-     "dir": "up",
+     "valor": "$ 1.659",
+     "variacion": "",
+     "dir": "flat",
      "cuando": "cierre 4/12"
     },
     {
      "nombre": "CCL",
-     "valor": "$ 1.750,84",
-     "variacion": "▲ 0,18%",
-     "dir": "up",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "Blue (venta)",
-     "valor": "$ 1.660",
-     "variacion": "▼ $ 5",
-     "dir": "down",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "Brecha (CCL)",
-     "valor": "8,2%",
+     "valor": "$ 1.750",
      "variacion": "",
      "dir": "flat",
      "cuando": "cierre 4/12"
+    },
+    {
+     "nombre": "Reservas",
+     "valor": "US$ 49.251 M",
+     "variacion": "▲ US$ 553 M",
+     "dir": "up",
+     "cuando": "semana al 4/12"
     },
     {
      "nombre": "Compras BCRA",
-     "valor": "US$ 30 M",
+     "valor": "US$ 241 M",
      "variacion": "",
      "dir": "flat",
-     "cuando": "cierre 4/12"
+     "cuando": "semana al 4/12"
     }
    ],
    "fuertes": [],
    "debiles": []
   },
   {
-   "id": "wall-street",
+   "id": "wall-street-semana",
    "seccion": "eeuu",
-   "tickers": [
-    "AMD",
-    "AVGO",
-    "MSFT",
-    "GOOGL",
-    "AMZN"
-   ],
+   "tickers": [],
    "balance": false,
-   "titulo": "Wall Street cae: el Nasdaq pierde 2,37% por una nueva ola de ventas en IA y chips",
-   "resumen": "Pesaron un reporte de que OpenAI quedó por debajo de su meta de ingresos y las dudas sobre Nvidia. AMD y Broadcom bajaron cerca de 8% y el VIX saltó más de 17%.",
-   "fuente": "The Motley Fool (Yahoo Finance)",
+   "titulo": "Wall Street termina la semana sin cambios: la caída de los chips del viernes borra las subas",
+   "resumen": "El S&P 500 y el Dow cerraron la semana prácticamente planos y el Nasdaq apenas arriba, luego de que la venta de tecnológicas del viernes anulara lo ganado.",
+   "fuente": "AP (Yahoo Finance)",
    "fecha": "2026-12-04",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-4-221155314.html",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
    "cifras": [
-    {
-     "nombre": "Nasdaq",
-     "valor": "24.186,78",
-     "variacion": "▼ 2,37%",
-     "dir": "down",
-     "cuando": "cierre 4/12"
-    },
     {
      "nombre": "S&P 500",
      "valor": "7.297,07",
-     "variacion": "▼ 1,47%",
-     "dir": "down",
-     "cuando": "cierre 4/12"
+     "variacion": "▼ 0,01%",
+     "dir": "flat",
+     "cuando": "semana al 4/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "24.186,78",
+     "variacion": "▲ 0,2%",
+     "dir": "up",
+     "cuando": "semana al 4/12"
     },
     {
      "nombre": "Dow Jones",
      "valor": "50.760,79",
-     "variacion": "▼ 0,77%",
-     "dir": "down",
-     "cuando": "cierre 4/12"
+     "variacion": "▼ 0,03%",
+     "dir": "flat",
+     "cuando": "semana al 4/12"
     },
     {
-     "nombre": "VIX",
-     "valor": "21,67",
-     "variacion": "▲ 17,4%",
+     "nombre": "Russell 2000",
+     "valor": "2.772,90",
+     "variacion": "▲ 0,8%",
      "dir": "up",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "AMD",
-     "valor": "US$ 451,14",
-     "variacion": "▼ 8,01%",
-     "dir": "down",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "AVGO",
-     "valor": "US$ 317,18",
-     "variacion": "▼ 7,82%",
-     "dir": "down",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "MSFT",
-     "valor": "",
-     "variacion": "▼ 3,7%",
-     "dir": "down",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "GOOGL",
-     "valor": "",
-     "variacion": "▼ 2,2%",
-     "dir": "down",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "AMZN",
-     "valor": "",
-     "variacion": "▼ 1,6%",
-     "dir": "down",
-     "cuando": "cierre 4/12"
+     "cuando": "semana al 4/12"
     }
    ],
    "fuertes": [],
    "debiles": []
   },
   {
-   "id": "empleo-fed",
+   "id": "fed",
    "seccion": "eeuu",
    "tickers": [],
    "balance": false,
-   "titulo": "Empleo y Fed: se perdieron 6.000 puestos en noviembre y el mercado descarta una suba de 0,5 punto",
-   "resumen": "Se esperaban 90.000 empleos nuevos; el desempleo bajó a 4,0%. Sigue descontada una suba de tasas el 9/12, pero no una de medio punto. El bono a 10 años bajó a 5,02%.",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-04",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+   "titulo": "Fed: el miércoles 9/12 decide tasas y el mercado da casi por hecha una suba de 0,25 punto",
+   "resumen": "Los futuros asignan cerca de 96% a una suba que llevaría la tasa a 4%-4,25%. El jueves 10/12 sale la inflación minorista de noviembre.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-06",
+   "url": "https://www.ambito.com/economia/la-inflacion-eeuu-sigue-firme-y-el-mercado-se-prepara-una-suba-tasas-diciembre-n6349170",
    "cifras": [
     {
-     "nombre": "Nóminas no agrícolas",
-     "valor": "-6.000",
-     "variacion": "",
-     "dir": "down",
-     "cuando": "noviembre"
-    },
-    {
-     "nombre": "Desempleo",
-     "valor": "4,0%",
+     "nombre": "Chances de suba 0,25",
+     "valor": "96%",
      "variacion": "",
      "dir": "flat",
-     "cuando": "noviembre"
+     "cuando": "CME FedWatch"
     },
     {
-     "nombre": "Bono 10 años",
-     "valor": "5,02%",
-     "variacion": "▼ 5 pb",
-     "dir": "down",
-     "cuando": "cierre 4/12"
+     "nombre": "Tasa actual",
+     "valor": "3,75%-4%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "desde octubre"
+    },
+    {
+     "nombre": "PCE núcleo (oct.)",
+     "valor": "3,3% anual",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "dato de octubre"
     }
    ],
    "fuertes": [],
    "debiles": []
-  },
-  {
-   "id": "nvidia",
-   "seccion": "cartera",
-   "tickers": [
-    "NVDA"
-   ],
-   "balance": false,
-   "titulo": "Nvidia cae 7,8%: posterga su informe trimestral ante la SEC por una investigación interna",
-   "resumen": "Presentó un aviso NT 10-Q e informó debilidades materiales en sus controles internos, vinculadas a una investigación del directorio. Dijo que presentará el informe dentro del plazo de prórroga.",
-   "fuente": "Investing.com (Yahoo Finance)",
-   "fecha": "2026-12-04",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-quarterly-filing-amid-222736785.html",
-   "cifras": [
-    {
-     "nombre": "NVDA",
-     "valor": "US$ 138,81",
-     "variacion": "▼ 7,81%",
-     "dir": "down",
-     "cuando": "cierre 4/12"
-    }
-   ],
-   "fuertes": [],
-   "debiles": [],
-   "motivo": "Postergó la presentación del 10-Q y reconoció debilidades materiales en sus controles internos."
   },
   {
    "id": "brasil",
    "seccion": "brasil",
    "tickers": [],
    "balance": false,
-   "titulo": "Ibovespa baja 0,25% y suma su cuarta caída; pierde 3,56% en la semana",
-   "resumen": "El gobierno postergó para la semana próxima la segunda etapa del paquete fiscal y el mercado tomó distancia. El dólar subió por quinta rueda y cerró en R$ 5,70.",
-   "fuente": "Bora Investir (B3)",
+   "titulo": "Ibovespa: cuarta baja seguida y semana de -3,56%; el miércoles decide el Copom",
+   "resumen": "Pesó la postergación al lunes 7/12 del envío de la segunda parte del ajuste fiscal y la caída de los bancos. El real se debilitó cerca de 3,5% en la semana.",
+   "fuente": "Money Times",
    "fecha": "2026-12-04",
-   "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-e-fecha-semana-com-356-a-espera-do-pacote-fiscal-dolar-vai-a-r-570/",
+   "url": "https://moneytimes.com.br/ibovespa-4-12-26-lils",
    "cifras": [
     {
      "nombre": "Ibovespa",
@@ -346,56 +221,81 @@
      "cuando": "cierre 4/12"
     },
     {
-     "nombre": "Ibovespa (semana)",
+     "nombre": "Ibovespa semana",
      "valor": "",
      "variacion": "▼ 3,56%",
      "dir": "down",
      "cuando": "semana al 4/12"
     },
     {
-     "nombre": "Dólar (R$)",
-     "valor": "5,70",
-     "variacion": "▲ 0,40%",
+     "nombre": "Dólar / real",
+     "valor": "R$ 5,7084",
+     "variacion": "▲ 0,39%",
      "dir": "up",
      "cuando": "cierre 4/12"
+    },
+    {
+     "nombre": "Selic",
+     "valor": "13,75%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "Copom 9/12"
     }
    ],
    "fuertes": [],
    "debiles": []
   },
   {
-   "id": "bitcoin-mstr",
-   "seccion": "cartera",
-   "tickers": [
-    "MSTR",
-    "COIN",
-    "IBIT"
-   ],
+   "id": "bitcoin",
+   "seccion": "eeuu",
+   "tickers": [],
    "balance": false,
-   "titulo": "Bitcoin perfora los US$ 50.000 y Strategy toca su mínimo en tres años",
-   "resumen": "La caída siguió a un pedido de la NSA de acelerar la migración a cifrado resistente a computadoras cuánticas. Strategy perdió casi 20% en la semana y Coinbase entre 12% y 16%.",
-   "fuente": "The Block",
-   "fecha": "2026-12-04",
-   "url": "https://theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+   "titulo": "Bitcoin rebota a más de US$ 48.000 tras tocar US$ 41.400",
+   "resumen": "OpenAI y Anthropic bajaron el tono a los temores sobre la seguridad del cifrado y el bitcoin se recuperó el fin de semana, después de perder cerca de 25% en la semana.",
+   "fuente": "CoinDesk",
+   "fecha": "2026-12-06",
+   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
    "cifras": [
     {
-     "nombre": "MSTR",
-     "valor": "US$ 64,40",
+     "nombre": "Bitcoin",
+     "valor": "más de US$ 48.000",
      "variacion": "",
-     "dir": "flat",
-     "cuando": "cierre 4/12"
+     "dir": "up",
+     "cuando": "6/12"
     },
     {
-     "nombre": "MSTR (semana)",
+     "nombre": "Mínimo de la semana",
+     "valor": "US$ 41.400",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "5/12"
+    },
+    {
+     "nombre": "Bitcoin semana",
      "valor": "",
-     "variacion": "▼ casi 20%",
+     "variacion": "▼ 25%",
      "dir": "down",
-     "cuando": "semana al 4/12"
+     "cuando": "semana al 5/12"
     }
    ],
    "fuertes": [],
-   "debiles": [],
-   "motivo": "Temor por el riesgo del cómputo cuántico sobre el cifrado de bitcoin."
+   "debiles": []
+  },
+  {
+   "id": "meli-banco",
+   "seccion": "cartera",
+   "tickers": [
+    "MELI"
+   ],
+   "balance": false,
+   "titulo": "Mercado Libre obtiene la autorización del BCRA para crear su banco",
+   "resumen": "Es la primera licencia bancaria nueva desde 2020. La empresa estima empezar a operar como banco digital a fines de 2027 o en 2028, con cuenta sueldo como primer producto.",
+   "fuente": "Forbes Argentina",
+   "fecha": "2026-12-01",
+   "url": "https://www.forbesargentina.com/negocios/mercado-libre-ya-banco-una-licencia-inedita-2020-empezara-operar-fines-2027-n103720",
+   "cifras": [],
+   "fuertes": [],
+   "debiles": []
   }
  ],
  "balancesHoy": [],
@@ -405,116 +305,38 @@
    "nombre": "Broadcom",
    "fecha": "2026-12-09",
    "momento": "despues"
+  },
+  {
+   "ticker": "ORCL",
+   "nombre": "Oracle",
+   "fecha": "2026-12-14",
+   "momento": "despues"
   }
  ],
  "movimientos": [
   {
-   "ticker": "AMD",
-   "variacion": "▼ 8,01%",
-   "dir": "down",
-   "cuando": "cierre 4/12"
-  },
-  {
    "ticker": "SUPV",
-   "variacion": "▲ 8,7%",
+   "variacion": "▲ 8,8%",
    "dir": "up",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "AVGO",
-   "variacion": "▼ 7,82%",
-   "dir": "down",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "NVDA",
-   "variacion": "▼ 7,81%",
-   "dir": "down",
    "cuando": "cierre 4/12"
   },
   {
    "ticker": "BMA",
-   "variacion": "▲ 4,6%",
+   "variacion": "▲ 4,7%",
    "dir": "up",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "LOMA",
-   "variacion": "▲ 4,6%",
-   "dir": "up",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "GGAL",
-   "variacion": "▲ 4,2%",
-   "dir": "up",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "GLOB",
-   "variacion": "▲ 3,7%",
-   "dir": "up",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "MSFT",
-   "variacion": "▼ 3,7%",
-   "dir": "down",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "BYMA",
-   "variacion": "▲ 3,7%",
-   "dir": "up",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "BBAR",
-   "variacion": "▲ 2,6%",
-   "dir": "up",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "YPFD",
-   "variacion": "▲ 2,2%",
-   "dir": "up",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "GOOGL",
-   "variacion": "▼ 2,2%",
-   "dir": "down",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "AMZN",
-   "variacion": "▼ 1,6%",
-   "dir": "down",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "TECO2",
-   "variacion": "▼ 1,7%",
-   "dir": "down",
-   "cuando": "cierre 4/12"
-  },
-  {
-   "ticker": "MELI",
-   "variacion": "▼ 1,1%",
-   "dir": "down",
    "cuando": "cierre 4/12"
   }
  ],
  "destacados": [
   {
-   "titulo": "El oro sube 1,3%",
-   "detalle": "Avanzó en la rueda del viernes mientras caían las acciones y el bitcoin."
+   "titulo": "BID: US$ 4.000 M en garantías",
+   "detalle": "El organismo anunció garantías para emisiones de deuda, lo que despeja dudas sobre los pagos de 2027."
   },
   {
-   "titulo": "Petróleo en baja",
-   "detalle": "El WTI de enero perdió 1,5% en la rueda del viernes."
+   "titulo": "FMI: desembolso pendiente",
+   "detalle": "Un giro de US$ 900 M depende de la aprobación de la tercera revisión del acuerdo."
   }
  ],
- "hoja": "hoja-2026-12-05.png",
- "hojaFecha": "2026-12-05"
+ "hoja": "hoja-2026-12-07.png",
+ "hojaFecha": "2026-12-07"
 }
