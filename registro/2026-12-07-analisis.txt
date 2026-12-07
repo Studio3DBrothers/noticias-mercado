@@ -8,3 +8,8 @@
 13:37 punto 0: propuestos de los últimos 4 días: solo 2026-12-02/CRM-3T-FY27, ya publicado en indice.json; no hay pendientes.
 13:36 SEC submissions (49 empresas, User-Agent autorizado) desde el 04/12: nuevos hoy: TSLA 8-K 07/12 Item 8.01 (no es resultados), BBD 6-K 07/12 (respuesta al Oficio CVM 338/2026 sobre el currículum de L. C. Trabuco, no es balance), BAC 424B2 y CRWV S-3ASR/424B2 (emisiones). Ningún 8-K Item 2.02 ni 6-K con balance. Sin balances nuevos.
 13:36 no hay informes para armar en este turno. Fin de la corrida PRE.
+15:36 corrida programada CONTROL (FECHA 2026-12-07)
+15:36 repo: ya clonado; git fetch + checkout de origin/main (1922c57): OK (add_repo no está disponible)
+15:37 punto 0: propuestos de los últimos 4 días: solo 2026-12-02/CRM-3T-FY27, ya publicado en indice.json; no hay pendientes.
+15:37 SEC submissions (49 empresas, User-Agent autorizado) desde el 04/12: nuevo desde el PRE: LLY 8-K 07/12 Item 8.01 (no es resultados). Resto ya revisado (AMZN 8.01/9.01, TSLA 8.01 y 5.07, GGAL/BBD/BABA 6-K sin balance). Ningún 8-K Item 2.02 ni 6-K con balance. Sin balances nuevos.
+15:37 no hay informes para armar en este turno. Fin de la corrida CONTROL.
