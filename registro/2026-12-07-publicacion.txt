@@ -5,3 +5,4 @@
 05:52 hoja renderizada (Playwright 1080 px, escala 2); lunes con 'La semana que empieza'; Merval +2,5% vie = ventana doble; revisión: corregidos choque de clase CSS .br (etiqueta Brasil corrida), logo de bitcoin vacío, 'US$ 48.000' partido, hueco en Wall Street y fila de Oracle; re-render OK
 05:52 copiadas hoja-2026-12-07.png, hoja.png, noticias.json y propuestas/2026-12-07/; borradas hojas de más de 7 días (anteriores al 30/11)
 05:52 commit y push a origin/main
+05:52 push OK af4cf39; verificado con git ls-tree: hoja-2026-12-07.png y noticias.json en origin/main. Sin aviso (publicación correcta).
