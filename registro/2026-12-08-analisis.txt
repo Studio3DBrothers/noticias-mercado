@@ -8,3 +8,8 @@
 15:36 punto 0: propuestos de los últimos 4 días (04/12 a 08/12): ninguno; no hay pendientes.
 15:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 07/12: solo LLY 8-K Item 8.01, TSLA 8-K Item 8.01 y BBD 6-K (ya revisado, sin balance). Ningún 8-K Item 2.02 ni 6-K con balance. Sin balances nuevos.
 15:38 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+19:36 corrida programada POST (FECHA 2026-12-08)
+19:36 repo: ya clonado; git fetch + checkout de origin/main (17046c4): OK
+19:36 punto 0: propuestos de los últimos 4 días (04/12 a 08/12): ninguno; no hay pendientes.
+19:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 07/12: META 8-K 08/12 Item 5.02 y AMD 8-K 08/12 Item 5.02 (cambios de directivos), NU 6-K 08/12 (programa de recompra de hasta US$ 2,0 mil M, sin balance), LLY/TSLA 8-K Item 8.01 y BBD 6-K (ya revisados). Ningún 8-K Item 2.02 ni 6-K con balance. Sin balances nuevos.
+19:38 no hay informes para armar en este turno. Fin de la corrida POST.
