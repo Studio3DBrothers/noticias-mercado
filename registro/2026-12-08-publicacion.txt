@@ -4,3 +4,4 @@
 15:14 hoja renderizada (Playwright 1080 px, escala 2); Merval sin cierre firme del lunes (rueda sin liquidación) -> 1 ventana con riesgo país, ADR y bonos; revisión: corregidos '$ 1.621' partido, VIX en rojo y '+94%'; re-render OK
 15:14 copiadas hoja-2026-12-08.png, hoja.png, noticias.json y propuestas/2026-12-08/; borradas hojas de más de 7 días (anteriores al 1/12)
 15:14 commit y push a origin/main
+15:14 primer push rechazado (origin/main avanzó), rebase sobre origin/main y push OK ff95e69; verificado con git ls-tree: hoja-2026-12-08.png y noticias.json en origin/main. Sin aviso (publicación correcta).
