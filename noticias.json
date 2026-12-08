@@ -1,66 +1,167 @@
 {
  "formato": "noticias-mercado/1",
- "generado": "2026-12-07T06:40:00-03:00",
+ "generado": "2026-12-08T15:40:00-03:00",
  "titular": {
-  "titulo": "Wall Street cierra una semana plana tras el golpe a los chips, el Merval cede 0,7% y el Ibovespa 3,56%; el miércoles deciden la Fed y el Copom",
-  "bajada": "El viernes el Nasdaq cayó 2,37% y borró lo ganado; acá el Merval rebotó 2,5% y el riesgo país terminó la semana en 923. Semana corta en Argentina: el martes 8 es feriado y el jueves sale la inflación de EE.UU."
+  "titulo": "Wall Street cae 1% con Nvidia y Tesla en la previa de la Fed; los ADR argentinos y el Ibovespa también terminan en rojo",
+  "bajada": "El Nasdaq perdió 1,5%: Nvidia bajó 5,7% por la demora de su reporte y Tesla cerca de 10% al caerse la fusión con SpaceX. El riesgo país subió a 942 y el Ibovespa cayó 0,83% por el paquete fiscal."
  },
  "noticias": [
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [
+    "NVDA"
+   ],
+   "balance": false,
+   "titulo": "Wall Street cae arrastrada por los chips: el Nasdaq pierde 1,5% y Nvidia 5,7% antes de la Fed",
+   "resumen": "Nvidia bajó tras demorar la presentación de su reporte trimestral y arrastró a otras fabricantes de chips. Meta y Coinbase subieron. El VIX trepó por encima de 23.",
+   "fuente": "Yahoo Finance (AP)",
+   "fecha": "2026-12-07",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
+   "cifras": [
+    {
+     "nombre": "S&P 500",
+     "valor": "7.222,54",
+     "variacion": "▼ 1,0%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "23.826,04",
+     "variacion": "▼ 1,5%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "Dow Jones",
+     "valor": "50.420,61",
+     "variacion": "▼ 0,7%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.725,26",
+     "variacion": "▼ 1,7%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "NVDA",
+     "valor": "US$ 130,87",
+     "variacion": "▼ 5,7%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "AVGO",
+     "valor": "",
+     "variacion": "▼ 2,2%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "tesla-spacex",
+   "seccion": "cartera",
+   "tickers": [
+    "TSLA"
+   ],
+   "balance": false,
+   "titulo": "Tesla se hunde cerca de 10% tras cortar las negociaciones para fusionarse con SpaceX",
+   "resumen": "Los comités especiales de ambas empresas no llegaron a un acuerdo sobre los términos, incluida la valuación. Fue la mayor pérdida de valor de mercado en un día de su historia.",
+   "fuente": "SEC (8-K de Tesla) · Yahoo Finance",
+   "fecha": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm",
+   "cifras": [
+    {
+     "nombre": "TSLA",
+     "valor": "",
+     "variacion": "▼ 10%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": [],
+   "motivo": "Fin de las negociaciones de fusión con SpaceX sin acuerdo sobre la valuación."
+  },
   {
    "id": "merval-adr",
    "seccion": "argentina",
    "tickers": [
     "SUPV",
-    "BMA"
+    "GGAL",
+    "YPFD",
+    "PAMP",
+    "MELI"
    ],
    "balance": false,
-   "titulo": "Merval: el rebote de 2,5% del viernes no alcanza y cierra la semana con baja de 0,7%",
-   "resumen": "El índice terminó en 83.318 puntos tras una semana de tensión con los bonos. El riesgo país bajó 37 puntos en la semana, a 923, luego de tocar los 1.000 el jueves.",
-   "fuente": "Infobae",
-   "fecha": "2026-12-05",
-   "url": "https://www.infobae.com/economia/2026/12/05/semana-financiera-el-riesgo-pais-bajo-tras-varias-ruedas-de-tension-el-dolar-siguio-firme-y-las-acciones-rebotaron-al-cierre/",
+   "titulo": "Riesgo país sube a 942 y los ADR caen en Nueva York en un lunes sin liquidación local",
+   "resumen": "Con el mercado local casi parado por el fin de semana largo, los ADR siguieron a Wall Street en baja y los Globales retrocedieron hasta 1,2%. BYMA vuelve a operar normal el miércoles 9.",
+   "fuente": "El Cronista",
+   "fecha": "2026-12-07",
+   "url": "https://www.cronista.com/finanzas-mercados/el-riesgo-pais-sube-otra-vez-en-un-dia-de-actividad-financiera-reducida/",
    "cifras": [
     {
-     "nombre": "Merval",
-     "valor": "83.318",
-     "variacion": "▲ 2,5%",
-     "dir": "up",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "Merval semana",
-     "valor": "",
-     "variacion": "▼ 0,7%",
-     "dir": "down",
-     "cuando": "semana al 4/12"
-    },
-    {
      "nombre": "Riesgo país",
-     "valor": "923 pb",
-     "variacion": "▼ 37 pb",
-     "dir": "down",
-     "cuando": "semana al 4/12"
+     "valor": "942 pb",
+     "variacion": "▲ 19 pb",
+     "dir": "up",
+     "cuando": "cierre 7/12"
     },
     {
      "nombre": "SUPV (ADR)",
      "valor": "",
-     "variacion": "▲ 8,8%",
-     "dir": "up",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "BMA (ADR)",
-     "valor": "",
-     "variacion": "▲ 4,7%",
-     "dir": "up",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "AO29 semana",
-     "valor": "",
-     "variacion": "▼ 4,6%",
+     "variacion": "▼ 3,4%",
      "dir": "down",
-     "cuando": "semana al 4/12"
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "GGAL (ADR)",
+     "valor": "",
+     "variacion": "▼ 2,5%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "YPF (ADR)",
+     "valor": "",
+     "variacion": "▼ 2,2%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "PAM (ADR)",
+     "valor": "",
+     "variacion": "▼ 2,1%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "MELI",
+     "valor": "",
+     "variacion": "▼ 0,6%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "GD35",
+     "valor": "",
+     "variacion": "▼ 1,05%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "GD30",
+     "valor": "",
+     "variacion": "▼ 0,63%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
     }
    ],
    "fuertes": [],
@@ -71,96 +172,53 @@
    "seccion": "argentina",
    "tickers": [],
    "balance": false,
-   "titulo": "Dólar: el mayorista sube $ 16 en la semana a $ 1.621 y el BCRA compra US$ 241 M",
-   "resumen": "El oficial siguió firme mientras los financieros quedaron estables. Las reservas subieron US$ 553 M en la semana. El lunes no hay liquidación y el martes es feriado.",
+   "titulo": "Dólar: el oficial queda en $ 1.645 y los financieros bajan levemente en una rueda sin liquidación",
+   "resumen": "El mayorista se mantiene en $ 1.621 hasta el miércoles. El MEP cedió 0,4% y el CCL 0,2%; el blue siguió en $ 1.660.",
    "fuente": "Perfil",
-   "fecha": "2026-12-04",
-   "url": "https://www.perfil.com/economia/el-riesgo-pais-baja-a-969-puntos-y-el-dolar-vuelve-a-1645-mientras-el-mercado-se-prepara-para-los-feriados-aeXHT8I7ljiE",
+   "fecha": "2026-12-07",
+   "url": "https://www.perfil.com/economia/el-riesgo-pais-se-mantiene-por-encima-de-los-940-puntos-mientras-wall-street-opero-en-rojo-y-el-dolar-se-planto-en-1.645-aSO3A0k4hseD",
    "cifras": [
     {
      "nombre": "Mayorista",
      "valor": "$ 1.621",
-     "variacion": "▲ $ 16",
-     "dir": "up",
-     "cuando": "semana al 4/12"
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "referencia 7/12"
     },
     {
      "nombre": "Oficial BNA (venta)",
      "valor": "$ 1.645",
      "variacion": "",
      "dir": "flat",
-     "cuando": "cierre 4/12"
+     "cuando": "cierre 7/12"
     },
     {
      "nombre": "MEP",
-     "valor": "$ 1.659",
-     "variacion": "",
-     "dir": "flat",
-     "cuando": "cierre 4/12"
+     "valor": "$ 1.654",
+     "variacion": "▼ 0,4%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
     },
     {
      "nombre": "CCL",
-     "valor": "$ 1.750",
+     "valor": "$ 1.747",
+     "variacion": "▼ 0,2%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "Blue (venta)",
+     "valor": "$ 1.660",
      "variacion": "",
      "dir": "flat",
-     "cuando": "cierre 4/12"
+     "cuando": "cierre 7/12"
     },
     {
-     "nombre": "Reservas",
-     "valor": "US$ 49.251 M",
-     "variacion": "▲ US$ 553 M",
-     "dir": "up",
-     "cuando": "semana al 4/12"
-    },
-    {
-     "nombre": "Compras BCRA",
-     "valor": "US$ 241 M",
+     "nombre": "Tarjeta",
+     "valor": "$ 2.138,50",
      "variacion": "",
      "dir": "flat",
-     "cuando": "semana al 4/12"
-    }
-   ],
-   "fuertes": [],
-   "debiles": []
-  },
-  {
-   "id": "wall-street-semana",
-   "seccion": "eeuu",
-   "tickers": [],
-   "balance": false,
-   "titulo": "Wall Street termina la semana sin cambios: la caída de los chips del viernes borra las subas",
-   "resumen": "El S&P 500 y el Dow cerraron la semana prácticamente planos y el Nasdaq apenas arriba, luego de que la venta de tecnológicas del viernes anulara lo ganado.",
-   "fuente": "AP (Yahoo Finance)",
-   "fecha": "2026-12-04",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
-   "cifras": [
-    {
-     "nombre": "S&P 500",
-     "valor": "7.297,07",
-     "variacion": "▼ 0,01%",
-     "dir": "flat",
-     "cuando": "semana al 4/12"
-    },
-    {
-     "nombre": "Nasdaq",
-     "valor": "24.186,78",
-     "variacion": "▲ 0,2%",
-     "dir": "up",
-     "cuando": "semana al 4/12"
-    },
-    {
-     "nombre": "Dow Jones",
-     "valor": "50.760,79",
-     "variacion": "▼ 0,03%",
-     "dir": "flat",
-     "cuando": "semana al 4/12"
-    },
-    {
-     "nombre": "Russell 2000",
-     "valor": "2.772,90",
-     "variacion": "▲ 0,8%",
-     "dir": "up",
-     "cuando": "semana al 4/12"
+     "cuando": "cierre 7/12"
     }
    ],
    "fuertes": [],
@@ -171,32 +229,32 @@
    "seccion": "eeuu",
    "tickers": [],
    "balance": false,
-   "titulo": "Fed: el miércoles 9/12 decide tasas y el mercado da casi por hecha una suba de 0,25 punto",
-   "resumen": "Los futuros asignan cerca de 96% a una suba que llevaría la tasa a 4%-4,25%. El jueves 10/12 sale la inflación minorista de noviembre.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-06",
-   "url": "https://www.ambito.com/economia/la-inflacion-eeuu-sigue-firme-y-el-mercado-se-prepara-una-suba-tasas-diciembre-n6349170",
+   "titulo": "Fed: mañana decide y los futuros dan más de 94% a una suba de 0,25 punto",
+   "resumen": "La tasa pasaría de 3,75%-4% a 4%-4,25%. La apuesta se mantiene pese a que el empleo de noviembre mostró una caída inesperada de 6.000 puestos. El bono a 10 años ronda el 5%.",
+   "fuente": "24/7 Wall St.",
+   "fecha": "2026-12-07",
+   "url": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/",
    "cifras": [
     {
      "nombre": "Chances de suba 0,25",
-     "valor": "96%",
+     "valor": "más de 94%",
      "variacion": "",
      "dir": "flat",
-     "cuando": "CME FedWatch"
+     "cuando": "futuros de fed funds"
     },
     {
      "nombre": "Tasa actual",
      "valor": "3,75%-4%",
      "variacion": "",
      "dir": "flat",
-     "cuando": "desde octubre"
+     "cuando": "decisión 9/12"
     },
     {
-     "nombre": "PCE núcleo (oct.)",
-     "valor": "3,3% anual",
+     "nombre": "Bono 10 años",
+     "valor": "4,99%",
      "variacion": "",
      "dir": "flat",
-     "cuando": "dato de octubre"
+     "cuando": "cierre 7/12"
     }
    ],
    "fuertes": [],
@@ -207,92 +265,54 @@
    "seccion": "brasil",
    "tickers": [],
    "balance": false,
-   "titulo": "Ibovespa: cuarta baja seguida y semana de -3,56%; el miércoles decide el Copom",
-   "resumen": "Pesó la postergación al lunes 7/12 del envío de la segunda parte del ajuste fiscal y la caída de los bancos. El real se debilitó cerca de 3,5% en la semana.",
+   "titulo": "Ibovespa: quinta baja seguida, con los bancos golpeados por el nuevo paquete fiscal",
+   "resumen": "El plan sube la CSLL de los bancos de 20% a 25%, grava bonos antes exentos y crea un tributo a las grandes tecnológicas. El índice de financieras cayó 1,65%; el real se apreció.",
    "fuente": "Money Times",
-   "fecha": "2026-12-04",
-   "url": "https://moneytimes.com.br/ibovespa-4-12-26-lils",
+   "fecha": "2026-12-07",
+   "url": "https://www.moneytimes.com.br/ibovespa-7-12-26-lils/",
    "cifras": [
     {
      "nombre": "Ibovespa",
-     "valor": "170.284",
-     "variacion": "▼ 0,25%",
+     "valor": "168.866",
+     "variacion": "▼ 0,83%",
      "dir": "down",
-     "cuando": "cierre 4/12"
-    },
-    {
-     "nombre": "Ibovespa semana",
-     "valor": "",
-     "variacion": "▼ 3,56%",
-     "dir": "down",
-     "cuando": "semana al 4/12"
+     "cuando": "cierre 7/12"
     },
     {
      "nombre": "Dólar / real",
-     "valor": "R$ 5,7084",
-     "variacion": "▲ 0,39%",
-     "dir": "up",
-     "cuando": "cierre 4/12"
+     "valor": "R$ 5,6914",
+     "variacion": "▼ 0,30%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
     },
     {
-     "nombre": "Selic",
-     "valor": "13,75%",
-     "variacion": "",
-     "dir": "flat",
-     "cuando": "Copom 9/12"
+     "nombre": "Bradesco (BBDC4)",
+     "valor": "",
+     "variacion": "▼ 2,02%",
+     "dir": "down",
+     "cuando": "cierre 7/12"
+    },
+    {
+     "nombre": "Vale (VALE3)",
+     "valor": "",
+     "variacion": "▲ 1,13%",
+     "dir": "up",
+     "cuando": "cierre 7/12"
     }
    ],
    "fuertes": [],
    "debiles": []
   },
   {
-   "id": "bitcoin",
+   "id": "trading-23h",
    "seccion": "eeuu",
    "tickers": [],
    "balance": false,
-   "titulo": "Bitcoin rebota a más de US$ 48.000 tras tocar US$ 41.400",
-   "resumen": "OpenAI y Anthropic bajaron el tono a los temores sobre la seguridad del cifrado y el bitcoin se recuperó el fin de semana, después de perder cerca de 25% en la semana.",
-   "fuente": "CoinDesk",
-   "fecha": "2026-12-06",
-   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-   "cifras": [
-    {
-     "nombre": "Bitcoin",
-     "valor": "más de US$ 48.000",
-     "variacion": "",
-     "dir": "up",
-     "cuando": "6/12"
-    },
-    {
-     "nombre": "Mínimo de la semana",
-     "valor": "US$ 41.400",
-     "variacion": "",
-     "dir": "flat",
-     "cuando": "5/12"
-    },
-    {
-     "nombre": "Bitcoin semana",
-     "valor": "",
-     "variacion": "▼ 25%",
-     "dir": "down",
-     "cuando": "semana al 5/12"
-    }
-   ],
-   "fuertes": [],
-   "debiles": []
-  },
-  {
-   "id": "meli-banco",
-   "seccion": "cartera",
-   "tickers": [
-    "MELI"
-   ],
-   "balance": false,
-   "titulo": "Mercado Libre obtiene la autorización del BCRA para crear su banco",
-   "resumen": "Es la primera licencia bancaria nueva desde 2020. La empresa estima empezar a operar como banco digital a fines de 2027 o en 2028, con cuenta sueldo como primer producto.",
-   "fuente": "Forbes Argentina",
-   "fecha": "2026-12-01",
-   "url": "https://www.forbesargentina.com/negocios/mercado-libre-ya-banco-una-licencia-inedita-2020-empezara-operar-fines-2027-n103720",
+   "titulo": "Wall Street empieza a operar 23 horas por día, cinco días a la semana",
+   "resumen": "Desde el domingo 6/12 Nasdaq, NYSE Arca y otras plataformas suman una rueda nocturna de 23 a 6, hora argentina. Los ADR pueden moverse mientras BYMA está cerrado.",
+   "fuente": "iProfesional",
+   "fecha": "2026-12-07",
+   "url": "https://www.iprofesional.com/finanzas/471286-wall-street-opera-23-horas-que-pasa-con-los-adr-argentinos",
    "cifras": [],
    "fuertes": [],
    "debiles": []
@@ -315,28 +335,58 @@
  ],
  "movimientos": [
   {
-   "ticker": "SUPV",
-   "variacion": "▲ 8,8%",
-   "dir": "up",
-   "cuando": "cierre 4/12"
+   "ticker": "TSLA",
+   "variacion": "▼ 10%",
+   "dir": "down",
+   "cuando": "cierre 7/12"
   },
   {
-   "ticker": "BMA",
-   "variacion": "▲ 4,7%",
-   "dir": "up",
-   "cuando": "cierre 4/12"
+   "ticker": "NVDA",
+   "variacion": "▼ 5,7%",
+   "dir": "down",
+   "cuando": "cierre 7/12"
+  },
+  {
+   "ticker": "SUPV",
+   "variacion": "▼ 3,4%",
+   "dir": "down",
+   "cuando": "cierre 7/12"
+  },
+  {
+   "ticker": "GGAL",
+   "variacion": "▼ 2,5%",
+   "dir": "down",
+   "cuando": "cierre 7/12"
+  },
+  {
+   "ticker": "AVGO",
+   "variacion": "▼ 2,2%",
+   "dir": "down",
+   "cuando": "cierre 7/12"
+  },
+  {
+   "ticker": "YPFD",
+   "variacion": "▼ 2,2%",
+   "dir": "down",
+   "cuando": "cierre 7/12"
+  },
+  {
+   "ticker": "PAMP",
+   "variacion": "▼ 2,1%",
+   "dir": "down",
+   "cuando": "cierre 7/12"
   }
  ],
  "destacados": [
   {
-   "titulo": "BID: US$ 4.000 M en garantías",
-   "detalle": "El organismo anunció garantías para emisiones de deuda, lo que despeja dudas sobre los pagos de 2027."
+   "titulo": "Oro en US$ 3.802",
+   "detalle": "El metal subió 0,46% mientras caían las acciones."
   },
   {
-   "titulo": "FMI: desembolso pendiente",
-   "detalle": "Un giro de US$ 900 M depende de la aprobación de la tercera revisión del acuerdo."
+   "titulo": "Petróleo Brent cerca de US$ 90",
+   "detalle": "Lo sostiene la tensión entre Estados Unidos e Irán."
   }
  ],
- "hoja": "hoja-2026-12-07.png",
- "hojaFecha": "2026-12-07"
+ "hoja": "hoja-2026-12-08.png",
+ "hojaFecha": "2026-12-08"
 }
