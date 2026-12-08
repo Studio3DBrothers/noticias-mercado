@@ -3,3 +3,8 @@
 15:10 punto 0: propuestos de los últimos 4 días (04/12 a 08/12): ninguno; no hay pendientes.
 15:11 SEC submissions (49 empresas, User-Agent autorizado) desde el 07/12 (día hábil anterior): LLY 8-K 07/12 Item 8.01 y TSLA 8-K 07/12 Item 8.01 (no son resultados), BBD 6-K 07/12 (ya revisado, sin balance), BKNG 8-A12B/CERT, BAC 424B2/FWP/13G/A, CRWV S-3ASR/424B2, MSFT PX14A6G, Forms 4 y 144. Ningún 8-K Item 2.02 ni 6-K con balance. Sin balances nuevos.
 15:10 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+15:36 corrida programada CONTROL (FECHA 2026-12-08)
+15:36 repo: ya clonado; git fetch + checkout de origin/main (ffbc6f9): OK
+15:36 punto 0: propuestos de los últimos 4 días (04/12 a 08/12): ninguno; no hay pendientes.
+15:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 07/12: solo LLY 8-K Item 8.01, TSLA 8-K Item 8.01 y BBD 6-K (ya revisado, sin balance). Ningún 8-K Item 2.02 ni 6-K con balance. Sin balances nuevos.
+15:38 no hay informes para armar en este turno. Fin de la corrida CONTROL.
