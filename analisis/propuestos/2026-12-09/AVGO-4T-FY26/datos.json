@@ -1,0 +1,353 @@
+{
+ "formato": "analisis/1",
+ "ticker": "AVGO",
+ "nombre": "Broadcom Inc.",
+ "trimestre": "4to Trimestre FY26",
+ "periodo": "Agosto-Octubre 2026",
+ "fechaBalance": "2026-12-09",
+ "fechaDatos": "2026-12-09",
+ "datosAl": "cierre del 9/12/26",
+ "ultimos12MesesHasta": "2026-11-01",
+ "indicadores": {
+  "columnas": [
+   "Hoy",
+   "Prom. 5 años"
+  ],
+  "filas": [
+   [
+    "PER (precio/ganancia)",
+    "33,8",
+    "57,7"
+   ],
+   [
+    "EV/EBITDA",
+    "24,1",
+    "29,0"
+   ],
+   [
+    "EBITDA 12 meses",
+    "US$ 63,5 mil M",
+    "US$ 32,1 mil M"
+   ],
+   [
+    "ROE",
+    "40,4%",
+    "37,4%"
+   ]
+  ],
+  "nota": "Años fiscales 2022 a 2026 (10-K; 2026 del comunicado). El PER promedio sube por 2024 (135,0), el año de la compra de VMware."
+ },
+ "semaforo": [
+  {
+   "id": "valuacion",
+   "nombre": "Valuación",
+   "estado": "amarillo",
+   "calificacion": "Media",
+   "dato": "P/E 12 meses 33,8 (precio US$ 314,81 ÷ ganancia por acción US$ 9,31)"
+  },
+  {
+   "id": "rentabilidad",
+   "nombre": "Rentabilidad",
+   "estado": "verde",
+   "calificacion": "Alta",
+   "dato": "Margen operativo 51% · ROE 40%"
+  },
+  {
+   "id": "balance",
+   "nombre": "Balance",
+   "estado": "verde",
+   "calificacion": "Sólido",
+   "dato": "Deuda neta US$ 28,6 mil M · 0,5 veces la ganancia operativa antes de amortizaciones"
+  },
+  {
+   "id": "flujo",
+   "nombre": "Flujo de caja",
+   "estado": "verde",
+   "calificacion": "Alto",
+   "dato": "Flujo libre 12 meses US$ 45,3 mil M (43% de los ingresos)"
+  },
+  {
+   "id": "crecimiento",
+   "nombre": "Crecimiento",
+   "estado": "verde",
+   "calificacion": "Alto",
+   "dato": "Ingresos 12 meses US$ 106,5 mil M (+66,7%)"
+  },
+  {
+   "id": "dividendos",
+   "nombre": "Dividendos y recompras",
+   "estado": "amarillo",
+   "calificacion": "Medio",
+   "dato": "Dividendos 0,8% + recompras 0,6% = 1,4% de la capitalización"
+  }
+ ],
+ "notaSalud": null,
+ "margenNombre": "Margen operativo",
+ "fuenteAnual": "informes anuales 10-K ante la SEC (año fiscal 2026: comunicado 8-K, el 10-K todavía no se presentó)",
+ "sankey": {
+  "segmentos": [
+   {
+    "nombre": "Semiconductores",
+    "oficial": "Semiconductor solutions",
+    "valor": 26534000000.0,
+    "var": 139.7
+   },
+   {
+    "nombre": "Software de infraestructura",
+    "oficial": "Infrastructure software",
+    "valor": 8908000000.0,
+    "var": 28.3,
+    "servicio": true
+   }
+  ],
+  "grupo": null,
+  "ingresos": 35442000000.0,
+  "varIngresos": 96.7,
+  "costo": 11457000000.0,
+  "bruta": 23985000000.0,
+  "gastos": [
+   {
+    "nombre": "I+D",
+    "valor": 2971000000.0
+   },
+   {
+    "nombre": "Comerc. y admin.",
+    "valor": 1023000000.0
+   },
+   {
+    "nombre": "Amortizaciones",
+    "valor": 506000000.0
+   },
+   {
+    "nombre": "Reestructuración",
+    "valor": 49000000.0
+   }
+  ],
+  "operativa": 19436000000.0,
+  "otros": -781000000.0,
+  "otrosNombre": "Intereses y otros",
+  "impuestos": 2936000000.0,
+  "neta": 15719000000.0,
+  "netaConsolidada": 15719000000.0
+ },
+ "nota": "El costo incluye US$ 1,50 mil M de amortización de intangibles de adquisiciones. Intereses de la deuda: US$ 0,65 mil M. Otros ingresos netos (intereses, participaciones y otros): −0,78 mil M.",
+ "diezAnios": [
+  {
+   "fin": "2017-10-29",
+   "ingresos": 17636000000.0,
+   "margenOp": 13.4,
+   "margenNeto": 10.1,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2019-12-20",
+   "precioCierre": 19.77
+  },
+  {
+   "fin": "2018-11-04",
+   "ingresos": 20848000000.0,
+   "margenOp": 24.6,
+   "margenNeto": 60.5,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2020-12-18",
+   "precioCierre": 18.0
+  },
+  {
+   "fin": "2019-11-03",
+   "ingresos": 22597000000.0,
+   "margenOp": 15.2,
+   "margenNeto": 12.1,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2021-12-17",
+   "precioCierre": 25.12
+  },
+  {
+   "fin": "2020-11-01",
+   "ingresos": 23888000000.0,
+   "margenOp": 16.8,
+   "margenNeto": 12.4,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2022-12-16",
+   "precioCierre": 31.02
+  },
+  {
+   "fin": "2021-10-31",
+   "ingresos": 27450000000.0,
+   "margenOp": 31.0,
+   "margenNeto": 24.5,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2023-12-14",
+   "precioCierre": 48.67
+  },
+  {
+   "fin": "2022-10-30",
+   "ingresos": 33203000000.0,
+   "margenOp": 42.8,
+   "margenNeto": 34.6,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2024-12-20",
+   "precioCierre": 44.59
+  },
+  {
+   "fin": "2023-10-29",
+   "ingresos": 35819000000.0,
+   "margenOp": 45.2,
+   "margenNeto": 39.3,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2025-12-18",
+   "precioCierre": 81.16
+  },
+  {
+   "fin": "2024-11-03",
+   "ingresos": 51574000000.0,
+   "margenOp": 26.1,
+   "margenNeto": 11.4,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2025-12-18",
+   "precioCierre": 166.04
+  },
+  {
+   "fin": "2025-11-02",
+   "ingresos": 63887000000.0,
+   "margenOp": 39.9,
+   "margenNeto": 36.2,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2025-12-18",
+   "precioCierre": 366.9
+  },
+  {
+   "fin": "2026-11-01",
+   "ingresos": 106531000000.0,
+   "margenOp": 51.4,
+   "margenNeto": 42.7,
+   "formulario": "8-K (EX-99.1)",
+   "ultimaPresentacion": "2026-12-09",
+   "precioCierre": 326.08
+  }
+ ],
+ "ultimoBalance": "Ingresos de US$ 35,4 mil M (+96,7%) en el cuarto trimestre de su año fiscal 2026, con semiconductores para IA en US$ 22,3 mil M (+245%) y software de infraestructura en US$ 8,9 mil M (+28,3%). La ganancia neta fue de US$ 15,7 mil M (+84,5%) y el margen operativo subió a 54,8%, desde 41,7%.",
+ "ultimoFilas": {
+  "filas": [
+   [
+    "Ingresos",
+    "US$ 35,4 mil M",
+    "+96,7%"
+   ],
+   [
+    "Semiconductores para IA",
+    "US$ 22,3 mil M",
+    "+245%"
+   ],
+   [
+    "Software de infraestructura",
+    "US$ 8,9 mil M",
+    "+28,3%"
+   ],
+   [
+    "Ganancia neta",
+    "US$ 15,7 mil M",
+    "+84,5%"
+   ]
+  ],
+  "nota": "Margen operativo de 54,8% (41,7% un año antes). Flujo libre del trimestre: US$ 13,3 mil M."
+ },
+ "fortalezas": [
+  "Semiconductores para IA: US$ 22,3 mil M en el trimestre (+245%); la empresa espera US$ 26,0 mil M en el siguiente.",
+  "Flujo de caja libre de US$ 45,3 mil M en el año fiscal, el 43% de los ingresos.",
+  "Margen operativo de 51% en el año fiscal (40% en 2025) y ROE de 40%."
+ ],
+ "debilidades": [
+  "Semiconductores ya son el 70% de los ingresos del año (58% en 2025): software creció 17% y semiconductores 103%.",
+  "Las cuentas por cobrar pasaron de US$ 7,1 a 19,9 mil M y los inventarios de US$ 2,3 a 5,7 mil M en el año.",
+  "La amortización de intangibles de adquisiciones restó US$ 7,9 mil M a la ganancia operativa del año."
+ ],
+ "cedear": {
+  "ticker": "AVGO",
+  "ratio": "39:1",
+  "precioArs": 14220.0,
+  "dolarImplicito": 1761.63,
+  "fuente": "Data912 (BYMA) y ratio BYMA"
+ },
+ "cotizacion": {
+  "var12m": -21.94,
+  "distMax": -34.41,
+  "precio": 314.81,
+  "variacionDia": 0.89,
+  "rango52": [
+   291.53,
+   479.94
+  ],
+  "capitalizacion": 1502786417800.65,
+  "proximoBalance": null
+ },
+ "prevision": {
+  "periodo": "1er Trimestre FY27 (Noviembre 2026-Enero 2027)",
+  "items": [
+   {
+    "nombre": "Ingresos",
+    "actual": "cerca de US$ 38,7 mil M",
+    "ref": "+100% interanual; este trimestre: US$ 35,4 mil M"
+   },
+   {
+    "nombre": "Semiconductores para IA",
+    "actual": "US$ 26,0 mil M",
+    "ref": "este trimestre: US$ 22,3 mil M"
+   },
+   {
+    "nombre": "Margen operativo ajustado",
+    "actual": "cerca de 66%",
+    "ref": "este trimestre: 66,5% ajustado"
+   }
+  ],
+  "resumen": "Broadcom espera duplicar sus ingresos interanuales en el primer trimestre de su año fiscal 2027, con US$ 26,0 mil M de semiconductores para IA, y sostener su margen operativo ajustado (medida no contable) en 66%. El balance salió después del cierre del 9/12, día en que la acción cerró en US$ 314,81 (+0,9%, Data912); la reacción se verá en la rueda del 10/12.",
+  "fuente": null
+ },
+ "conclusion": "Broadcom cerró su año fiscal 2026 con ingresos de US$ 106,5 mil M (+67%) y una ganancia neta de US$ 45,5 mil M (+97%), impulsada por los semiconductores para inteligencia artificial, que en el cuarto trimestre crecieron 245%. El margen operativo pasó de 13% en 2017 a 51% en 2026, y el flujo libre del año fue de US$ 45,3 mil M, el 43% de los ingresos. Destinó US$ 20,8 mil M a dividendos y recompras y bajó su deuda a US$ 57,2 mil M, desde US$ 65,1 mil M un año antes. La contracara es una mayor concentración en semiconductores, que ya son el 70% de los ingresos, y la suba de cuentas por cobrar e inventarios, que crecieron más rápido que las ventas.",
+ "noticiaClave": null,
+ "calculos": {
+  "ingresos": 106531000000.0,
+  "ingresosAnt": 63887000000.0,
+  "operativa": 54742000000.0,
+  "neta": 45466000000.0,
+  "eps": 9.31,
+  "flujoOperativo": 47239000000.0,
+  "inversiones": 1958000000.0,
+  "dividendos": 12390000000.0,
+  "recompras": 8450000000.0,
+  "amortizaciones": 8758000000.0,
+  "patrimonio": 112488000000.0,
+  "deuda": 57223000000.0,
+  "deudaDetalle": {
+   "Deuda de largo plazo": 57223000000.0,
+   "Deuda de corto plazo": 0
+  },
+  "caja": 28624000000.0,
+  "cajaDetalle": {
+   "Caja y equivalentes": 28624000000.0
+  },
+  "acciones": 4773629865,
+  "fechaAcciones": "2026-08-28",
+  "fechaBalance": "2026-11-01",
+  "como": "Año fiscal FY26 completo (52 semanas al 1/11/26), del EX-99.1 del 8-K del 9/12/26 (el 10-K todavía no se presentó); amortizaciones = amortización de intangibles y derechos de uso + depreciación del estado de flujo de efectivo; recompras del programa (sin las retenidas por impuestos); acciones de la portada del 10-Q del 3er trimestre (28/08/26)"
+ },
+ "fuentes": [
+  {
+   "nombre": "Comunicado del balance (SEC, 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+   "fecha": "2026-12-09"
+  },
+  {
+   "nombre": "SEC XBRL companyfacts",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
+   "fecha": "2026-11-01"
+  },
+  {
+   "nombre": "Data912 (precios)",
+   "url": "https://data912.com/live/usa_stocks",
+   "fecha": "2026-12-09"
+  },
+  {
+   "nombre": "Data912 (CEDEARs en BYMA)",
+   "url": "https://data912.com/live/arg_cedears",
+   "fecha": "2026-12-09"
+  }
+ ]
+}

@@ -15,3 +15,11 @@
 15:37 punto 0: propuestos de los últimos 4 días (05/12 a 09/12): ninguno; nada pendiente para publicar.
 15:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 08/12: META y AMD 8-K Item 5.02; NU 6-K 005470 y 005472; SPOT 6-K 047437 (todos ya revisados, sin balance trimestral). Ningún 8-K Item 2.02 ni 6-K con balance nuevo.
 15:38 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+
+19:36 corrida programada POST (FECHA 2026-12-09)
+19:36 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (3b20e1f): OK
+19:37 punto 0: propuestos de los últimos 4 días (05/12 a 09/12): ninguno pendiente; nada para publicar.
+19:37 SEC submissions (49 empresas, User-Agent autorizado) desde el 08/12: AVGO 8-K Item 2.02 (0001730168-26-000089, 9/12 21:17 UTC, después del cierre) -> balance nuevo 4T FY26. Además: NVDA 10-Q y 8-K 5.02 (el balance 3T FY27 ya está publicado), MSFT 8-K 5.07, CRWV 8-K 8.01 (sin balance), META/AMD/NU/SPOT ya revisados.
+19:38 datos AVGO: EX-99.1 (avgo-11012026x8kxex99.htm), comunicados 8-K del 4T FY23 y 4T FY24 (amortizaciones anuales) y companyfacts desde la SEC: OK. Data912 /live/usa_stocks (US$ 314,81, +0,89%, cierre del 9/12), /historical/usa_stocks/AVGO (hasta el 8/12) y /live/arg_cedears (AVGO $ 14.220; ratio 39:1 BYMA, el catálogo de la app no está en el repo; dólar implícito $ 1.762, coherente con AAPL/MSFT/NVDA $ 1.755). 12 meses = año fiscal FY26 completo (EX-99.1; el 10-K todavía no se presentó). Semáforo: valuación amarillo (P/E 33,8), rentabilidad verde, balance verde, flujo verde, crecimiento verde, retorno amarillo (1,4%). Indicadores: promedio FY22-FY26.
+19:40 informe AVGO-4T-FY26: controles OK; PDF de 2 páginas; hojas revisadas (se acortó un rótulo del gráfico de flujo que quedaba cortado).
+19:40 publicado en analisis/AVGO-4T-FY26/ e indice.json (14 informes; validación de archivos, palabras prohibidas y links https: OK).

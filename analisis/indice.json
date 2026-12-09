@@ -1,7 +1,21 @@
 {
  "formato": "analisis-mercado/1",
- "actualizado": "2026-12-02T19:40:57-03:00",
+ "actualizado": "2026-12-09T19:40:39-03:00",
  "informes": [
+  {
+   "id": "AVGO-4T-FY26",
+   "ticker": "AVGO",
+   "nombre": "Broadcom Inc.",
+   "trimestre": "4to Trimestre FY26",
+   "fechaBalance": "2026-12-09",
+   "publicado": "2026-12-09",
+   "carpeta": "analisis/AVGO-4T-FY26/",
+   "pdf": "informe.pdf",
+   "hojas": [
+    "hoja-1.jpg",
+    "hoja-2.jpg"
+   ]
+  },
   {
    "id": "CRM-3T-FY27",
    "ticker": "CRM",
