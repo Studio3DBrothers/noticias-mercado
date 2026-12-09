@@ -1,0 +1,360 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-09T05:55:00-03:00",
+ "titular": {
+  "titulo": "Wall Street rebota con el software antes de la Fed, los ADR repuntan con el riesgo país debajo de 900 y el Ibovespa hila seis bajas",
+  "bajada": "El Nasdaq subió 0,84% con Microsoft cerca de 4% arriba. El riesgo país cayó a 898 tras los dichos de Milei sobre una recompra de deuda. El Ibovespa perdió 0,68% por el paquete fiscal. Hoy decide la Fed."
+ },
+ "noticias": [
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [
+    "MSFT"
+   ],
+   "balance": false,
+   "titulo": "Wall Street cierra en alza con el empuje del software y Microsoft, un día antes de la Fed",
+   "resumen": "Los índices recuperaron parte de la baja del lunes con las firmas de software y ciberseguridad al frente. Microsoft ganó cerca de 4%; Nvidia terminó casi sin cambios.",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-08",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+   "cifras": [
+    {
+     "nombre": "Dow Jones",
+     "valor": "50.738,80",
+     "variacion": "▲ 0,63%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "S&P 500",
+     "valor": "7.257,08",
+     "variacion": "▲ 0,48%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "24.026,11",
+     "variacion": "▲ 0,84%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.716,49",
+     "variacion": "▼ 0,32%",
+     "dir": "down",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "MSFT",
+     "valor": "",
+     "variacion": "▲ 4%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "fed",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Fed: hoy termina la reunión y el mercado descuenta una suba de 0,25 punto",
+   "resumen": "Se espera que la tasa pase de 3,75%-4% a 4%-4,25%. La atención está en el gráfico de puntos, que mostrará si habrá más subas en 2027. El bono a 10 años ronda el 5%.",
+   "fuente": "Yahoo Finance · Money Times",
+   "fecha": "2026-12-08",
+   "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
+   "cifras": [
+    {
+     "nombre": "Probabilidad de suba de 0,25",
+     "valor": "93%+",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "futuros 8/12"
+    },
+    {
+     "nombre": "Tasa actual",
+     "valor": "3,75%-4%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "8/12"
+    },
+    {
+     "nombre": "Bono del Tesoro 10 años",
+     "valor": "5,00%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 8/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "BMA",
+    "GLOB",
+    "CEPU",
+    "GGAL",
+    "PAMP",
+    "SUPV",
+    "CRES"
+   ],
+   "balance": false,
+   "titulo": "El riesgo país cae a 898 tras la mención de una recompra de deuda y los ADR terminan mayormente en alza",
+   "resumen": "Con la plaza local cerrada por feriado, los Globales subieron en Nueva York después de que Milei planteara la posibilidad de recomprar bonos. BYMA vuelve a operar hoy.",
+   "fuente": "BAE Negocios · Perfil · Infobae",
+   "fecha": "2026-12-08",
+   "url": "https://www.baenegocios.com/finanzas/el-riesgo-pai-cayo-por-debajo-de-los-900-puntos/",
+   "cifras": [
+    {
+     "nombre": "Riesgo país",
+     "valor": "898 pb",
+     "variacion": "▼ 5,6%",
+     "dir": "down",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "BMA (ADR)",
+     "valor": "",
+     "variacion": "▲ 1,7%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "GLOB",
+     "valor": "",
+     "variacion": "▲ 1,7%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "CEPU (ADR)",
+     "valor": "",
+     "variacion": "▲ 0,9%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "GGAL (ADR)",
+     "valor": "",
+     "variacion": "▲ 0,2%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "PAM (ADR)",
+     "valor": "",
+     "variacion": "▼ 0,4%",
+     "dir": "down",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "SUPV (ADR)",
+     "valor": "",
+     "variacion": "▼ 0,6%",
+     "dir": "down",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "CRES (ADR)",
+     "valor": "",
+     "variacion": "▼ 1,8%",
+     "dir": "down",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "GD35",
+     "valor": "",
+     "variacion": "▲ 1,28%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "GD38",
+     "valor": "",
+     "variacion": "▲ 0,91%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: sin operaciones por el feriado, quedan las referencias del lunes",
+   "resumen": "El mayorista sigue en $ 1.621 y el oficial en $ 1.645 hasta la reapertura de hoy. El MEP y el CCL se movieron poco en el exterior; el blue, en $ 1.660.",
+   "fuente": "Perfil · BAE Negocios",
+   "fecha": "2026-12-08",
+   "url": "https://www.perfil.com/economia/el-riesgo-pais-perforo-los-900-puntos-y-los-adr-argentinos-revirtieron-las-perdidas-en-wall-street-aeWYA9H8GYHc",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.621",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "referencia 7/12"
+    },
+    {
+     "nombre": "Oficial BNA (venta)",
+     "valor": "$ 1.645",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "8/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.657",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "CCL",
+     "valor": "$ 1.749,76",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "Blue (venta)",
+     "valor": "$ 1.660",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "Tarjeta",
+     "valor": "$ 2.138,50",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 8/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "brasil",
+   "seccion": "brasil",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Ibovespa: sexta baja seguida por las dudas sobre el paquete fiscal; hoy decide el Copom",
+   "resumen": "Pesaron las constructoras por el impuesto propuesto a las LCI. Banco do Brasil saltó 7,45%. Se espera que el Copom mantenga la Selic en 13,75%.",
+   "fuente": "Money Times · InfoMoney",
+   "fecha": "2026-12-08",
+   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-068-e-completa-6o-pregao-negativo-com-novo-pacote-fiscal-davs/",
+   "cifras": [
+    {
+     "nombre": "Ibovespa",
+     "valor": "167.726",
+     "variacion": "▼ 0,68%",
+     "dir": "down",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "Dólar / real",
+     "valor": "R$ 5,72",
+     "variacion": "▲ 0,58%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "BBAS3",
+     "valor": "R$ 16,16",
+     "variacion": "▲ 7,45%",
+     "dir": "up",
+     "cuando": "cierre 8/12"
+    },
+    {
+     "nombre": "TEND3",
+     "valor": "R$ 14,26",
+     "variacion": "▼ 6,12%",
+     "dir": "down",
+     "cuando": "cierre 8/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  }
+ ],
+ "balancesHoy": [
+  {
+   "ticker": "AVGO",
+   "nombre": "Broadcom",
+   "momento": "despues"
+  }
+ ],
+ "proximosBalances": [
+  {
+   "ticker": "AVGO",
+   "nombre": "Broadcom",
+   "fecha": "2026-12-09",
+   "momento": "despues"
+  },
+  {
+   "ticker": "ORCL",
+   "nombre": "Oracle",
+   "fecha": "2026-12-14",
+   "momento": "despues"
+  }
+ ],
+ "movimientos": [
+  {
+   "ticker": "MSFT",
+   "variacion": "▲ 4%",
+   "dir": "up",
+   "cuando": "cierre 8/12"
+  },
+  {
+   "ticker": "BMA",
+   "variacion": "▲ 1,7%",
+   "dir": "up",
+   "cuando": "cierre 8/12"
+  },
+  {
+   "ticker": "GLOB",
+   "variacion": "▲ 1,7%",
+   "dir": "up",
+   "cuando": "cierre 8/12"
+  },
+  {
+   "ticker": "CRES",
+   "variacion": "▼ 1,8%",
+   "dir": "down",
+   "cuando": "cierre 8/12"
+  },
+  {
+   "ticker": "CEPU",
+   "variacion": "▲ 0,9%",
+   "dir": "up",
+   "cuando": "cierre 8/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Oro cerca de US$ 3.785",
+   "detalle": "El metal quedó casi sin cambios a la espera de la Fed."
+  },
+  {
+   "titulo": "Petróleo Brent cerca de US$ 90",
+   "detalle": "Lo sostienen los incidentes en el estrecho de Ormuz."
+  },
+  {
+   "titulo": "Índice dólar en máximos de 22 meses",
+   "detalle": "La divisa estadounidense acumula una suba de 6,6% en el año frente a otras monedas."
+  }
+ ],
+ "hoja": "hoja-2026-12-09.png",
+ "hojaFecha": "2026-12-09"
+}
