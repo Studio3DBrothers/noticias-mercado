@@ -1,0 +1,5 @@
+07:36 corrida programada CONTROL (FECHA 2026-12-09)
+07:36 repo: ya clonado; git fetch + checkout de origin/main (4ec44f0): OK
+07:37 punto 0: propuestos de los últimos 4 días (05/12 a 09/12): ninguno; no hay pendientes.
+07:37 SEC submissions (49 empresas, User-Agent autorizado) desde el 08/12 (día hábil anterior): META 8-K Item 5.02, AMD 8-K Item 5.02 y NU 6-K (recompra, sin balance), ya revisados. Ningún 8-K Item 2.02 ni 6-K con balance. Sin balances nuevos.
+07:37 no hay informes para armar en este turno. Fin de la corrida CONTROL.
