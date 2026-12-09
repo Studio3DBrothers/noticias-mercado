@@ -3,3 +3,9 @@
 07:37 punto 0: propuestos de los últimos 4 días (05/12 a 09/12): ninguno; no hay pendientes.
 07:37 SEC submissions (49 empresas, User-Agent autorizado) desde el 08/12 (día hábil anterior): META 8-K Item 5.02, AMD 8-K Item 5.02 y NU 6-K (recompra, sin balance), ya revisados. Ningún 8-K Item 2.02 ni 6-K con balance. Sin balances nuevos.
 07:37 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+
+13:38 corrida programada PRE (FECHA 2026-12-09)
+13:38 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (0451b90): OK
+13:38 punto 0: propuestos de los últimos 4 días (05/12 a 09/12): ninguno pendiente; nada para publicar.
+13:39 SEC submissions (49 empresas, User-Agent autorizado) desde el 08/12: META y AMD 8-K Item 5.02 (ya revisados); NU 6-K 005470 (recompra, ya revisado) y 6-K 005472 (presentación del Investor Day 2026, sin balance trimestral); SPOT 6-K del 09/12 (reestructuración y reducción de personal, sin balance). Ningún 8-K Item 2.02 ni 6-K con balance.
+13:40 no hay informes para armar en este turno. Fin de la corrida PRE.
