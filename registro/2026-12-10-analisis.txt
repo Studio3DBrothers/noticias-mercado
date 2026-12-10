@@ -1,0 +1,6 @@
+
+07:36 corrida programada CONTROL (FECHA 2026-12-10)
+07:36 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (f54d67b): OK
+07:37 punto 0: propuestos de los últimos 4 días (06/12 a 10/12): AVGO-4T-FY26 ya figura en indice.json; nada pendiente.
+07:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 09/12 (día hábil anterior): AVGO 8-K Item 2.02 (ya publicado), NVDA 10-Q y 8-K 5.02, MSFT 8-K 5.07, CRWV 8-K 8.01, NU 6-K 005472, SPOT 6-K 047437 (todos ya revisados, sin balance nuevo). Ningún balance sin informe.
+07:38 no hay informes para armar en este turno. Fin de la corrida CONTROL.
