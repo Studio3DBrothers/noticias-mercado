@@ -4,3 +4,4 @@
 05:46:27 hoja renderizada (Playwright 1080 px, escala 2); Merval ▲ 2,3% -> ventana doble; revisión: agregado texto de la jornada en la ventana de Wall Street, quitado dato repetido de Micron, sumada fuente Río Negro; re-render OK
 05:46:27 copiadas hoja-2026-12-10.png, hoja.png, noticias.json y propuestas/2026-12-10/; borradas hojas de más de 7 días (anteriores al 3/12)
 05:46:27 commit y push a origin/main
+05:46:35 push OK e756801; verificado con git ls-tree: hoja-2026-12-10.png y noticias.json en origin/main. Sin aviso (publicación correcta).
