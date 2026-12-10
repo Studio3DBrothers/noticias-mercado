@@ -1,0 +1,6 @@
+05:41:51 inicio corrida 5:41; hoja-2026-12-10.png NO está en origin/main -> se hace completa (repo ya clonado, actualizado a origin/main d0caad1)
+05:43:54 contenido: leídas Yahoo Finance live 9/12 (Wall St y Fed), Vistap (cierres, cruce), Infobae cierre 9/12 (Merval 83.775 +2,3%, riesgo país 911) cruzado con Río Negro, Ámbito dólar cierre 9/12 cruzado con Infobae, InfoMoney (Ibovespa +0,23% 168.112, Copom Selic 13,75%), SEC 8-K Broadcom + Investing.com + 24/7 Wall St (balance AVGO), TheStreet calendario. Falló CNBC Broadcom (client_error). Cruce: AVGO cierre +1,39% (Investing) vs +1,69% (Vistap) -> se usa 1,4% (Investing y 24/7 coinciden)
+05:46:27 noticias.json generado y validado OK (JSON válido, 6 noticias, urls https de dominios permitidos sin repetir, sin fechas en valores; balance AVGO (presentó 9/12) sin antecedentes previos; una sola de dólar, Fed y Merval/ADR; destacados bitcoin, VIX y licitación sin repetir temas)
+05:46:27 hoja renderizada (Playwright 1080 px, escala 2); Merval ▲ 2,3% -> ventana doble; revisión: agregado texto de la jornada en la ventana de Wall Street, quitado dato repetido de Micron, sumada fuente Río Negro; re-render OK
+05:46:27 copiadas hoja-2026-12-10.png, hoja.png, noticias.json y propuestas/2026-12-10/; borradas hojas de más de 7 días (anteriores al 3/12)
+05:46:27 commit y push a origin/main

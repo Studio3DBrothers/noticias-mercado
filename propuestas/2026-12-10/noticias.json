@@ -1,0 +1,462 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-10T06:20:00-03:00",
+ "titular": {
+  "titulo": "Wall Street queda plana tras la suba de tasas de la Fed, el Merval salta 2,3% y el Ibovespa corta la racha negativa",
+  "bajada": "La Fed subió 0,25 punto a 4%-4,25% y anticipó más subas en 2027; los chips sostuvieron al Nasdaq. En la vuelta del feriado el Merval ganó 2,3%, aunque el riesgo país subió a 911. El Ibovespa avanzó 0,23%."
+ },
+ "noticias": [
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [
+    "NVDA"
+   ],
+   "balance": false,
+   "titulo": "Wall Street termina casi sin cambios tras la suba de tasas, con los chips en alza",
+   "resumen": "Los índices oscilaron después del anuncio de la Fed y cerraron cerca de la línea de flotación. Los semiconductores subieron: Nvidia ganó 2,3% y Micron más de 11%.",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-09",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+   "cifras": [
+    {
+     "nombre": "S&P 500",
+     "valor": "7.258,07",
+     "variacion": "▲ 0,01%",
+     "dir": "flat",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "Dow Jones",
+     "valor": "50.735,17",
+     "variacion": "▼ 0,01%",
+     "dir": "flat",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "24.063,38",
+     "variacion": "▲ 0,16%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.734,86",
+     "variacion": "▲ 0,68%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "NVDA",
+     "valor": "US$ 132,82",
+     "variacion": "▲ 2,3%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "fed",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "La Fed sube la tasa 0,25 punto, a 4%-4,25%, y anticipa al menos dos subas más en 2027",
+   "resumen": "Fue la segunda suba del año, por unanimidad. La mediana de los funcionarios ubica la tasa en 4,6% a fines de 2027. Warsh dijo que habrá cambios en la comunicación.",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-09",
+   "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
+   "cifras": [
+    {
+     "nombre": "Tasa de la Fed",
+     "valor": "4%-4,25%",
+     "variacion": "▲ 0,25 pp",
+     "dir": "up",
+     "cuando": "decisión 9/12"
+    },
+    {
+     "nombre": "Votación",
+     "valor": "12-0",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "9/12"
+    },
+    {
+     "nombre": "Mediana 2027",
+     "valor": "4,6%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "proyección 9/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "balance-avgo",
+   "seccion": "cartera",
+   "tickers": [
+    "AVGO"
+   ],
+   "balance": true,
+   "titulo": "Broadcom: ingresos casi duplicados por los chips de IA y una previsión de US$ 38.700 millones",
+   "resumen": "Superó lo esperado en ventas y ganancia por acción. Los chips de IA facturaron US$ 22.300 millones (+245%). Sube el dividendo 11%. La acción subió en el after market.",
+   "fuente": "SEC (8-K) · Investing.com",
+   "fecha": "2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+   "cifras": [
+    {
+     "nombre": "AVGO",
+     "valor": "US$ 316,37",
+     "variacion": "▲ 1,4%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "AVGO after market",
+     "valor": "US$ 329,85",
+     "variacion": "▲ 4,3%",
+     "dir": "up",
+     "cuando": "after market 9/12"
+    },
+    {
+     "nombre": "Ingresos trimestre",
+     "valor": "US$ 35.442 M",
+     "variacion": "▲ 97%",
+     "dir": "up",
+     "cuando": "trim. al 1/11"
+    },
+    {
+     "nombre": "Ganancia por acción ajustada",
+     "valor": "US$ 3,91",
+     "variacion": "▲ 101%",
+     "dir": "up",
+     "cuando": "trim. al 1/11"
+    },
+    {
+     "nombre": "Flujo de caja libre",
+     "valor": "US$ 13.344 M",
+     "variacion": "▲ 79%",
+     "dir": "up",
+     "cuando": "trim. al 1/11"
+    }
+   ],
+   "fuertes": [
+    "Chips de IA: US$ 22.300 millones, +245% interanual",
+    "Previsión próximo trimestre: US$ 38.700 millones (+100%), con US$ 26.000 millones de IA"
+   ],
+   "debiles": [
+    "Software de infraestructura: +28%, muy por debajo del +140% de semiconductores",
+    "Margen bruto previsto de 71%, debajo del 73% del trimestre"
+   ]
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "IRSA",
+    "TGNO4",
+    "BYMA",
+    "ALUA",
+    "BMA",
+    "COME",
+    "EDN",
+    "TGSU2",
+    "LOMA",
+    "GLOB",
+    "MELI"
+   ],
+   "balance": false,
+   "titulo": "El Merval sube 2,3% en la vuelta del feriado aunque el riesgo país vuelve a 911",
+   "resumen": "Las acciones locales recuperaron terreno tras la decisión de la Fed; en dólares el índice ganó 3,1%. Los Globales no acompañaron y el riesgo país subió 13 puntos.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-09",
+   "url": "https://www.infobae.com/economia/2026/12/09/el-riesgo-pais-volvio-a-superar-los-900-puntos-y-las-acciones-argentinas-subieron-tras-el-aumento-de-tasas-de-la-fed/",
+   "cifras": [
+    {
+     "nombre": "S&P Merval",
+     "valor": "83.775",
+     "variacion": "▲ 2,3%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "Merval en dólares",
+     "valor": "48,24",
+     "variacion": "▲ 3,1%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "Riesgo país",
+     "valor": "911 pb",
+     "variacion": "▲ 13 pb",
+     "dir": "down",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "IRSA",
+     "valor": "",
+     "variacion": "▲ 3,3%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "TGNO4",
+     "valor": "",
+     "variacion": "▲ 3,2%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "BYMA",
+     "valor": "",
+     "variacion": "▲ 2,9%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "ALUA",
+     "valor": "",
+     "variacion": "▲ 2,7%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "COME",
+     "valor": "",
+     "variacion": "▼ 3,7%",
+     "dir": "down",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "EDN (ADR)",
+     "valor": "",
+     "variacion": "▲ 3,8%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "TGS (ADR)",
+     "valor": "",
+     "variacion": "▲ 3,4%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "BMA (ADR)",
+     "valor": "",
+     "variacion": "▲ 1,8%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "LOMA (ADR)",
+     "valor": "",
+     "variacion": "▲ 1,8%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "MELI",
+     "valor": "",
+     "variacion": "▼ 1,1%",
+     "dir": "down",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "GLOB",
+     "valor": "",
+     "variacion": "▼ 3,9%",
+     "dir": "down",
+     "cuando": "cierre 9/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el mayorista sube a $ 1.625, récord nominal, y el blue llega a $ 1.675",
+   "resumen": "En la primera rueda tras el feriado subieron el mayorista y el oficial; el MEP quedó estable y la brecha con el CCL rondó 8%. Las reservas sumaron US$ 65 millones.",
+   "fuente": "Ámbito · Infobae",
+   "fecha": "2026-12-09",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-miercoles-9-diciembre-n6354146",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.625",
+     "variacion": "▲ $ 4",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "Oficial BNA (venta)",
+     "valor": "$ 1.650",
+     "variacion": "▲ $ 5",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.658,80",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "CCL",
+     "valor": "$ 1.758,93",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "Blue (venta)",
+     "valor": "$ 1.675",
+     "variacion": "▲ $ 15",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "Tarjeta",
+     "valor": "$ 2.145",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "Reservas BCRA",
+     "valor": "US$ 49.355 M",
+     "variacion": "▲ US$ 65 M",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "brasil",
+   "seccion": "brasil",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Ibovespa: primera suba de diciembre; el Copom mantiene la Selic en 13,75%",
+   "resumen": "La bolsa subió levemente tras la Fed y el real se apreció. Después del cierre, el Copom dejó la tasa sin cambios por unanimidad y no indicó cuándo volvería a bajarla.",
+   "fuente": "InfoMoney",
+   "fecha": "2026-12-09",
+   "url": "https://www.infomoney.com.br/mercados/fed-sobe-juros-copom-mantem-selic-como-ibovespa-e-dolar-podem-reagir-apos-decisoes/",
+   "cifras": [
+    {
+     "nombre": "Ibovespa",
+     "valor": "168.112",
+     "variacion": "▲ 0,23%",
+     "dir": "up",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "Dólar / real",
+     "valor": "R$ 5,68",
+     "variacion": "▼ 0,70%",
+     "dir": "down",
+     "cuando": "cierre 9/12"
+    },
+    {
+     "nombre": "Selic",
+     "valor": "13,75%",
+     "variacion": "sin cambios",
+     "dir": "flat",
+     "cuando": "Copom 9/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [
+  {
+   "ticker": "ORCL",
+   "nombre": "Oracle",
+   "fecha": "2026-12-14",
+   "momento": "despues"
+  }
+ ],
+ "movimientos": [
+  {
+   "ticker": "GLOB",
+   "variacion": "▼ 3,9%",
+   "dir": "down",
+   "cuando": "cierre 9/12"
+  },
+  {
+   "ticker": "EDN",
+   "variacion": "▲ 3,8%",
+   "dir": "up",
+   "cuando": "cierre 9/12"
+  },
+  {
+   "ticker": "COME",
+   "variacion": "▼ 3,7%",
+   "dir": "down",
+   "cuando": "cierre 9/12"
+  },
+  {
+   "ticker": "TGSU2",
+   "variacion": "▲ 3,4%",
+   "dir": "up",
+   "cuando": "cierre 9/12"
+  },
+  {
+   "ticker": "IRSA",
+   "variacion": "▲ 3,3%",
+   "dir": "up",
+   "cuando": "cierre 9/12"
+  },
+  {
+   "ticker": "TGNO4",
+   "variacion": "▲ 3,2%",
+   "dir": "up",
+   "cuando": "cierre 9/12"
+  },
+  {
+   "ticker": "BYMA",
+   "variacion": "▲ 2,9%",
+   "dir": "up",
+   "cuando": "cierre 9/12"
+  },
+  {
+   "ticker": "NVDA",
+   "variacion": "▲ 2,3%",
+   "dir": "up",
+   "cuando": "cierre 9/12"
+  },
+  {
+   "ticker": "AVGO",
+   "variacion": "▲ 1,4%",
+   "dir": "up",
+   "cuando": "cierre 9/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Bitcoin vuelve a la zona de US$ 50.000",
+   "detalle": "La criptomoneda subió con fuerza en la jornada y Coinbase acompañó con una suba cercana a 9%."
+  },
+  {
+   "titulo": "VIX en torno a 20,6",
+   "detalle": "El índice de volatilidad bajó alrededor de 5% pese al tono de la Fed."
+  },
+  {
+   "titulo": "Licitación del Tesoro el viernes",
+   "detalle": "Será la última colocación de deuda en pesos del año."
+  }
+ ],
+ "hoja": "hoja-2026-12-10.png",
+ "hojaFecha": "2026-12-10"
+}
