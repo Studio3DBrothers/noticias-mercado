@@ -10,3 +10,9 @@
 13:37 punto 0: propuestos de los últimos 4 días (06/12 a 10/12): AVGO-4T-FY26 ya figura en indice.json; nada pendiente.
 13:38 SEC submissions (49 empresas, User-Agent autorizado) desde el 09/12: sin presentaciones nuevas hoy; las del 09/12 (AVGO 8-K 2.02 ya publicado, NVDA 10-Q y 8-K 5.02, MSFT 8-K 5.07, CRWV 8-K 8.01, NU 6-K, SPOT 6-K) ya revisadas, sin balance nuevo.
 13:38 no hay informes para armar en este turno. Fin de la corrida PRE.
+
+15:32 corrida programada CONTROL (FECHA 2026-12-10)
+15:32 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (7d4cd81): OK
+15:32 punto 0: propuestos de los últimos 4 días (06/12 a 10/12): AVGO-4T-FY26 ya figura en indice.json; nada pendiente.
+15:32 SEC submissions (49 empresas, User-Agent autorizado) desde el 09/12: sin presentaciones nuevas hoy; las del 09/12 (AVGO 8-K 2.02 ya publicado, NVDA 10-Q y 8-K 5.02, MSFT 8-K 5.07, CRWV 8-K 8.01, NU 6-K, SPOT 6-K) ya revisadas, sin balance nuevo.
+15:32 no hay informes para armar en este turno. Fin de la corrida CONTROL.
