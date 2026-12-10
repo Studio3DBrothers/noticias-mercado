@@ -1,7 +1,21 @@
 {
  "formato": "analisis-mercado/1",
- "actualizado": "2026-12-09T19:40:39-03:00",
+ "actualizado": "2026-12-10T19:35:29-03:00",
  "informes": [
+  {
+   "id": "COST-1T-FY27",
+   "ticker": "COST",
+   "nombre": "Costco Wholesale Corporation",
+   "trimestre": "1er Trimestre FY27",
+   "fechaBalance": "2026-12-10",
+   "publicado": "2026-12-10",
+   "carpeta": "analisis/COST-1T-FY27/",
+   "pdf": "informe.pdf",
+   "hojas": [
+    "hoja-1.jpg",
+    "hoja-2.jpg"
+   ]
+  },
   {
    "id": "AVGO-4T-FY26",
    "ticker": "AVGO",

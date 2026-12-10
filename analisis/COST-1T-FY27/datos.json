@@ -1,0 +1,327 @@
+{
+ "formato": "analisis/1",
+ "ticker": "COST",
+ "nombre": "Costco Wholesale Corporation",
+ "trimestre": "1er Trimestre FY27",
+ "periodo": "Septiembre-Noviembre 2026",
+ "fechaBalance": "2026-12-10",
+ "fechaDatos": "2026-12-10",
+ "datosAl": "cierre del 10/12/26",
+ "ultimos12MesesHasta": "2026-11-22",
+ "indicadores": {
+  "columnas": [
+   "Hoy",
+   "Prom. 5 años"
+  ],
+  "filas": [
+   [
+    "PER (precio/ganancia)",
+    "48,6",
+    "43,9"
+   ],
+   [
+    "EV/EBITDA",
+    "30,7",
+    "26,8"
+   ],
+   [
+    "EBITDA 12 meses",
+    "US$ 14,9 mil M",
+    "US$ 11,7 mil M"
+   ],
+   [
+    "ROE",
+    "40,8%",
+    "27,6%"
+   ]
+  ],
+  "nota": "Años fiscales 2022 a 2026 (10-K). El ROE de hoy refleja el dividendo especial declarado."
+ },
+ "semaforo": [
+  {
+   "id": "valuacion",
+   "nombre": "Valuación",
+   "estado": "rojo",
+   "calificacion": "Exigente",
+   "dato": "P/E 12 meses 48,6 (precio US$ 1.066,23 ÷ ganancia por acción US$ 21,92)"
+  },
+  {
+   "id": "rentabilidad",
+   "nombre": "Rentabilidad",
+   "estado": "rojo",
+   "calificacion": "Baja",
+   "dato": "Margen operativo 4% · ROE 41%"
+  },
+  {
+   "id": "balance",
+   "nombre": "Balance",
+   "estado": "verde",
+   "calificacion": "Sólido",
+   "dato": "Más caja que deuda: caja neta de US$ 17,0 mil M"
+  },
+  {
+   "id": "flujo",
+   "nombre": "Flujo de caja",
+   "estado": "rojo",
+   "calificacion": "Bajo",
+   "dato": "Flujo libre 12 meses US$ 9,5 mil M (3% de los ingresos)"
+  },
+  {
+   "id": "crecimiento",
+   "nombre": "Crecimiento",
+   "estado": "verde",
+   "calificacion": "Alto",
+   "dato": "Ingresos 12 meses US$ 311,6 mil M (+11,1%)"
+  },
+  {
+   "id": "dividendos",
+   "nombre": "Dividendos y recompras",
+   "estado": "rojo",
+   "calificacion": "Bajo",
+   "dato": "Dividendos 0,5% + recompras 0,2% = 0,7% de la capitalización"
+  }
+ ],
+ "notaSalud": "El ROE sube porque el dividendo especial declarado (US$ 30 por acción) bajó el patrimonio; ese dividendo todavía no se pagó y no entra en Dividendos y recompras.",
+ "margenNombre": "Margen operativo",
+ "fuenteAnual": "informes anuales 10-K ante la SEC",
+ "sankey": {
+  "segmentos": [
+   {
+    "nombre": "Ventas netas",
+    "oficial": "Net sales",
+    "valor": 74355000000.0,
+    "var": 12.7
+   },
+   {
+    "nombre": "Cuotas de membresía",
+    "oficial": "Membership fees",
+    "valor": 1412000000.0,
+    "var": 6.2,
+    "servicio": true
+   }
+  ],
+  "grupo": null,
+  "ingresos": 75767000000.0,
+  "varIngresos": 12.6,
+  "costo": 66002000000.0,
+  "bruta": 9765000000.0,
+  "gastos": [
+   {
+    "nombre": "Comerc. y admin.",
+    "valor": 6845000000.0
+   }
+  ],
+  "operativa": 2920000000.0,
+  "otros": 158000000.0,
+  "otrosNombre": "Intereses y otros",
+  "impuestos": 564000000.0,
+  "neta": 2514000000.0,
+  "netaConsolidada": 2514000000.0
+ },
+ "nota": "Costo = costo de la mercadería (US$ 66,0 mil M, el 88,8% de las ventas netas). Intereses ganados y otros: US$ 0,19 mil M; intereses pagados: US$ 0,03 mil M.",
+ "diezAnios": [
+  {
+   "fin": "2017-09-03",
+   "ingresos": 129025000000,
+   "margenOp": 3.2,
+   "margenNeto": 2.1,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2019-10-11",
+   "precioCierre": 136.69
+  },
+  {
+   "fin": "2018-09-02",
+   "ingresos": 141576000000,
+   "margenOp": 3.2,
+   "margenNeto": 2.2,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2020-10-07",
+   "precioCierre": 203.61
+  },
+  {
+   "fin": "2019-09-01",
+   "ingresos": 152703000000,
+   "margenOp": 3.1,
+   "margenNeto": 2.4,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2021-10-06",
+   "precioCierre": 260.02
+  },
+  {
+   "fin": "2020-08-30",
+   "ingresos": 166761000000,
+   "margenOp": 3.3,
+   "margenNeto": 2.4,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2022-10-05",
+   "precioCierre": 310.0
+  },
+  {
+   "fin": "2021-08-29",
+   "ingresos": 195929000000,
+   "margenOp": 3.4,
+   "margenNeto": 2.6,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2023-10-11",
+   "precioCierre": 414.5
+  },
+  {
+   "fin": "2022-08-28",
+   "ingresos": 226954000000,
+   "margenOp": 3.4,
+   "margenNeto": 2.6,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2024-10-09",
+   "precioCierre": 492.68
+  },
+  {
+   "fin": "2023-09-03",
+   "ingresos": 242290000000,
+   "margenOp": 3.3,
+   "margenNeto": 2.6,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2025-10-08",
+   "precioCierre": 508.0
+  },
+  {
+   "fin": "2024-09-01",
+   "ingresos": 254453000000,
+   "margenOp": 3.6,
+   "margenNeto": 2.9,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-10-07",
+   "precioCierre": 857.29
+  },
+  {
+   "fin": "2025-08-31",
+   "ingresos": 275235000000,
+   "margenOp": 3.8,
+   "margenNeto": 2.9,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-10-07",
+   "precioCierre": 910.88
+  },
+  {
+   "fin": "2026-08-30",
+   "ingresos": 303154000000,
+   "margenOp": 3.9,
+   "margenNeto": 3.0,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-10-07",
+   "precioCierre": 918.28
+  }
+ ],
+ "ultimoBalance": "Ingresos de US$ 75,8 mil M (+12,6%) en el primer trimestre de su año fiscal 2027, con ventas comparables +11,0% (+7,7% sin el efecto de la nafta y el tipo de cambio) y ventas digitales +19,6%. Las cuotas de membresía sumaron US$ 1,41 mil M (+6,2%) y la ganancia neta fue de US$ 2,51 mil M (+25,6%), con US$ 5,66 por acción.",
+ "ultimoFilas": {
+  "filas": [
+   [
+    "Ingresos",
+    "US$ 75,8 mil M",
+    "+12,6%"
+   ],
+   [
+    "Ventas netas",
+    "US$ 74,4 mil M",
+    "+12,7%"
+   ],
+   [
+    "Cuotas de membresía",
+    "US$ 1,41 mil M",
+    "+6,2%"
+   ],
+   [
+    "Ganancia neta",
+    "US$ 2,51 mil M",
+    "+25,6%"
+   ]
+  ],
+  "nota": "Ventas comparables +11,0% (+7,7% sin nafta ni tipo de cambio). Ganancia por acción: US$ 5,66."
+ },
+ "fortalezas": [
+  "Ventas comparables +11,0% en el trimestre (+7,7% sin el efecto de la nafta y el tipo de cambio) y ventas digitales +19,6%.",
+  "Cuotas de membresía de US$ 1,41 mil M (+6,2%) en el trimestre, equivalentes al 48% de la ganancia operativa.",
+  "Caja neta de US$ 17,0 mil M: caja e inversiones por US$ 23,2 mil M contra una deuda de US$ 6,2 mil M."
+ ],
+ "debilidades": [
+  "Margen operativo de 3,9% en 12 meses: cada US$ 100 de ingresos dejan US$ 3,9 de ganancia operativa.",
+  "Flujo libre de US$ 9,5 mil M en 12 meses, el 3% de los ingresos; la inversión en locales y equipos subió 43% en el trimestre, a US$ 2,18 mil M.",
+  "Parte de la ganancia del trimestre vino de efectos puntuales: US$ 209 M de beneficios impositivos (US$ 0,47 por acción) y US$ 0,26 por acción de reintegros de aranceles."
+ ],
+ "cedear": {
+  "ticker": "COST",
+  "ratio": "48:1",
+  "precioArs": 38900.0,
+  "dolarImplicito": 1751.22,
+  "fuente": "Data912 (BYMA) y ratio BYMA"
+ },
+ "cotizacion": {
+  "var12m": 26.1,
+  "distMax": -3.51,
+  "precio": 1066.23,
+  "variacionDia": -1.39,
+  "rango52": [
+   821.93,
+   1105.04
+  ],
+  "capitalizacion": 473193940230.0,
+  "proximoBalance": null
+ },
+ "prevision": {
+  "periodo": "2do Trimestre FY27 (Noviembre 2026-Febrero 2027)",
+  "items": [],
+  "nota": "La empresa no publicó una previsión. El balance salió después del cierre del 10/12, día en que la acción cerró en US$ 1.066,23 (−1,4%, Data912); la reacción se verá en la rueda del 11/12.",
+  "resumen": "La empresa no publicó una previsión. El balance salió después del cierre del 10/12, día en que la acción cerró en US$ 1.066,23 (−1,4%, Data912); la reacción se verá en la rueda del 11/12.",
+  "fuente": null
+ },
+ "conclusion": "Costco empezó su año fiscal 2027 con ingresos de US$ 75,8 mil M (+12,6%) y una ganancia neta de US$ 2,51 mil M (+25,6%), con ventas comparables +11,0% y ventas digitales +19,6%. Su modelo combina márgenes chicos y estables (el margen operativo pasó de 3,2% en 2017 a 3,9% en 2026) con ingresos que se multiplicaron por 2,3 en esos 10 años, y cierra el trimestre con una caja neta de US$ 17,0 mil M. En el trimestre declaró un dividendo especial de US$ 30 por acción (US$ 13,3 mil M), todavía sin pagar, que bajó el patrimonio a US$ 23,9 mil M. La acción cotiza a 48,6 veces la ganancia de 12 meses, por encima de su promedio de 43,9 de los últimos 5 años fiscales, y el flujo libre equivale al 3% de los ingresos.",
+ "noticiaClave": null,
+ "calculos": {
+  "ingresos": 311614000000.0,
+  "ingresosAnt": 280391000000.0,
+  "operativa": 12142000000.0,
+  "neta": 9739000000.0,
+  "eps": 21.92,
+  "flujoOperativo": 16555000000.0,
+  "inversiones": 7089000000.0,
+  "dividendos": 2534000000.0,
+  "recompras": 912000000.0,
+  "amortizaciones": 2738000000.0,
+  "patrimonio": 23866000000.0,
+  "deuda": 6161000000.0,
+  "deudaDetalle": {
+   "Deuda de largo plazo": 3912000000.0,
+   "Porción corriente de la deuda": 2249000000.0
+  },
+  "caja": 23198000000.0,
+  "cajaDetalle": {
+   "Caja y equivalentes": 22333000000.0,
+   "Inversiones de corto plazo": 865000000.0
+  },
+  "acciones": 443801000,
+  "fechaAcciones": "2026-11-22",
+  "fechaBalance": "2026-11-22",
+  "como": "Año fiscal FY26 (10-K, 52 semanas al 30/8/26) + 1er trimestre FY27 (12 semanas al 22/11/26, EX-99.1 del 8-K del 10/12/26) − 1er trimestre FY26 (10-Q); el 10-Q todavía no se presentó. Caja = caja y equivalentes + inversiones de corto plazo; deuda sin arrendamientos; acciones del balance al 22/11/26. Dividendos pagados (el dividendo especial de US$ 30 por acción está declarado y pendiente de pago al cierre del trimestre)."
+ },
+ "fuentes": [
+  {
+   "nombre": "Comunicado del balance (SEC, 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+   "fecha": "2026-12-10"
+  },
+  {
+   "nombre": "SEC XBRL companyfacts",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+   "fecha": "2026-11-22"
+  },
+  {
+   "nombre": "Data912 (precios)",
+   "url": "https://data912.com/live/usa_stocks",
+   "fecha": "2026-12-10"
+  },
+  {
+   "nombre": "Data912 (CEDEARs en BYMA)",
+   "url": "https://data912.com/live/arg_cedears",
+   "fecha": "2026-12-10"
+  }
+ ]
+}
