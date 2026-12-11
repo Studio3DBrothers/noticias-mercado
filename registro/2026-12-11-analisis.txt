@@ -3,3 +3,8 @@
 07:32 punto 0: propuestos de los últimos 4 días (07/12 a 11/12): AVGO-4T-FY26 y COST-1T-FY27 ya figuran en indice.json; nada pendiente.
 07:33 SEC submissions (49 empresas, User-Agent autorizado) desde el 10/12 (día hábil anterior): COST 8-K 2.02 (ya publicado), AXP 8-K 5.04, PBR 6-K, BBD 6-K x2 (ya revisados el 10/12, no son balances). Sin presentaciones nuevas hoy. Ningún balance sin informe.
 07:33 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+13:32 corrida programada PRE (FECHA 2026-12-11)
+13:32 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (18edf6a): OK
+13:32 punto 0: propuestos de los últimos 4 días (09/12 y 10/12): AVGO-4T-FY26 y COST-1T-FY27 ya figuran en indice.json; nada pendiente.
+13:32 SEC submissions (49 empresas, User-Agent autorizado) desde el 10/12: COST 8-K 2.02 (ya publicado), AXP 8-K 5.04, PBR 6-K, BBD 6-K x2 (ya revisados, no son balances). Sin presentaciones nuevas hoy antes de la apertura.
+13:32 no hay informes para armar en este turno. Fin de la corrida PRE.
