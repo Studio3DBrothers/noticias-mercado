@@ -3,3 +3,4 @@
 05:52:00 noticias.json generado y validado OK (JSON válido, 6 noticias, urls https de dominios permitidos sin repetir, sin fechas en valores; sin balances de la lista presentados el 10/12; una sola de dólar, Fed/tasas y Merval/ADR; destacados Ibovespa, bitcoin y VIX sin repetir temas)
 05:52:00 hoja renderizada (Playwright 1080 px, escala 2); Merval ▲ 1,4% pero contra caída de Wall Street -> ventana doble; revisión: fondo oscuro al logo de Caterpillar (no se veía) y quitado subtítulo no verificado de Nvidia; re-render OK
 05:52:06 copiadas hoja-2026-12-11.png, hoja.png, noticias.json y propuestas/2026-12-11/; borradas hojas de más de 7 días (anteriores al 4/12); commit y push a origin/main
+05:52:13 push OK dc5eb28; verificado con git ls-tree: hoja-2026-12-11.png y noticias.json en origin/main. Sin aviso (publicación correcta).
