@@ -25,3 +25,9 @@
 19:35 COST-1T-FY27: datos del EX-99.1 (costex9918-k121026.htm) + companyfacts (10-K FY26 y 10-Q 1T FY26); 12 meses = FY26 + 1T FY27 − 1T FY26 (el 10-Q todavía no se presentó). Precio Data912 /live/usa_stocks (US$ 1.066,23, −1,39%, cierre del 10/12), /historical/usa_stocks/COST (hasta el 9/12) y /live/arg_cedears (COST $ 38.900; ratio 48:1 BYMA, el catálogo de la app no está en el repo; dólar implícito $ 1.751, coherente con AAPL $ 1.752). Nota: Data912 responde 403 al User-Agent por defecto de Python urllib; con curl funciona. Semáforo: valuación rojo (P/E 48,6), rentabilidad rojo (margen operativo 3,9%; ROE 40,8%), balance verde (caja neta), flujo rojo (3,0%), crecimiento verde (+11,1%), retorno rojo (0,7%; el dividendo especial de US$ 30 está declarado y sin pagar). Indicadores: promedio FY22-FY26. Sin previsión de la empresa. Controles del punto 6: OK. Render: 2 páginas; en la copia de trabajo se bajó el nodo de ganancia neta del Sankey para que no tape el rótulo de ganancia operativa (márgenes chicos). Revisión visual: OK.
 19:35 publicado: analisis/COST-1T-FY27/ + indice.json (15 informes; validación OK).
 19:35 commit 4d43eb6 subido a main y verificado con git ls-tree (analisis/COST-1T-FY27/ con sus 4 archivos). Fin de la corrida POST.
+
+21:31 corrida programada CONTROL (FECHA 2026-12-10)
+21:31 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (a9ecac3): OK
+21:32 punto 0: propuestos de los últimos 4 días (06/12 a 10/12): AVGO-4T-FY26 y COST-1T-FY27 ya figuran en indice.json; nada pendiente.
+21:31 SEC submissions (49 empresas, User-Agent autorizado) desde el 09/12: sin presentaciones nuevas desde la corrida POST; COST 8-K 2.02 (ya publicado), AVGO 8-K 2.02 (ya publicado), AXP 8-K 5.04, PBR 6-K, BBD 6-K x2, NVDA 10-Q y 8-K 5.02, MSFT 8-K 5.07, CRWV 8-K 8.01, NU 6-K, SPOT 6-K ya revisados, sin balance nuevo.
+21:31 no hay informes para armar en este turno. Fin de la corrida CONTROL.
