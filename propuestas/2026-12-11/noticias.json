@@ -1,0 +1,456 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-11T06:05:00-03:00",
+ "titular": {
+  "titulo": "Wall Street se hunde cerca de 3% por la Fed y las dudas sobre la IA; el Merval resiste con 1,4% y el Ibovespa cae 1,5%",
+  "bajada": "El Dow perdió 1.587 puntos un día después de la suba de tasas, con la inflación en 3,7% anual; Nvidia cayó 5,5%. En Buenos Aires subieron los bancos, aunque el riesgo país trepó a 923. En Brasil el real se debilitó."
+ },
+ "noticias": [
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "AVGO",
+    "CAT",
+    "JPM"
+   ],
+   "balance": false,
+   "titulo": "Wall Street tiene una jornada de fuertes pérdidas: el Dow cae 1.587 puntos y el S&P 500 queda 9,9% debajo de su récord",
+   "resumen": "Bajó casi 95% de las acciones del S&P 500. Pesaron la Fed, que anticipó más subas en 2027, y las dudas sobre el financiamiento de centros de datos de IA. Broadcom fue excepción.",
+   "fuente": "Yahoo Finance (AP)",
+   "fecha": "2026-12-10",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
+   "cifras": [
+    {
+     "nombre": "S&P 500",
+     "valor": "7.046,57",
+     "variacion": "▼ 2,91%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "Dow Jones",
+     "valor": "49.148,59",
+     "variacion": "▼ 3,13%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "23.334,34",
+     "variacion": "▼ 3,03%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.653,03",
+     "variacion": "▼ 2,99%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "MSFT",
+     "valor": "",
+     "variacion": "▼ 3,6%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "AAPL",
+     "valor": "",
+     "variacion": "▼ 3,1%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "AVGO",
+     "valor": "",
+     "variacion": "▲ 2,0%",
+     "dir": "up",
+     "cuando": "cierre 10/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "fed-inflacion",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Inflación de EE.UU.: 3,7% anual en noviembre y el bono a 10 años roza 5% tras la suba de la Fed",
+   "resumen": "Los precios bajaron 0,1% en el mes por la nafta, pero la núcleo subió 0,2%. Con la tasa de la Fed en 4%-4,25%, el rendimiento a 10 años tocó 4,99% y cerró cerca de 4,93%.",
+   "fuente": "BLS",
+   "fecha": "2026-12-10",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm?aff_id=1031",
+   "cifras": [
+    {
+     "nombre": "IPC anual",
+     "valor": "3,7%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "noviembre"
+    },
+    {
+     "nombre": "IPC mensual",
+     "valor": "−0,1%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "noviembre"
+    },
+    {
+     "nombre": "IPC núcleo anual",
+     "valor": "2,9%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "noviembre"
+    },
+    {
+     "nombre": "Bono a 10 años",
+     "valor": "4,93%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 10/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "nvidia",
+   "seccion": "cartera",
+   "tickers": [
+    "NVDA"
+   ],
+   "balance": false,
+   "titulo": "Nvidia cae 5,5% tras presentar su informe trimestral demorado con debilidades en controles internos",
+   "resumen": "El 10-Q, entregado sobre el límite, reconoce debilidades materiales en el control contable y advierte por demoras de socios en financiar centros de datos. Huang declaró ante el Congreso.",
+   "fuente": "Axios",
+   "fecha": "2026-12-09",
+   "url": "https://axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+   "cifras": [
+    {
+     "nombre": "NVDA",
+     "valor": "",
+     "variacion": "▼ 5,5%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": [],
+   "motivo": "Informe con debilidades de control interno, dudas sobre el financiamiento de la IA y la causa por chips que llegaron a China."
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "BBAR",
+    "ALUA",
+    "BMA",
+    "PAMP",
+    "SUPV",
+    "LOMA",
+    "TRAN",
+    "COME",
+    "GLOB",
+    "MELI"
+   ],
+   "balance": false,
+   "titulo": "El Merval sube 1,4% impulsado por los bancos pese al derrumbe de Wall Street; el riesgo país sube a 923",
+   "resumen": "En dólares el índice quedó casi sin cambios. Los bonos perdieron impulso ante versiones de una recompra de deuda y en Nueva York cayeron Globant y Mercado Libre.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-10",
+   "url": "https://www.infobae.com/economia/2026/12/10/jornada-financiera-el-riesgo-pais-volvio-a-subir-y-las-acciones-argentinas-resistieron-el-desplome-de-wall-street/",
+   "cifras": [
+    {
+     "nombre": "S&P Merval",
+     "valor": "84.849",
+     "variacion": "▲ 1,4%",
+     "dir": "up",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "Merval en dólares",
+     "valor": "48,15",
+     "variacion": "▼ 0,1%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "Riesgo país",
+     "valor": "923 pb",
+     "variacion": "▲ 12 pb",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "BBAR",
+     "valor": "",
+     "variacion": "▲ 3,8%",
+     "dir": "up",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "ALUA",
+     "valor": "",
+     "variacion": "▲ 2,5%",
+     "dir": "up",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "BMA",
+     "valor": "",
+     "variacion": "▲ 2,4%",
+     "dir": "up",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "LOMA",
+     "valor": "",
+     "variacion": "▼ 3,3%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "TRAN",
+     "valor": "",
+     "variacion": "▼ 3,0%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "GLOB (ADR)",
+     "valor": "",
+     "variacion": "▼ 4,7%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "MELI",
+     "valor": "",
+     "variacion": "▼ 2,9%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el mayorista sube a $ 1.628, nuevo máximo nominal, y el blue baja a $ 1.670",
+   "resumen": "El oficial encadenó otra suba mientras el blue y los financieros retrocedieron. El BCRA no compró divisas y las reservas subieron US$ 274 millones.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-10",
+   "url": "https://www.ambito.com/finanzas/el-dolar-blue-anoto-su-tercera-baja-4-ruedas-y-la-brecha-el-oficial-perforo-un-nivel-clave-n6354584",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.628",
+     "variacion": "▲ $ 3",
+     "dir": "up",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "BNA (venta)",
+     "valor": "$ 1.655",
+     "variacion": "▲ $ 5",
+     "dir": "up",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.656,73",
+     "variacion": "▼ 0,4%",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "CCL",
+     "valor": "$ 1.752,50",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "Blue (venta)",
+     "valor": "$ 1.670",
+     "variacion": "▼ $ 5",
+     "dir": "down",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "Tarjeta",
+     "valor": "$ 2.151,50",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "Brecha CCL",
+     "valor": "7,6%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 10/12"
+    },
+    {
+     "nombre": "Reservas",
+     "valor": "US$ 49.596 M",
+     "variacion": "▲ US$ 274 M",
+     "dir": "up",
+     "cuando": "cierre 10/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "licitacion",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "El Tesoro hace hoy la última licitación en pesos del año con vencimientos por cerca de $ 14,9 billones",
+   "resumen": "Busca renovar la mayor parte de los vencimientos en un contexto de liquidez ajustada y presión sobre las tasas cortas.",
+   "fuente": "BAE Negocios",
+   "fecha": "2026-12-10",
+   "url": "https://www.baenegocios.com/finanzas/leve-suba-del-dolar-y-baja-del-riesgo-pais-a-la-espera-del-resultado-de-la-ultima-licitacion-del-ano/",
+   "cifras": [
+    {
+     "nombre": "Vencimientos",
+     "valor": "$ 14,9 billones",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "licitación 11/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [
+  {
+   "ticker": "ORCL",
+   "nombre": "Oracle",
+   "fecha": "2026-12-14",
+   "momento": "despues"
+  }
+ ],
+ "movimientos": [
+  {
+   "ticker": "NVDA",
+   "variacion": "▼ 5,5%",
+   "dir": "down",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "GLOB",
+   "variacion": "▼ 4,7%",
+   "dir": "down",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "BBAR",
+   "variacion": "▲ 3,8%",
+   "dir": "up",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "GOOGL",
+   "variacion": "▼ 3,7%",
+   "dir": "down",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "CAT",
+   "variacion": "▼ 3,7%",
+   "dir": "down",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "MSFT",
+   "variacion": "▼ 3,6%",
+   "dir": "down",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "JNJ",
+   "variacion": "▼ 3,5%",
+   "dir": "down",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "LOMA",
+   "variacion": "▼ 3,3%",
+   "dir": "down",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "AAPL",
+   "variacion": "▼ 3,1%",
+   "dir": "down",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "JPM",
+   "variacion": "▼ 3,0%",
+   "dir": "down",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "AMZN",
+   "variacion": "▼ 3,0%",
+   "dir": "down",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "MELI",
+   "variacion": "▼ 2,9%",
+   "dir": "down",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "ALUA",
+   "variacion": "▲ 2,5%",
+   "dir": "up",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "BMA",
+   "variacion": "▲ 2,4%",
+   "dir": "up",
+   "cuando": "cierre 10/12"
+  },
+  {
+   "ticker": "AVGO",
+   "variacion": "▲ 2,0%",
+   "dir": "up",
+   "cuando": "cierre 10/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Ibovespa ▼ 1,5%, a 165.566 puntos",
+   "detalle": "Cayeron 69 de las 76 acciones del índice y el dólar subió cerca de 1,7%, a R$ 5,77, con el paquete fiscal en discusión."
+  },
+  {
+   "titulo": "Bitcoin cerca de US$ 47.400",
+   "detalle": "Bajó más de 5% en la jornada, después de haber superado los US$ 50.000 el día anterior."
+  },
+  {
+   "titulo": "VIX en torno a 26,3",
+   "detalle": "El índice de volatilidad subió cerca de 27% en el día."
+  }
+ ],
+ "hoja": "hoja-2026-12-11.png",
+ "hojaFecha": "2026-12-11"
+}
