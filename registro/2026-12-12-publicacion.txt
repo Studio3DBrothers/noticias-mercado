@@ -5,3 +5,4 @@
 05:52:01 hoja renderizada (Playwright 1080 px, escala 2), Merval 0,9% -> 1 ventana; revisión: nombre de ADR cortado, $ separado del número y ventanas con huecos -> corregido y re-render OK
 05:52:01 copiadas hoja-2026-12-12.png, hoja.png, noticias.json y propuestas/2026-12-12/; borradas hojas anteriores al 5/12; commit y push
 05:52:07 push OK f19ba03; verificado con git ls-tree: hoja-2026-12-12.png y noticias.json en origin/main. Sin aviso (publicación correcta).
+08:41 corrida de control 8:41: hoja-2026-12-12.png ya está en origin/main — ya publicada, no se hace nada más
