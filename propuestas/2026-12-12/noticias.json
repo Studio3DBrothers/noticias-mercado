@@ -1,0 +1,511 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-12T06:10:00-03:00",
+ "titular": {
+  "titulo": "Wall Street cierra su peor semana desde noviembre pese al rebote del Nasdaq; el Merval sube 0,9% y el Ibovespa cede 0,24%",
+  "bajada": "El viernes el Nasdaq ganó 1,1% con Broadcom y el petróleo se hundió cerca de 6%, pero el S&P 500 perdió 3,2% en la semana. En Buenos Aires saltó Metrogas y el riesgo país subió a 940."
+ },
+ "noticias": [
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [
+    "AVGO",
+    "SHOP",
+    "CVX"
+   ],
+   "balance": false,
+   "titulo": "Wall Street frena la venta con el rebote de los chips y el petróleo en baja, pero cierra una semana de fuertes pérdidas",
+   "resumen": "Broadcom tiró del Nasdaq y las aéreas subieron con el crudo en baja; la energía cayó. Pesaron en la semana la suba de tasas de la Fed y las dudas sobre la IA. El bono a 10 años bajó a 4,88%.",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-11",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+   "cifras": [
+    {
+     "nombre": "S&P 500",
+     "valor": "7.066,17",
+     "variacion": "▲ 0,28%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Dow Jones",
+     "valor": "48.993,88",
+     "variacion": "▼ 0,31%",
+     "dir": "down",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "23.587,96",
+     "variacion": "▲ 1,09%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.646,16",
+     "variacion": "▼ 0,26%",
+     "dir": "down",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "S&P 500 en la semana",
+     "valor": "",
+     "variacion": "▼ 3,2%",
+     "dir": "down",
+     "cuando": "semana al 11/12"
+    },
+    {
+     "nombre": "Dow en la semana",
+     "valor": "",
+     "variacion": "▼ 3,5%",
+     "dir": "down",
+     "cuando": "semana al 11/12"
+    },
+    {
+     "nombre": "Nasdaq en la semana",
+     "valor": "",
+     "variacion": "▼ 2,5%",
+     "dir": "down",
+     "cuando": "semana al 11/12"
+    },
+    {
+     "nombre": "Bono a 10 años",
+     "valor": "4,88%",
+     "variacion": "▼ 5 pb",
+     "dir": "down",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "VIX",
+     "valor": "23,25",
+     "variacion": "▼ 11,4%",
+     "dir": "down",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Petróleo Brent",
+     "valor": "US$ 84,77",
+     "variacion": "▼ 6%",
+     "dir": "down",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "AVGO",
+     "valor": "US$ 350,80",
+     "variacion": "▲ 8,7%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "SHOP",
+     "valor": "",
+     "variacion": "▲ 10,3%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "CVX",
+     "valor": "",
+     "variacion": "▼ 5,5%",
+     "dir": "down",
+     "cuando": "cierre 11/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "TXAR",
+    "TECO2",
+    "TRAN",
+    "YPFD",
+    "TGNO4",
+    "GGAL",
+    "MELI",
+    "TGSU2",
+    "IRSA"
+   ],
+   "balance": false,
+   "titulo": "El Merval sube 0,9% con el rebote de Wall Street, pero los bonos caen y el riesgo país trepa a 940 puntos",
+   "resumen": "En dólares el índice ganó 1,4%. Los bonos en dólares retrocedieron y el riesgo país sumó 17 puntos. YPF bajó con el petróleo; en Nueva York subieron Mercado Libre y Galicia.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-11",
+   "url": "https://www.infobae.com/economia/2026/12/11/jornada-financiera-el-riesgo-pais-volvio-a-subir-las-acciones-argentinas-repuntaron-y-el-dolar-extendio-su-avance/",
+   "cifras": [
+    {
+     "nombre": "S&P Merval",
+     "valor": "85.626",
+     "variacion": "▲ 0,9%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Merval en dólares",
+     "valor": "49",
+     "variacion": "▲ 1,4%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Riesgo país",
+     "valor": "940 pb",
+     "variacion": "▲ 17 pb",
+     "dir": "down",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Merval en la semana",
+     "valor": "",
+     "variacion": "▲ 2,7%",
+     "dir": "up",
+     "cuando": "semana al 11/12"
+    },
+    {
+     "nombre": "TXAR",
+     "valor": "",
+     "variacion": "▲ 4,8%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "TECO2",
+     "valor": "",
+     "variacion": "▲ 2,9%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "TRAN",
+     "valor": "",
+     "variacion": "▲ 2,3%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "YPFD",
+     "valor": "",
+     "variacion": "▼ 1,0%",
+     "dir": "down",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "CAAP (ADR)",
+     "valor": "",
+     "variacion": "▲ 3,2%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "MELI",
+     "valor": "",
+     "variacion": "▲ 2,6%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "GGAL (ADR)",
+     "valor": "",
+     "variacion": "▲ 2,1%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "TGS (ADR)",
+     "valor": "",
+     "variacion": "▲ 2,1%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "YPF (ADR)",
+     "valor": "",
+     "variacion": "▼ 1,1%",
+     "dir": "down",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "IRSA (ADR)",
+     "valor": "",
+     "variacion": "▼ 1,1%",
+     "dir": "down",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Tenaris (ADR)",
+     "valor": "",
+     "variacion": "▼ 4,3%",
+     "dir": "down",
+     "cuando": "cierre 11/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "metrogas",
+   "seccion": "cartera",
+   "tickers": [
+    "METR",
+    "EDN"
+   ],
+   "balance": false,
+   "titulo": "Metrogas salta cerca de 15% tras la prórroga de su licencia por 20 años, que allana su venta a Edenor",
+   "resumen": "Un decreto extendió la licencia hasta 2047 a cambio de inversiones por US$ 186,8 millones y del retiro de reclamos al Estado. Destraba la compra del 70% por parte de Edenor por US$ 780 millones.",
+   "fuente": "La Nación",
+   "fecha": "2026-12-11",
+   "url": "https://www.lanacion.com.ar/economia/las-acciones-de-metrogas-saltan-14-tras-la-decision-del-gobierno-de-prorrogar-su-licencia-nid11122026/",
+   "cifras": [
+    {
+     "nombre": "METR",
+     "valor": "",
+     "variacion": "▲ 14,9%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "EDN (ADR)",
+     "valor": "",
+     "variacion": "▲ 5,6%",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Inversión comprometida",
+     "valor": "US$ 186,8 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "10 años"
+    },
+    {
+     "nombre": "Compra de Edenor",
+     "valor": "US$ 780 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "70% de Metrogas"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el mayorista sube a $ 1.629, otro máximo nominal, y el blue escala $ 20 en la semana hasta $ 1.680",
+   "resumen": "El oficial sumó su quinta suba seguida y los financieros también avanzaron. El BCRA no compró por segundo día y cerró la semana con compras por US$ 65 millones.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-11",
+   "url": "https://www.ambito.com/finanzas/el-dolar-blue-trepo-20-la-semana-y-anoto-un-maximo-siete-ruedas-n6355019",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.629",
+     "variacion": "▲ $ 1",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "BNA (venta)",
+     "valor": "$ 1.655",
+     "variacion": "=",
+     "dir": "flat",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.660,82",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "CCL",
+     "valor": "$ 1.764,75",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Blue (venta)",
+     "valor": "$ 1.680",
+     "variacion": "▲ $ 10",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Brecha CCL",
+     "valor": "8,3%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Reservas",
+     "valor": "US$ 49.682 M",
+     "variacion": "▲ US$ 86 M",
+     "dir": "up",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Compras BCRA",
+     "valor": "US$ 65 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "semana al 11/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "licitacion",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "El Tesoro renueva 91,3% de los vencimientos en la última licitación del año y libera $ 1,3 billones",
+   "resumen": "Adjudicó $ 13,59 billones con tasas algo más altas y estiró el plazo promedio a 12,2 meses; casi la mitad vence después de las elecciones de 2027.",
+   "fuente": "La Nación",
+   "fecha": "2026-12-11",
+   "url": "https://www.lanacion.com.ar/economia/licitacion-de-deuda-el-gobierno-no-renovo-el-total-de-lo-que-le-vence-y-liberara-13-billones-a-la-nid11122026/",
+   "cifras": [
+    {
+     "nombre": "Rollover",
+     "valor": "91,28%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Adjudicado",
+     "valor": "$ 13,59 billones",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "Liquidez liberada",
+     "valor": "$ 1,3 billones",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 11/12"
+    },
+    {
+     "nombre": "LECAP a 8,5 meses",
+     "valor": "2,60% mensual",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 11/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [
+  {
+   "ticker": "ORCL",
+   "nombre": "Oracle",
+   "fecha": "2026-12-14",
+   "momento": "despues"
+  }
+ ],
+ "movimientos": [
+  {
+   "ticker": "METR",
+   "variacion": "▲ 14,9%",
+   "dir": "up",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "SHOP",
+   "variacion": "▲ 10,3%",
+   "dir": "up",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "AVGO",
+   "variacion": "▲ 8,7%",
+   "dir": "up",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "EDN",
+   "variacion": "▲ 5,6%",
+   "dir": "up",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "CVX",
+   "variacion": "▼ 5,5%",
+   "dir": "down",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "TXAR",
+   "variacion": "▲ 4,8%",
+   "dir": "up",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "TECO2",
+   "variacion": "▲ 2,9%",
+   "dir": "up",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "MELI",
+   "variacion": "▲ 2,6%",
+   "dir": "up",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "TRAN",
+   "variacion": "▲ 2,3%",
+   "dir": "up",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "GGAL",
+   "variacion": "▲ 2,1%",
+   "dir": "up",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "TGSU2",
+   "variacion": "▲ 2,1%",
+   "dir": "up",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "IRSA",
+   "variacion": "▼ 1,1%",
+   "dir": "down",
+   "cuando": "cierre 11/12"
+  },
+  {
+   "ticker": "YPFD",
+   "variacion": "▼ 1,0%",
+   "dir": "down",
+   "cuando": "cierre 11/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Ibovespa ▼ 0,24%, a 165.174 puntos",
+   "detalle": "Petrobras cayó cerca de 4% con el crudo y el índice perdió 3% en la semana. El dólar bajó 0,54%, a R$ 5,75. La inflación de noviembre fue 0,36% (4,82% en 12 meses)."
+  },
+  {
+   "titulo": "Bitcoin cerca de US$ 46.790",
+   "detalle": "Terminó la jornada casi sin cambios, por debajo de los US$ 50.000."
+  }
+ ],
+ "hoja": "hoja-2026-12-12.png",
+ "hojaFecha": "2026-12-12"
+}
