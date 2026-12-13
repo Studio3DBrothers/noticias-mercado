@@ -102,7 +102,7 @@ jobs:
                 const st = lstatSync(f);
                 if (st.isDirectory()) recorrer(f);
                 else if (st.isFile()) archivos.push(f);
-                else frenar("En el sitio hay algo que no es archivo ni carpeta: " + f);
+                else frenar("En el sitio hay algo que no es archivo ni carpeta: " + JSON.stringify(f));
               }
             };
             recorrer(".");
@@ -122,12 +122,12 @@ jobs:
               const datos = readFileSync(f);
               if (f === "noticias.json") ok = true;
               else if (f === "analisis/indice.json") { const x = json(f); ok = !!x && x.formato === "analisis-mercado/1"; if (!ok) frenar("analisis/indice.json inválido"); }
-              else if (/^hoja[a-z0-9-]*\.png$/.test(f)) { ok = empieza(datos, PNG); if (!ok) frenar("No es PNG: " + f); }
-              else if (/^analisis\/[A-Za-z0-9.-]+\/hoja-[12]\.jpg$/.test(f)) { ok = empieza(datos, JPG); if (!ok) frenar("No es JPG: " + f); }
-              else if (/^analisis\/[A-Za-z0-9.-]+\/informe\.pdf$/.test(f)) { ok = empieza(datos, PDF); if (!ok) frenar("No es PDF: " + f); }
+              else if (/^hoja[a-z0-9-]{0,37}\.png$/.test(f)) { ok = empieza(datos, PNG); if (!ok) frenar("No es PNG: " + JSON.stringify(f)); }
+              else if (/^analisis\/[A-Za-z0-9.-]+\/hoja-[12]\.jpg$/.test(f)) { ok = empieza(datos, JPG); if (!ok) frenar("No es JPG: " + JSON.stringify(f)); }
+              else if (/^analisis\/[A-Za-z0-9.-]+\/informe\.pdf$/.test(f)) { ok = empieza(datos, PDF); if (!ok) frenar("No es PDF: " + JSON.stringify(f)); }
               if (!ok) continue;
               const firma = sign(null, datos, clave);
-              if (firma.length !== 64 || !verify(null, datos, pub, firma)) frenar("La firma no verifica: " + f);
+              if (firma.length !== 64 || !verify(null, datos, pub, firma)) frenar("La firma no verifica: " + JSON.stringify(f));
               writeFileSync(f === "noticias.json" ? "noticias.sig" : f + ".sig", firma.toString("base64") + "\n");
               n++;
             }

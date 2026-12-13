@@ -17,14 +17,14 @@ const aviso = (m) => console.log('AVISO: ' + m);
 const carpeta = (d) => {
   if (!existsSync(d)) return false;
   const st = lstatSync(d);
-  if (st.isSymbolicLink()) falla('symlink (no se publica): ' + d);
-  if (!st.isDirectory()) falla('no es carpeta: ' + d);
+  if (st.isSymbolicLink()) falla('symlink (no se publica): ' + JSON.stringify(d));
+  if (!st.isDirectory()) falla('no es carpeta: ' + JSON.stringify(d));
   return true;
 };
 const comun = (f) => {
   if (!existsSync(f)) return false;
   const st = lstatSync(f);
-  if (st.isSymbolicLink()) falla('symlink (no se publica): ' + f);
+  if (st.isSymbolicLink()) falla('symlink (no se publica): ' + JSON.stringify(f));
   return st.isFile();
 };
 
@@ -44,10 +44,10 @@ try {
 if (hoja?.formato !== 'noticias-mercado/1') falla('noticias.json: formato desconocido');
 const gen = Date.parse(hoja.generado);
 if (!Number.isFinite(gen)) falla('noticias.json: "generado" no es una fecha');
-if (gen > Date.now() + FUTURO_MS) falla('noticias.json: "generado" está en el futuro (' + hoja.generado + ')');
+if (gen > Date.now() + FUTURO_MS) falla('noticias.json: "generado" está en el futuro (' + JSON.stringify(hoja.generado) + ')');
 if (!Array.isArray(hoja.noticias) || !hoja.noticias.length) falla('noticias.json: sin noticias');
-// Mismo patrón que la app y que el firmador (solo se firman hoja*.png): si no, la imagen quedaría sin firma.
-const imagen = typeof hoja.hoja === 'string' && /^hoja[a-z0-9-]{0,40}\.png$/.test(hoja.hoja) ? hoja.hoja : '';
+// Mismo patrón que la app (máx. 41 caracteres antes de .png, como /^[a-z0-9][a-z0-9-]{0,40}\.png$/) y que el firmador (solo se firman hoja*.png): si no, la imagen quedaría sin firma.
+const imagen = typeof hoja.hoja === 'string' && /^hoja[a-z0-9-]{0,37}\.png$/.test(hoja.hoja) ? hoja.hoja : '';
 if (hoja.hoja && !imagen) falla('noticias.json: nombre de imagen inválido (tiene que ser hoja*.png)');
 if (imagen && !comun(imagen)) falla('falta la imagen que nombra noticias.json: ' + imagen);
 // Links: la app descarta la noticia con un link fuera de su lista; acá solo se avisa (no se frena la hoja del día por un link).
@@ -55,7 +55,7 @@ const DOMINIOS = ['ambito.com', 'infobae.com', 'lanacion.com.ar', 'cronista.com'
 for (const n of hoja.noticias) {
   const m = /^https:\/\/([a-z0-9.-]+)(\/|$)/i.exec(String(n?.url || ''));
   const host = m ? m[1].toLowerCase().replace(/^www\./, '') : '';
-  if (!host || !DOMINIOS.some((d) => host === d || host.endsWith('.' + d))) aviso('link fuera de la lista de la app (la app no muestra esa noticia): ' + n?.url);
+  if (!host || !DOMINIOS.some((d) => host === d || host.endsWith('.' + d))) aviso('link fuera de la lista de la app (la app no muestra esa noticia): ' + JSON.stringify(String(n?.url ?? '').slice(0, 300)));
 }
 
 // ── 2. Lista blanca: lo único que se publica ──
@@ -82,10 +82,10 @@ if (carpeta('analisis') && comun('analisis/indice.json')) {
       aviso('informe que la app no muestra (id o carpeta inválidos): ' + JSON.stringify(x?.id));
       continue;
     }
-    if (!carpeta('analisis/' + id)) falla('falta la carpeta del informe: analisis/' + id + '/');
+    if (!carpeta('analisis/' + id)) falla('falta la carpeta del informe: ' + JSON.stringify('analisis/' + id + '/'));
     for (const f of ['hoja-1.jpg', 'hoja-2.jpg', 'informe.pdf']) {
       const r = x.carpeta + f;
-      if (!comun(r)) falla('falta un archivo del Análisis fundamental: ' + r);
+      if (!comun(r)) falla('falta un archivo del Análisis fundamental: ' + JSON.stringify(r));
       archivos.add(r);
     }
   }
@@ -96,7 +96,7 @@ if (comun('logos/app.png')) archivos.add('logos/app.png');
 if (carpeta('guias')) for (const f of readdirSync('guias')) if (/\.pdf$/.test(f) && comun(join('guias', f))) archivos.add(join('guias', f));
 
 // Lo que sí o sí tiene que estar (si falta, no se publica un sitio incompleto).
-for (const f of ['noticias.json', 'guias/control-de-inversiones.pdf', 'guias/maker-control-3d.pdf', 'guias/torneo-poker-club.pdf']) if (!archivos.has(f)) falla('falta un archivo obligatorio: ' + f);
+for (const f of ['noticias.json', 'guias/control-de-inversiones.pdf', 'guias/maker-control-3d.pdf', 'guias/torneo-poker-club.pdf']) if (!archivos.has(f)) falla('falta un archivo obligatorio: ' + JSON.stringify(f));
 
 // ── 3. Copia ──
 for (const f of archivos) {
