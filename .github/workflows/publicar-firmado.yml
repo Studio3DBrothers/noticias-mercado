@@ -1,7 +1,9 @@
 # Publica el sitio (GitHub Pages) con noticias.json FIRMADO.
 # La firma se genera en el mismo despliegue que la hoja: nunca hay hoja nueva con firma vieja.
 # noticias.sig = base64 de los 64 bytes de la firma Ed25519 sobre los bytes exactos de noticias.json.
-# Cada imagen hoja*.png lleva su hoja*.png.sig con el mismo formato.
+# Cada imagen hoja*.png lleva su hoja*.png.sig con el mismo formato; lo mismo el Análisis fundamental
+# (analisis/indice.json y cada hoja-1.jpg, hoja-2.jpg e informe.pdf). Solo se publica la lista blanca de .github/scripts/sitio.mjs.
+# Dos jobs: "armar" (sin la clave, corre el script del repo) y "firmar-y-publicar" (con la clave, solo código de este archivo).
 name: Publicar sitio firmado
 
 on:
@@ -44,52 +46,67 @@ jobs:
           echo "publicado=$vivo main=$SHA fallas=$fallas"
           if [ "$vivo" = "$SHA" ] || [ "${fallas:-0}" -gt 0 ]; then echo "publicar=false" >> "$GITHUB_OUTPUT"; else echo "publicar=true" >> "$GITHUB_OUTPUT"; fi
 
-  firmar-y-publicar:
+  # Job 1, SIN la clave: valida noticias.json y arma el sitio con la lista blanca (código del repo: .github/scripts/sitio.mjs).
+  armar:
     needs: revisar
-    # Solo main: workflow_dispatch deja elegir rama y no se firma la hoja de otra.
     if: github.ref == 'refs/heads/main' && needs.revisar.outputs.publicar == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validar y armar el sitio (lista blanca)
+        run: node .github/scripts/sitio.mjs _sitio
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sitio-sin-firma
+          path: _sitio
+          include-hidden-files: true
+          retention-days: 1
+
+  # Job 2, CON la clave (environment github-pages, solo main): NO hace checkout ni corre código del repo.
+  # Baja lo armado, firma con el código de acá abajo (protegido: cambiarlo exige permiso de Workflows) y publica.
+  # Firma noticias.json, las imágenes hoja*.png y todo analisis/ (indice.json, hoja-1.jpg, hoja-2.jpg, informe.pdf).
+  firmar-y-publicar:
+    needs: armar
     runs-on: ubuntu-latest
     # NOTICIAS_FIRMA es secreto del environment github-pages (Deployment branches: solo main).
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          persist-credentials: false
+          name: sitio-sin-firma
+          path: _sitio
 
-      - name: Firmar noticias.json
+      - name: Firmar
         env:
           NOTICIAS_FIRMA: ${{ secrets.NOTICIAS_FIRMA }}
+        working-directory: _sitio
         run: |
+          if [ -z "$NOTICIAS_FIRMA" ]; then echo "Falta el secreto NOTICIAS_FIRMA"; exit 1; fi
           node --input-type=module -e '
-            import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+            import { lstatSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+            import { join } from "node:path";
             import { createPrivateKey, createPublicKey, sign, verify } from "node:crypto";
-            const pem = process.env.NOTICIAS_FIRMA;
-            if (!pem) { console.error("Falta el secreto NOTICIAS_FIRMA"); process.exit(1); }
-            const clave = createPrivateKey(pem);
+            const clave = createPrivateKey(process.env.NOTICIAS_FIRMA);
             if (clave.asymmetricKeyType !== "ed25519") { console.error("La clave no es Ed25519"); process.exit(1); }
-            const archivos = ["noticias.json", ...readdirSync(".").filter((f) => /^hoja[a-z0-9-]*\.png$/.test(f))];
-            for (const f of archivos) {
+            const pub = createPublicKey(clave);
+            const j = JSON.parse(readFileSync("noticias.json", "utf8"));
+            if (j.formato !== "noticias-mercado/1" || !(Date.parse(j.generado) <= Date.now() + 2 * 3600e3)) { console.error("noticias.json inválido o con fecha futura"); process.exit(1); }
+            const todos = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? todos(join(d, e.name)) : [join(d, e.name)]));
+            const lista = todos(".").filter((f) => f === "noticias.json" || /^hoja[a-z0-9-]*\.png$/.test(f) || /^analisis\/(indice\.json|[A-Za-z0-9.-]+\/(hoja-[12]\.jpg|informe\.pdf))$/.test(f));
+            for (const f of lista) {
+              if (lstatSync(f).isSymbolicLink()) { console.error("symlink: " + f); process.exit(1); }
               const datos = readFileSync(f);
-              if (f === "noticias.json") {
-                try { JSON.parse(datos.toString("utf8")); } catch { console.error("noticias.json no es JSON válido: no se firma ni se publica"); process.exit(1); }
-              }
               const firma = sign(null, datos, clave);
-              if (firma.length !== 64 || !verify(null, datos, createPublicKey(clave), firma)) { console.error("La firma no verifica: " + f); process.exit(1); }
+              if (firma.length !== 64 || !verify(null, datos, pub, firma)) { console.error("La firma no verifica: " + f); process.exit(1); }
               writeFileSync(f === "noticias.json" ? "noticias.sig" : f + ".sig", firma.toString("base64") + "\n");
             }
-            console.log("Firmados:", archivos.length);
-            const pub = createPublicKey(clave).export({ format: "der", type: "spki" }).subarray(-32).toString("base64");
-            console.log("Firmado. Clave pública:", pub);
+            console.log("Firmados:", lista.length, "· clave pública:", pub.export({ format: "der", type: "spki" }).subarray(-32).toString("base64"));
           '
-
-      - name: Armar el sitio
-        run: |
-          mkdir -p _sitio
-          rsync -a --exclude='.git' --exclude='.github' --exclude='_sitio' ./ _sitio/
-          touch _sitio/.nojekyll
-          echo "${{ github.sha }}" > _sitio/version.txt
+          echo "${{ github.sha }}" > version.txt
 
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
