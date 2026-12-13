@@ -15,10 +15,8 @@ on:
     - cron: '17 * * * *'
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+# Ningún permiso por defecto: cada job pide solo lo que usa.
+permissions: {}
 
 concurrency:
   group: pages
@@ -51,6 +49,8 @@ jobs:
     needs: revisar
     if: github.ref == 'refs/heads/main' && needs.revisar.outputs.publicar == 'true'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -70,6 +70,9 @@ jobs:
   firmar-y-publicar:
     needs: armar
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     # NOTICIAS_FIRMA es secreto del environment github-pages (Deployment branches: solo main).
     environment:
       name: github-pages
@@ -90,21 +93,45 @@ jobs:
             import { lstatSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
             import { join } from "node:path";
             import { createPrivateKey, createPublicKey, sign, verify } from "node:crypto";
-            const clave = createPrivateKey(process.env.NOTICIAS_FIRMA);
-            if (clave.asymmetricKeyType !== "ed25519") { console.error("La clave no es Ed25519"); process.exit(1); }
+            const frenar = (m) => { console.error(m); process.exit(1); };
+            // 1) ANTES de leer nada: todo el árbol tiene que ser solo carpetas y archivos comunes (ni symlinks ni otra cosa).
+            const archivos = [];
+            const recorrer = (d) => {
+              for (const n of readdirSync(d)) {
+                const f = d === "." ? n : join(d, n);
+                const st = lstatSync(f);
+                if (st.isDirectory()) recorrer(f);
+                else if (st.isFile()) archivos.push(f);
+                else frenar("En el sitio hay algo que no es archivo ni carpeta: " + f);
+              }
+            };
+            recorrer(".");
+            let clave;
+            try { clave = createPrivateKey(process.env.NOTICIAS_FIRMA); } catch { frenar("La clave de firma no es válida"); }
+            if (clave.asymmetricKeyType !== "ed25519") frenar("La clave no es Ed25519");
             const pub = createPublicKey(clave);
-            const j = JSON.parse(readFileSync("noticias.json", "utf8"));
-            if (j.formato !== "noticias-mercado/1" || !(Date.parse(j.generado) <= Date.now() + 2 * 3600e3)) { console.error("noticias.json inválido o con fecha futura"); process.exit(1); }
-            const todos = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? todos(join(d, e.name)) : [join(d, e.name)]));
-            const lista = todos(".").filter((f) => f === "noticias.json" || /^hoja[a-z0-9-]*\.png$/.test(f) || /^analisis\/(indice\.json|[A-Za-z0-9.-]+\/(hoja-[12]\.jpg|informe\.pdf))$/.test(f));
-            for (const f of lista) {
-              if (lstatSync(f).isSymbolicLink()) { console.error("symlink: " + f); process.exit(1); }
+            const json = (f) => { try { return JSON.parse(readFileSync(f, "utf8")); } catch { return null; } };
+            const j = json("noticias.json");
+            if (!j || j.formato !== "noticias-mercado/1" || !(Date.parse(j.generado) <= Date.now() + 2 * 3600e3)) frenar("noticias.json inválido o con fecha futura");
+            // 2) Cada tipo se firma solo si los bytes son de ese tipo (evita firmar un archivo disfrazado de otro).
+            const empieza = (b, m) => b.length >= m.length && m.every((x, i) => b[i] === x);
+            const PNG = [0x89, 0x50, 0x4e, 0x47], JPG = [0xff, 0xd8, 0xff], PDF = [0x25, 0x50, 0x44, 0x46];
+            let n = 0;
+            for (const f of archivos) {
+              let ok;
               const datos = readFileSync(f);
+              if (f === "noticias.json") ok = true;
+              else if (f === "analisis/indice.json") { const x = json(f); ok = !!x && x.formato === "analisis-mercado/1"; if (!ok) frenar("analisis/indice.json inválido"); }
+              else if (/^hoja[a-z0-9-]*\.png$/.test(f)) { ok = empieza(datos, PNG); if (!ok) frenar("No es PNG: " + f); }
+              else if (/^analisis\/[A-Za-z0-9.-]+\/hoja-[12]\.jpg$/.test(f)) { ok = empieza(datos, JPG); if (!ok) frenar("No es JPG: " + f); }
+              else if (/^analisis\/[A-Za-z0-9.-]+\/informe\.pdf$/.test(f)) { ok = empieza(datos, PDF); if (!ok) frenar("No es PDF: " + f); }
+              if (!ok) continue;
               const firma = sign(null, datos, clave);
-              if (firma.length !== 64 || !verify(null, datos, pub, firma)) { console.error("La firma no verifica: " + f); process.exit(1); }
+              if (firma.length !== 64 || !verify(null, datos, pub, firma)) frenar("La firma no verifica: " + f);
               writeFileSync(f === "noticias.json" ? "noticias.sig" : f + ".sig", firma.toString("base64") + "\n");
+              n++;
             }
-            console.log("Firmados:", lista.length, "· clave pública:", pub.export({ format: "der", type: "spki" }).subarray(-32).toString("base64"));
+            console.log("Firmados:", n, "· clave pública:", pub.export({ format: "der", type: "spki" }).subarray(-32).toString("base64"));
           '
           echo "${{ github.sha }}" > version.txt
 

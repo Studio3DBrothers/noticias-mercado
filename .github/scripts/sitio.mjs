@@ -13,6 +13,14 @@ const falla = (m) => {
 };
 const aviso = (m) => console.log('AVISO: ' + m);
 /** Solo archivos comunes: un symlink podría hacer publicar algo de fuera del repo. */
+/** Carpeta real (no symlink): si no existe, false. */
+const carpeta = (d) => {
+  if (!existsSync(d)) return false;
+  const st = lstatSync(d);
+  if (st.isSymbolicLink()) falla('symlink (no se publica): ' + d);
+  if (!st.isDirectory()) falla('no es carpeta: ' + d);
+  return true;
+};
 const comun = (f) => {
   if (!existsSync(f)) return false;
   const st = lstatSync(f);
@@ -38,8 +46,9 @@ const gen = Date.parse(hoja.generado);
 if (!Number.isFinite(gen)) falla('noticias.json: "generado" no es una fecha');
 if (gen > Date.now() + FUTURO_MS) falla('noticias.json: "generado" está en el futuro (' + hoja.generado + ')');
 if (!Array.isArray(hoja.noticias) || !hoja.noticias.length) falla('noticias.json: sin noticias');
-const imagen = typeof hoja.hoja === 'string' && /^[a-z0-9][a-z0-9-]{0,40}\.png$/.test(hoja.hoja) ? hoja.hoja : '';
-if (hoja.hoja && !imagen) falla('noticias.json: nombre de imagen inválido');
+// Mismo patrón que la app y que el firmador (solo se firman hoja*.png): si no, la imagen quedaría sin firma.
+const imagen = typeof hoja.hoja === 'string' && /^hoja[a-z0-9-]{0,40}\.png$/.test(hoja.hoja) ? hoja.hoja : '';
+if (hoja.hoja && !imagen) falla('noticias.json: nombre de imagen inválido (tiene que ser hoja*.png)');
 if (imagen && !comun(imagen)) falla('falta la imagen que nombra noticias.json: ' + imagen);
 // Links: la app descarta la noticia con un link fuera de su lista; acá solo se avisa (no se frena la hoja del día por un link).
 const DOMINIOS = ['ambito.com', 'infobae.com', 'lanacion.com.ar', 'cronista.com', 'iprofesional.com', 'clarin.com', 'baenegocios.com', 'perfil.com', 'eleconomista.com.ar', 'forbesargentina.com', 'bloomberglinea.com', 'bcra.gob.ar', 'indec.gob.ar', 'argentina.gob.ar', 'boletinoficial.gob.ar', 'economia.gob.ar', 'cnv.gov.ar', 'byma.com.ar', 'bymadata.com.ar', 'reuters.com', 'bloomberg.com', 'cnbc.com', 'wsj.com', 'ft.com', 'marketwatch.com', 'barrons.com', 'yahoo.com', 'investing.com', 'nasdaq.com', 'nyse.com', 'apnews.com', 'cnn.com', 'forbes.com', 'fortune.com', 'axios.com', 'stocktitan.net', 'thestreet.com', 'fool.com', '247wallst.com', 'seekingalpha.com', 'zacks.com', 'earningswhispers.com', 'investors.com', 'benzinga.com', 'businesswire.com', 'prnewswire.com', 'globenewswire.com', 'sec.gov', 'federalreserve.gov', 'bls.gov', 'bea.gov', 'treasury.gov', 'coindesk.com', 'cointelegraph.com', 'theblock.co', 'crypto.news', 'infomoney.com.br', 'globo.com', 'cnnbrasil.com.br', 'b3.com.br', 'bcb.gov.br', 'estadao.com.br', 'uol.com.br', 'exame.com', 'moneytimes.com.br'];
@@ -58,7 +67,7 @@ if (comun('hoja.png')) archivos.add('hoja.png');
 
 // Análisis fundamental: se recorre el ÍNDICE con las mismas reglas que la app (fundamentales.ts, validarIndice).
 // Todo archivo que nombra un informe válido tiene que existir; si falta, no se publica.
-if (comun('analisis/indice.json')) {
+if (carpeta('analisis') && comun('analisis/indice.json')) {
   let indice;
   try {
     indice = JSON.parse(readFileSync('analisis/indice.json', 'utf8'));
@@ -73,6 +82,7 @@ if (comun('analisis/indice.json')) {
       aviso('informe que la app no muestra (id o carpeta inválidos): ' + JSON.stringify(x?.id));
       continue;
     }
+    if (!carpeta('analisis/' + id)) falla('falta la carpeta del informe: analisis/' + id + '/');
     for (const f of ['hoja-1.jpg', 'hoja-2.jpg', 'informe.pdf']) {
       const r = x.carpeta + f;
       if (!comun(r)) falla('falta un archivo del Análisis fundamental: ' + r);
@@ -81,9 +91,9 @@ if (comun('analisis/indice.json')) {
   }
 } else aviso('sin analisis/indice.json: se publica sin Análisis fundamental');
 
-if (existsSync('logos/color')) for (const f of readdirSync('logos/color')) if (/^[A-Za-z0-9.-]+\.png$/.test(f) && comun(join('logos/color', f))) archivos.add(join('logos/color', f));
+if (carpeta('logos') && carpeta('logos/color')) for (const f of readdirSync('logos/color')) if (/^[A-Za-z0-9.-]+\.png$/.test(f) && comun(join('logos/color', f))) archivos.add(join('logos/color', f));
 if (comun('logos/app.png')) archivos.add('logos/app.png');
-if (existsSync('guias')) for (const f of readdirSync('guias')) if (/\.pdf$/.test(f) && comun(join('guias', f))) archivos.add(join('guias', f));
+if (carpeta('guias')) for (const f of readdirSync('guias')) if (/\.pdf$/.test(f) && comun(join('guias', f))) archivos.add(join('guias', f));
 
 // Lo que sí o sí tiene que estar (si falta, no se publica un sitio incompleto).
 for (const f of ['noticias.json', 'guias/control-de-inversiones.pdf', 'guias/maker-control-3d.pdf', 'guias/torneo-poker-club.pdf']) if (!archivos.has(f)) falla('falta un archivo obligatorio: ' + f);
