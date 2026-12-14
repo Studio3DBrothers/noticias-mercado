@@ -4,3 +4,4 @@
 05:58:08 4) hoja renderizada (Playwright 1080 px, escala 2), lunes con LA SEMANA QUE EMPIEZA; Merval 0,8% -> 1 ventana; revisión: titular con '3%' solo en una línea, 'US$ 900' partido y dato no verificado en Brasil -> corregido y re-render OK
 05:58:08 5) copiadas hoja-2026-12-14.png, hoja.png, noticias.json y propuestas/2026-12-14/; borrada hoja-2026-12-05.png; commit y push
 05:58:15 6) push OK 431de24; verificado con git ls-tree: hoja-2026-12-14.png y noticias.json en origin/main. Sin aviso (publicación correcta).
+08:41 corrida de control 8:41: hoja-2026-12-14.png ya está en origin/main — ya publicada, no se hace nada más.
