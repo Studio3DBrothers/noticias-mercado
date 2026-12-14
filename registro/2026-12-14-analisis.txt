@@ -1,0 +1,5 @@
+07:31 corrida programada CONTROL (FECHA 2026-12-14)
+07:31 repo: ya clonado (add_repo no disponible); git fetch + reset a origin/main (35d7a2b): OK
+07:31 punto 0: propuestos de los últimos 4 días (10/12 a 14/12): COST-1T-FY27 ya figura en indice.json; nada pendiente.
+07:32 SEC submissions (49 empresas, User-Agent autorizado) desde el viernes 11/12: solo AMAT 10-K del 11/12 (anual, no es 8-K 2.02; ya anotado). Un 429 transitorio de www.sec.gov al primer pedido, resuelto con reintento. Sin presentaciones nuevas de balances.
+07:32 no hay informes para armar en este turno. Fin de la corrida CONTROL.
