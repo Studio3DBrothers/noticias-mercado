@@ -6,3 +6,9 @@
 15:04 semáforo: valuación verde (P/E 18,6), rentabilidad verde (33% / ROE 22%), balance amarillo (2,6), flujo rojo (−55%), crecimiento verde (+27,5%), retorno amarillo (1,8%). ROE promedio "—": patrimonio negativo en FY22 y casi nulo en FY23. Controles OK; 2 hojas revisadas.
 15:04 publicado: analisis/ORCL-2T-FY27/ + indice.json (validación OK).
 15:04 commit 480f236 subido a main y verificado con git ls-tree (analisis/ORCL-2T-FY27/ con sus 4 archivos). Fin de la corrida CONTROL.
+
+15:31 corrida programada CONTROL (FECHA 2026-12-15)
+15:31 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (c0c9a92): OK
+15:31 punto 0: propuestos de los últimos 4 días: ORCL-2T-FY27 ya figura en indice.json; nada pendiente. Las 16 carpetas del índice tienen sus 4 archivos.
+15:33 SEC submissions (49 empresas, User-Agent autorizado) desde el 14/12: solo ORCL 8-K 2.02 (ya publicado). Otros, sin Item 2.02 ni estados contables: KO, CRWV, AXP, PFE 8-K y PBR 6-K 005542 (ya revisado a las 15:02). Varios "HTTP Error 429: Too Many Requests" de data.sec.gov, resueltos con reintentos (SBUX, en una segunda consulta). Sin presentaciones nuevas de balances.
+15:33 no hay informes para armar en este turno. Fin de la corrida CONTROL.
