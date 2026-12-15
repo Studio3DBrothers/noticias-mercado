@@ -1,0 +1,708 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-15T15:04:23-03:00",
+ "titular": {
+  "titulo": "El S&P 500 cae 1,15% y pierde los 7.000 puntos por la IA y los bancos; el Merval sube 1,8% y el Ibovespa cede 1%",
+  "bajada": "Wall Street borró el rebote de la mañana, con bajas fuertes en Intel, Boeing y Meta. En Buenos Aires lideraron las energéticas, aunque el riesgo país trepó a 971 puntos. Tras el cierre, Oracle superó lo esperado."
+ },
+ "noticias": [
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [
+    "NVDA",
+    "INTC",
+    "META",
+    "TSLA",
+    "JPM",
+    "AMD",
+    "MSFT",
+    "AAPL"
+   ],
+   "balance": false,
+   "titulo": "Wall Street se da vuelta y cierra en baja: el S&P 500 pierde los 7.000 puntos por la IA, los bancos y la Fed",
+   "resumen": "Los índices subían a la mañana y terminaron cayendo cerca de 1%. Pesaron el financiamiento de la IA, el temor a ciberataques contra bancos y la posibilidad de más subas de tasas.",
+   "fuente": "Yahoo Finance · AP",
+   "fecha": "2026-12-14",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html",
+   "cifras": [
+    {
+     "nombre": "S&P 500",
+     "valor": "6.984,58",
+     "variacion": "▼ 1,15%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "23.308,75",
+     "variacion": "▼ 1,18%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Dow Jones",
+     "valor": "48.499,55",
+     "variacion": "▼ 1,01%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.620,58",
+     "variacion": "▼ 0,97%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "VIX",
+     "valor": "24,61",
+     "variacion": "▲ 5,9%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Bono a 10 años",
+     "valor": "4,86%",
+     "variacion": "▼ 4 pb",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Oro",
+     "valor": "US$ 3.685",
+     "variacion": "▼ 1,5%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "TSLA",
+     "valor": "",
+     "variacion": "▲ 3,8%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "INTC",
+     "valor": "",
+     "variacion": "▼ 5,1%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "META",
+     "valor": "",
+     "variacion": "▼ 4,0%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "NVDA",
+     "valor": "",
+     "variacion": "▼ 3,1%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "JPM",
+     "valor": "",
+     "variacion": "▼ 2,9%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "AMD",
+     "valor": "",
+     "variacion": "▼ 2,8%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "MSFT",
+     "valor": "",
+     "variacion": "▼ 2,7%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "AAPL",
+     "valor": "",
+     "variacion": "▼ 1,8%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "EDN",
+    "YPFD",
+    "METR",
+    "PAMP",
+    "CEPU"
+   ],
+   "balance": false,
+   "titulo": "El Merval sube 1,8% a contramano de Wall Street, con Metrogas y Edenor al frente; el riesgo país salta a 971",
+   "resumen": "Las energéticas lideraron las subas en Buenos Aires y Nueva York. Los bonos en dólares cayeron cerca de 1% en promedio y el riesgo país tocó 979 puntos durante la rueda.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-14",
+   "url": "https://www.infobae.com/economia/2026/12/14/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/",
+   "cifras": [
+    {
+     "nombre": "S&P Merval",
+     "valor": "≈ 87.100",
+     "variacion": "▲ 1,8%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Merval en dólares",
+     "valor": "",
+     "variacion": "▲ 0,2%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Riesgo país",
+     "valor": "971 pb",
+     "variacion": "▲ 31 pb",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "METR",
+     "valor": "",
+     "variacion": "▲ 6,1%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "EDN",
+     "valor": "",
+     "variacion": "▲ 5,2%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "YPFD",
+     "valor": "",
+     "variacion": "▲ 4,3%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "PAMP",
+     "valor": "",
+     "variacion": "▲ 3,7%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "EDN (ADR)",
+     "valor": "",
+     "variacion": "▲ 3,9%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "YPF (ADR)",
+     "valor": "US$ 34,19",
+     "variacion": "▲ 3,7%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Adecoagro (ADR)",
+     "valor": "",
+     "variacion": "▲ 3,4%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "PAMP (ADR)",
+     "valor": "",
+     "variacion": "▲ 2,5%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "CEPU (ADR)",
+     "valor": "",
+     "variacion": "▲ 2,5%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el blue sube $ 20 y llega a $ 1.700; el mayorista queda quieto en $ 1.629, su máximo nominal",
+   "resumen": "El BCRA no compró divisas por tercera rueda seguida, aunque las reservas crecieron US$ 50 millones. El mayorista está 23% por debajo del techo de la banda.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-14",
+   "url": "https://www.ambito.com/finanzas/el-dolar-blue-pego-un-salto-20-y-alcanzo-los-1700-primera-vez-diciembre-n6355749",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.629",
+     "variacion": "=",
+     "dir": "flat",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "BNA (venta)",
+     "valor": "$ 1.655",
+     "variacion": "=",
+     "dir": "flat",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Blue (venta)",
+     "valor": "$ 1.700",
+     "variacion": "▲ 1,2%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.664,74",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "CCL",
+     "valor": "$ 1.763,97",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Brecha CCL",
+     "valor": "8,3%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Reservas",
+     "valor": "US$ 49.732 M",
+     "variacion": "▲ US$ 50 M",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Techo de la banda",
+     "valor": "$ 2.008,76",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 14/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "oracle",
+   "seccion": "cartera",
+   "tickers": [
+    "ORCL"
+   ],
+   "balance": true,
+   "titulo": "Oracle supera lo esperado: ingresos +38% y nube +80%, con un fuerte consumo de caja por los centros de datos",
+   "resumen": "La ganancia ajustada fue de US$ 2,04 por acción contra US$ 1,89 previstos. Para el trimestre en curso proyecta ingresos de entre US$ 23.380 y 24.070 millones.",
+   "fuente": "Yahoo Finance · Oracle",
+   "fecha": "2026-12-14",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-jumps-earnings-beat-112232211.html",
+   "cifras": [
+    {
+     "nombre": "ORCL",
+     "valor": "US$ 98,60",
+     "variacion": "▲ 1,5%",
+     "dir": "up",
+     "cuando": "cierre 14/12, previo al balance"
+    },
+    {
+     "nombre": "Ingresos",
+     "valor": "US$ 22.089 M",
+     "variacion": "▲ 38%",
+     "dir": "up",
+     "cuando": "trimestre a noviembre"
+    },
+    {
+     "nombre": "BPA ajustado",
+     "valor": "US$ 2,04",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "esperado: US$ 1,89"
+    },
+    {
+     "nombre": "Nube",
+     "valor": "US$ 14.328 M",
+     "variacion": "▲ 80%",
+     "dir": "up",
+     "cuando": "trimestre a noviembre"
+    },
+    {
+     "nombre": "Contratos pendientes",
+     "valor": "US$ 638.000 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "a fin de noviembre"
+    }
+   ],
+   "fuertes": [
+    "Infraestructura de nube: US$ 10.037 M, +146% anual",
+    "Contratos pendientes: US$ 638.000 M, US$ 115.000 M más que hace un año"
+   ],
+   "debiles": [
+    "Flujo de caja libre: −US$ 24.418 M en el trimestre",
+    "Ingresos por software: US$ 5.637 M, −4% anual"
+   ]
+  },
+  {
+   "id": "boeing",
+   "seccion": "cartera",
+   "tickers": [
+    "BA"
+   ],
+   "balance": false,
+   "titulo": "Boeing cae más de 5% por otro contratiempo con el motor del 777X",
+   "resumen": "Un arreglo de GE para el motor del avión no superó las pruebas y reabrió dudas sobre las primeras entregas, previstas para 2027.",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-14",
+   "url": "https://finance.yahoo.com/markets/stocks/article/boeing-stock-down-on-777x-engine-setback-as-first-deliveries-may-be-at-risk-171214296.html",
+   "cifras": [
+    {
+     "nombre": "BA",
+     "valor": "",
+     "variacion": "▼ 5,4%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "pfizer",
+   "seccion": "cartera",
+   "tickers": [
+    "PFE"
+   ],
+   "balance": false,
+   "titulo": "Pfizer proyecta menos ingresos para 2027 por el vencimiento de patentes",
+   "resumen": "Estima un impacto negativo de unos US$ 5.000 millones por la pérdida de exclusividad de productos. Ratificó sus metas para 2026.",
+   "fuente": "Pfizer (SEC)",
+   "fecha": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000078003/000007800326000139/pfe-12152026xexh99.htm",
+   "cifras": [
+    {
+     "nombre": "Ingresos 2027",
+     "valor": "US$ 58.000–61.000 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "proyección"
+    },
+    {
+     "nombre": "Ingresos 2026",
+     "valor": "US$ 62.000–64.000 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "proyección"
+    },
+    {
+     "nombre": "BPA ajustado 2027",
+     "valor": "US$ 2,70–2,90",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "proyección"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "anthropic",
+   "seccion": "cartera",
+   "tickers": [
+    "ANT"
+   ],
+   "balance": false,
+   "titulo": "Anthropic: vence hoy el primer bloqueo de venta posterior a la salida a bolsa",
+   "resumen": "Quedan habilitadas para la venta hasta 303 millones de acciones. Los próximos vencimientos son el 5 y el 19 de enero.",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-14",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-ahead-tuesday-133200628.html",
+   "cifras": [
+    {
+     "nombre": "ANT",
+     "valor": "US$ 123,21",
+     "variacion": "▲ 1,3%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "bitcoin",
+   "seccion": "cartera",
+   "tickers": [
+    "MSTR",
+    "COIN",
+    "IBIT"
+   ],
+   "balance": false,
+   "titulo": "Bitcoin cae hacia los US$ 45.000 y arrastra a Strategy y Coinbase",
+   "resumen": "Influyeron la baja de las acciones, un dólar global más firme y la expectativa de más subas de tasas. Los ETF habían recibido más de US$ 570 millones la semana pasada.",
+   "fuente": "CoinDesk",
+   "fecha": "2026-12-14",
+   "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+   "cifras": [
+    {
+     "nombre": "Bitcoin",
+     "valor": "≈ US$ 45.200",
+     "variacion": "▼ 3,3%",
+     "dir": "down",
+     "cuando": "14/12 a la noche"
+    },
+    {
+     "nombre": "COIN",
+     "valor": "US$ 94,69",
+     "variacion": "▼ 2,9%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "MSTR",
+     "valor": "US$ 59,05",
+     "variacion": "▼ 1,9%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "ibovespa",
+   "seccion": "brasil",
+   "tickers": [],
+   "balance": false,
+   "titulo": "El Ibovespa baja 0,98%, tercera caída seguida, por Vale y los bancos; el dólar sube a R$ 5,77",
+   "resumen": "Vale perdió más de 4% con el tercer retroceso seguido del mineral de hierro. La encuesta Focus elevó a 5,20% la inflación esperada para 2026.",
+   "fuente": "InfoMoney",
+   "fecha": "2026-12-14",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/",
+   "cifras": [
+    {
+     "nombre": "Ibovespa",
+     "valor": "163.550",
+     "variacion": "▼ 0,98%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Dólar / real",
+     "valor": "R$ 5,773",
+     "variacion": "▲ 0,41%",
+     "dir": "up",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "VALE3",
+     "valor": "",
+     "variacion": "▼ 4,33%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "PETR4",
+     "valor": "",
+     "variacion": "▼ 0,60%",
+     "dir": "down",
+     "cuando": "cierre 14/12"
+    },
+    {
+     "nombre": "Inflación 2026 (Focus)",
+     "valor": "5,20%",
+     "variacion": "▲ desde 5,18%",
+     "dir": "up",
+     "cuando": "encuesta semanal"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "caputo-fmi",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Caputo se reúne hoy con Bessent en Miami, en la semana en que el FMI trataría el giro de US$ 900 millones",
+   "resumen": "El encuentro es al margen del G20 y sin agenda confirmada. El Tesoro afronta en enero vencimientos por unos US$ 4.400 millones.",
+   "fuente": "Perfil · Infobae",
+   "fecha": "2026-12-15",
+   "url": "https://www.perfil.com/economia/caputo-vuelve-a-encontrarse-con-bessent-en-medio-de-las-dudas-por-los-dolares-de-2027-aZeBz7u0usuK",
+   "cifras": [
+    {
+     "nombre": "Desembolso del FMI",
+     "valor": "US$ 900 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "tercera revisión"
+    },
+    {
+     "nombre": "Vencimientos",
+     "valor": "US$ 4.400 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "enero"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [],
+ "movimientos": [
+  {
+   "ticker": "METR",
+   "variacion": "▲ 6,1%",
+   "dir": "up",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "BA",
+   "variacion": "▼ 5,4%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "EDN",
+   "variacion": "▲ 5,2%",
+   "dir": "up",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "INTC",
+   "variacion": "▼ 5,1%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "YPFD",
+   "variacion": "▲ 4,3%",
+   "dir": "up",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "META",
+   "variacion": "▼ 4,0%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "TSLA",
+   "variacion": "▲ 3,8%",
+   "dir": "up",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "PAMP",
+   "variacion": "▲ 3,7%",
+   "dir": "up",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "NVDA",
+   "variacion": "▼ 3,1%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "JPM",
+   "variacion": "▼ 2,9%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "COIN",
+   "variacion": "▼ 2,9%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "AMD",
+   "variacion": "▼ 2,8%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "MSFT",
+   "variacion": "▼ 2,7%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "MSTR",
+   "variacion": "▼ 1,9%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "AAPL",
+   "variacion": "▼ 1,8%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "ORCL",
+   "variacion": "▲ 1,5%",
+   "dir": "up",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "QQQ",
+   "variacion": "▼ 1,4%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "ANT",
+   "variacion": "▲ 1,3%",
+   "dir": "up",
+   "cuando": "cierre 14/12"
+  },
+  {
+   "ticker": "SPY",
+   "variacion": "▼ 1,1%",
+   "dir": "down",
+   "cuando": "cierre 14/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Hoy, inflación de noviembre",
+   "detalle": "El INDEC publica el IPC a las 16 h; el relevamiento del BCRA espera 1,8% mensual. En la Ciudad de Buenos Aires fue de 1,6%."
+  },
+  {
+   "titulo": "Jueves de bancos centrales y balances",
+   "detalle": "El 17/12 deciden el Banco de Inglaterra y el BCE; en Wall Street presentan Micron, Nike y Accenture."
+  }
+ ],
+ "hoja": "hoja-2026-12-15.png",
+ "hojaFecha": "2026-12-15"
+}

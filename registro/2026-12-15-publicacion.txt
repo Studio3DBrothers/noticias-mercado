@@ -1,0 +1,5 @@
+15:01 inicio (corrida 15:01): hoja-2026-12-15.png no está en origin/main, se hace completa
+15:04:23 2) contenido: Wall Street Yahoo/Investopedia + AP + StockTitan; Oracle (comunicado, Yahoo, Fool); Merval Infobae + MDZ + Río Negro (nivel difiere 87.037/87.051/87.164 -> ≈ 87.100); dólar Ámbito + Infobae; Ibovespa InfoMoney; Pfizer SEC; bitcoin CoinDesk; Caputo-Bessent/FMI Perfil + Infobae. Fallaron: CNBC x3 (client_error), Fool resumen (SERVER_ERROR), 1 búsqueda con allowed_domains (PROXY_REJECTED 400)
+15:05:14 3) noticias.json validado OK (10 noticias, balance: ORCL; sin balances de la lista en los próximos 7 días)
+15:05:14 4) hoja renderizada; Merval 1,8% -> 2 ventanas unidas; revisión: sin cortes ni repetidos, ajustado espaciado del número del Merval y re-render OK
+15:05:14 5) copiadas hoja-2026-12-15.png, hoja.png, noticias.json y propuestas/2026-12-15/; borrada hoja-2026-12-07.png; commit y push
