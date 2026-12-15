@@ -4,3 +4,4 @@
 15:05:14 4) hoja renderizada; Merval 1,8% -> 2 ventanas unidas; revisión: sin cortes ni repetidos, ajustado espaciado del número del Merval y re-render OK
 15:05:14 5) copiadas hoja-2026-12-15.png, hoja.png, noticias.json y propuestas/2026-12-15/; borrada hoja-2026-12-07.png; commit y push
 15:05:20 6) push OK 6a9bf82; verificado en origin/main. Sin aviso (publicación correcta).
+17:14 ya publicada: hoja-2026-12-15.png ya está en origin/main; no se hace nada más
