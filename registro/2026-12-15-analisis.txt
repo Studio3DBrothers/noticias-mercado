@@ -5,3 +5,4 @@
 15:03 ORCL-2T-FY27: datos del EX-99.1 (orcl-ex99_1.htm) + companyfacts; 12 meses = FY26 + 6 meses FY27 − 6 meses FY26 (el 10-Q todavía no se presentó). Precio Data912 US$ 109,19 (+10,7%, rueda abierta); CEDEAR $ 64.000, ratio 3:1 (de memoria: el catálogo de la app no está en el repo; dólar implícito $ 1.758, coherente con COST $ 1.751 del 10/12). Acciones: 3.023,7 M (10-Q, 7/9/26) + 86,2 M de la emisión = 3.109,9 M.
 15:04 semáforo: valuación verde (P/E 18,6), rentabilidad verde (33% / ROE 22%), balance amarillo (2,6), flujo rojo (−55%), crecimiento verde (+27,5%), retorno amarillo (1,8%). ROE promedio "—": patrimonio negativo en FY22 y casi nulo en FY23. Controles OK; 2 hojas revisadas.
 15:04 publicado: analisis/ORCL-2T-FY27/ + indice.json (validación OK).
+15:04 commit 480f236 subido a main y verificado con git ls-tree (analisis/ORCL-2T-FY27/ con sus 4 archivos). Fin de la corrida CONTROL.
