@@ -1,0 +1,377 @@
+{
+ "formato": "analisis/1",
+ "ticker": "ORCL",
+ "nombre": "Oracle Corporation",
+ "trimestre": "2do Trimestre FY27",
+ "periodo": "Septiembre-Noviembre 2026",
+ "fechaBalance": "2026-12-14",
+ "fechaDatos": "2026-12-15",
+ "datosAl": "15/12/26, 15:03 (rueda abierta)",
+ "ultimos12MesesHasta": "2026-11-30",
+ "indicadores": {
+  "columnas": [
+   "Hoy",
+   "Prom. 5 años"
+  ],
+  "filas": [
+   [
+    "PER (precio/ganancia)",
+    "18,6",
+    "33,6"
+   ],
+   [
+    "EV/EBITDA",
+    "11,3",
+    "20,2"
+   ],
+   [
+    "EBITDA 12 meses",
+    "US$ 38,9 mil M",
+    "US$ 21,7 mil M"
+   ],
+   [
+    "ROE",
+    "21,7%",
+    "—"
+   ]
+  ],
+  "nota": "Años fiscales 2022 a 2026. ROE sin promedio: el patrimonio fue negativo en 2022."
+ },
+ "semaforo": [
+  {
+   "id": "valuacion",
+   "nombre": "Valuación",
+   "estado": "verde",
+   "calificacion": "Moderada",
+   "dato": "P/E 12 meses 18,6 (precio US$ 109,19 ÷ ganancia por acción US$ 5,86)"
+  },
+  {
+   "id": "rentabilidad",
+   "nombre": "Rentabilidad",
+   "estado": "verde",
+   "calificacion": "Alta",
+   "dato": "Margen operativo 33% · ROE 22%"
+  },
+  {
+   "id": "balance",
+   "nombre": "Balance",
+   "estado": "amarillo",
+   "calificacion": "Moderado",
+   "dato": "Deuda neta US$ 100,1 mil M · 2,6 veces la ganancia operativa antes de amortizaciones"
+  },
+  {
+   "id": "flujo",
+   "nombre": "Flujo de caja",
+   "estado": "rojo",
+   "calificacion": "Bajo",
+   "dato": "Flujo libre 12 meses −US$ 43,2 mil M (−55% de los ingresos): invirtió más de lo que generó"
+  },
+  {
+   "id": "crecimiento",
+   "nombre": "Crecimiento",
+   "estado": "verde",
+   "calificacion": "Alto",
+   "dato": "Ingresos 12 meses US$ 77,8 mil M (+27,5%)"
+  },
+  {
+   "id": "dividendos",
+   "nombre": "Dividendos y recompras",
+   "estado": "amarillo",
+   "calificacion": "Medio",
+   "dato": "Dividendos 1,8% de la capitalización · sin recompras en 12 meses"
+  }
+ ],
+ "notaSalud": null,
+ "margenNombre": "Margen operativo",
+ "fuenteAnual": "informes anuales 10-K ante la SEC",
+ "sankey": {
+  "segmentos": [
+   {
+    "nombre": "Infraestructura en la nube",
+    "oficial": "IaaS",
+    "valor": 10037000000.0,
+    "var": 146.1
+   },
+   {
+    "nombre": "Aplicaciones en la nube",
+    "oficial": "SaaS",
+    "valor": 4291000000.0,
+    "var": 10.1
+   },
+   {
+    "nombre": "Software",
+    "valor": 5637000000.0,
+    "var": -4.1,
+    "servicio": true
+   },
+   {
+    "nombre": "Servicios",
+    "oficial": "Services",
+    "valor": 1401000000.0,
+    "var": -1.9,
+    "servicio": true
+   },
+   {
+    "nombre": "Equipos",
+    "oficial": "Hardware",
+    "valor": 723000000.0,
+    "var": -6.8,
+    "servicio": true
+   }
+  ],
+  "grupo": null,
+  "ingresos": 22089000000.0,
+  "varIngresos": 37.6,
+  "costo": 9120000000.0,
+  "bruta": 12969000000.0,
+  "gastos": [
+   {
+    "nombre": "I+D",
+    "valor": 2524000000.0
+   },
+   {
+    "nombre": "Comercialización",
+    "valor": 1823000000.0
+   },
+   {
+    "nombre": "Reestructuración",
+    "valor": 588000000.0
+   },
+   {
+    "nombre": "Administración",
+    "valor": 425000000.0
+   },
+   {
+    "nombre": "Amortizaciones",
+    "valor": 179000000.0
+   }
+  ],
+  "operativa": 7430000000.0,
+  "otros": -1193000000.0,
+  "otrosNombre": "Intereses y otros",
+  "impuestos": 1279000000.0,
+  "neta": 4958000000.0,
+  "netaConsolidada": 4958000000.0
+ },
+ "nota": "Costo = gastos de nube y software (US$ 7,8 mil M), servicios (1,1) y equipos (0,3); Oracle no informa ganancia bruta. Intereses y otros: US$ 1,5 mil M de intereses pagados menos US$ 0,3 mil M de otros ingresos.",
+ "diezAnios": [
+  {
+   "fin": "2017-05-31",
+   "ingresos": 37792000000,
+   "margenOp": 34.2,
+   "margenNeto": 25.0,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2019-06-21",
+   "precioCierre": 39.42
+  },
+  {
+   "fin": "2018-05-31",
+   "ingresos": 39383000000,
+   "margenOp": 33.7,
+   "margenNeto": 9.1,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2020-06-22",
+   "precioCierre": 41.22
+  },
+  {
+   "fin": "2019-05-31",
+   "ingresos": 39506000000,
+   "margenOp": 34.3,
+   "margenNeto": 28.1,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2021-06-21",
+   "precioCierre": 45.38
+  },
+  {
+   "fin": "2020-05-31",
+   "ingresos": 39068000000,
+   "margenOp": 35.6,
+   "margenNeto": 25.9,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2022-06-21",
+   "precioCierre": 49.08
+  },
+  {
+   "fin": "2021-05-31",
+   "ingresos": 40479000000,
+   "margenOp": 37.6,
+   "margenNeto": 34.0,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2023-06-20",
+   "precioCierre": 73.07
+  },
+  {
+   "fin": "2022-05-31",
+   "ingresos": 42440000000,
+   "margenOp": 25.7,
+   "margenNeto": 15.8,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2024-06-20",
+   "precioCierre": 67.73
+  },
+  {
+   "fin": "2023-05-31",
+   "ingresos": 49954000000,
+   "margenOp": 26.2,
+   "margenNeto": 17.0,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2025-06-18",
+   "precioCierre": 101.53
+  },
+  {
+   "fin": "2024-05-31",
+   "ingresos": 52961000000,
+   "margenOp": 29.0,
+   "margenNeto": 19.8,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-06-22",
+   "precioCierre": 113.93
+  },
+  {
+   "fin": "2025-05-31",
+   "ingresos": 57399000000,
+   "margenOp": 30.8,
+   "margenNeto": 21.7,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-06-22",
+   "precioCierre": 162.72
+  },
+  {
+   "fin": "2026-05-31",
+   "ingresos": 67357000000,
+   "margenOp": 30.6,
+   "margenNeto": 25.4,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-06-22",
+   "precioCierre": 224.17
+  }
+ ],
+ "ultimoBalance": "Ingresos de US$ 22,1 mil M (+37,6%) en el segundo trimestre de su año fiscal 2027. La nube llegó a US$ 14,3 mil M (+79,6%), con la infraestructura en US$ 10,0 mil M (+146%). La ganancia operativa subió 57%, a US$ 7,4 mil M, y la neta bajó 19%, a US$ 5,0 mil M: un año antes había sumado US$ 2,7 mil M antes de impuestos por la venta de su parte en Ampere.",
+ "ultimoFilas": {
+  "filas": [
+   [
+    "Ingresos",
+    "US$ 22,1 mil M",
+    "+37,6%"
+   ],
+   [
+    "Nube (total)",
+    "US$ 14,3 mil M",
+    "+79,6%"
+   ],
+   [
+    "Ganancia operativa",
+    "US$ 7,4 mil M",
+    "+57,0%"
+   ],
+   [
+    "Ganancia neta",
+    "US$ 5,0 mil M",
+    "−19,2%"
+   ]
+  ],
+  "nota": "Un año antes, la venta de su parte en Ampere había sumado US$ 2,7 mil M antes de impuestos."
+ },
+ "fortalezas": [
+  "La infraestructura en la nube creció 146% en el trimestre, a US$ 10,0 mil M: ya es el 45% de los ingresos.",
+  "Contratos firmados pendientes de facturar (RPO) por US$ 638 mil M, US$ 115 mil M más que un año antes.",
+  "Margen operativo de 34% en el trimestre, contra 29% un año antes."
+ ],
+ "debilidades": [
+  "Flujo libre de −US$ 43,2 mil M en 12 meses: invirtió US$ 94,5 mil M y generó US$ 51,3 mil M, incluidos US$ 16,5 mil M de anticipos de clientes.",
+  "Deuda de US$ 134,9 mil M; los intereses subieron 45% en el trimestre, a US$ 1,5 mil M.",
+  "Emitió 86,2 millones de acciones nuevas en el trimestre, que diluyen a los accionistas."
+ ],
+ "cedear": {
+  "ticker": "ORCL",
+  "ratio": "3:1",
+  "precioArs": 64000.0,
+  "dolarImplicito": 1758.4,
+  "fuente": "Data912 (BYMA) y ratio BYMA"
+ },
+ "cotizacion": {
+  "var12m": -40.16,
+  "distMax": -55.68,
+  "precio": 109.19,
+  "variacionDia": 10.74,
+  "rango52": [
+   94.8,
+   246.38
+  ],
+  "capitalizacion": 339573911840.0,
+  "proximoBalance": null
+ },
+ "prevision": {
+  "periodo": "3er Trimestre FY27 (Diciembre 2026-Febrero 2027)",
+  "items": [
+   {
+    "nombre": "Ingresos",
+    "actual": "+36% a +40%",
+    "ref": "en dólares; venía de +38%"
+   },
+   {
+    "nombre": "Ingresos de la nube",
+    "actual": "+75% a +81%",
+    "ref": "en dólares; venía de +80%"
+   },
+   {
+    "nombre": "Ganancia por acción ajustada",
+    "actual": "US$ 2,03 a 2,11",
+    "ref": "venía de US$ 2,04"
+   }
+  ],
+  "resumen": "Para el año fiscal 2027 sigue esperando ingresos de más de US$ 90 mil M, una ganancia por acción ajustada (medida propia, no contable) de más de US$ 8,10 e inversiones de US$ 90 a 95 mil M. El balance salió después del cierre del 14/12; el 15/12 la acción subía 10,7% a las 15:03 (rueda abierta).",
+  "fuente": null
+ },
+ "conclusion": "Oracle creció 27,5% en los últimos 12 meses, hasta US$ 77,8 mil M, con la infraestructura en la nube como motor: en el trimestre subió 146% y los contratos pendientes de facturar llegaron a US$ 638 mil M. El margen operativo de 12 meses es de 33%. La contracara es el costo de construir los centros de datos: la inversión de 12 meses superó a los ingresos, el flujo libre fue de −US$ 43,2 mil M y la deuda neta llega a US$ 100,1 mil M, 2,6 veces la ganancia operativa antes de amortizaciones. La empresa espera volver a un flujo libre positivo en la segunda mitad de su año fiscal 2028. La acción cotiza a 18,6 veces la ganancia de 12 meses, por debajo de su promedio de 33,6 de los últimos 5 años fiscales.",
+ "noticiaClave": null,
+ "calculos": {
+  "ingresos": 77808000000.0,
+  "ingresosAnt": 61016000000.0,
+  "operativa": 25756000000.0,
+  "neta": 17743000000.0,
+  "eps": 5.86,
+  "flujoOperativo": 51281000000.0,
+  "inversiones": 94452000000.0,
+  "dividendos": 6110000000.0,
+  "recompras": 0.0,
+  "amortizaciones": 13119000000.0,
+  "patrimonio": 81713000000.0,
+  "deuda": 134851000000.0,
+  "deudaDetalle": {
+   "Deuda corriente": 9924000000.0,
+   "Deuda no corriente": 124927000000.0
+  },
+  "caja": 34738000000.0,
+  "cajaDetalle": {
+   "Caja y equivalentes": 33884000000.0,
+   "Inversiones de corto plazo": 854000000.0
+  },
+  "acciones": 3109936000,
+  "fechaAcciones": "2026-11-30",
+  "fechaBalance": "2026-11-30",
+  "como": "Año fiscal FY26 (10-K, al 31/5/26) + 6 meses FY27 (al 30/11/26, EX-99.1 del 8-K del 14/12/26) − 6 meses FY26; el 10-Q todavía no se presentó. Acciones: 3.023,7 M al 7/9/26 (10-Q) + 86,2 M de la emisión del trimestre (EX-99.1). Deuda: notas y otros préstamos, sin arrendamientos. Ganancia por acción para los accionistas ordinarios. Dividendos: incluyen los de las acciones preferidas."
+ },
+ "fuentes": [
+  {
+   "nombre": "Comunicado del balance (SEC, 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+   "fecha": "2026-12-14"
+  },
+  {
+   "nombre": "SEC XBRL companyfacts",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+   "fecha": "2026-11-30"
+  },
+  {
+   "nombre": "Data912 (precios)",
+   "url": "https://data912.com/live/usa_stocks",
+   "fecha": "2026-12-15"
+  },
+  {
+   "nombre": "Data912 (CEDEARs en BYMA)",
+   "url": "https://data912.com/live/arg_cedears",
+   "fecha": "2026-12-15"
+  }
+ ]
+}
