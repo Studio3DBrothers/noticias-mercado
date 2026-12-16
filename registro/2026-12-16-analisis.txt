@@ -1,0 +1,5 @@
+07:31 corrida programada CONTROL (FECHA 2026-12-16)
+07:31 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (1c2de24): OK
+07:31 punto 0: propuestos de los últimos 4 días: ORCL-2T-FY27 ya figura en indice.json; nada pendiente.
+07:31 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 14/12: solo ORCL 8-K 2.02 (ya publicado) y su 10-Q. Otros, sin Item 2.02 ni estados contables: KO, CRWV, AXP, PFE 8-K y PBR 6-K 005542 (ya revisado el 15/12). Sin presentaciones nuevas.
+07:31 no hay informes para armar en este turno. Fin de la corrida CONTROL.
