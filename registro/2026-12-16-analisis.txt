@@ -15,3 +15,9 @@
 15:31 punto 0: propuestos de los últimos 4 días: ORCL-2T-FY27 ya figura en indice.json; nada pendiente.
 15:32 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 14/12: sin presentaciones nuevas desde la corrida de las 13:30. Único 8-K 2.02: ORCL (ya publicado).
 15:32 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+
+19:31 corrida programada POST (FECHA 2026-12-16)
+19:31 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (d27dcf3): OK
+19:31 punto 0: propuestos de los últimos 4 días: ORCL-2T-FY27 ya figura en indice.json; nada pendiente.
+19:31 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 14/12: nuevos hoy AVGO 10-K (18:55) y COST 10-Q (18:38), de balances ya publicados (AVGO-4T-FY26 y COST-1T-FY27). Único 8-K 2.02: ORCL (ya publicado). Sin balances nuevos; MU todavía no presentó.
+19:31 no hay informes para armar en este turno. Fin de la corrida POST.
