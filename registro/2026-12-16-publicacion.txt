@@ -4,3 +4,4 @@
 05:46:00 3) noticias.json validado OK (11 noticias, sin balances nuevos; sin balances de la lista en los próximos 7 días)
 05:46:00 4) hoja renderizada; Merval 2,5% -> 2 ventanas unidas; revisión: corregido el título de bonos, re-render OK
 05:46:00 5) copiadas hoja-2026-12-16.png, hoja.png, noticias.json y propuestas/2026-12-16/; borrada hoja-2026-12-08.png; commit y push
+08:41 corrida de control (8:41): ya publicada
