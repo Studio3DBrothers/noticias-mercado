@@ -1,0 +1,5 @@
+07:31 corrida programada CONTROL (FECHA 2026-12-17)
+07:31 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (2bb3e4f): OK
+07:31 punto 0: propuestos de los últimos 4 días: ORCL-2T-FY27 ya figura en indice.json; nada pendiente.
+07:31 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 14/12: sin balances nuevos desde la corrida de ayer 21:30. Único 8-K 2.02: ORCL (ya publicado); AVGO 10-K y COST 10-Q son de balances ya publicados; el 6-K de PBR (14/12) es anterior al período de esta corrida. MU todavía no presentó.
+07:31 no hay informes para armar en este turno. Fin de la corrida CONTROL.
