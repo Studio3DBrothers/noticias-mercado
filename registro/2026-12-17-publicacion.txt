@@ -1,0 +1,6 @@
+05:41 inicio (corrida 5:41): hoja-2026-12-17.png no está en origin/main, se hace completa
+05:41 1) repo ya clonado en el entorno; main actualizado a origin/main (add_repo no disponible ni necesario)
+05:51:46 2) contenido OK: Motley Fool, Yahoo Finance, Portfolio Terminal, ABC News, Kitco, CoinDesk, Ámbito, Infobae, El Cronista, EFE, B3, Rio Times. Merval 88.097 (-1,28%, EFE; Infobae daba 88.225 y -1,3%; Ámbito 87.880 y -1,5%). Fallaron: CNBC, CNN Brasil, Swingfolio, MarketAlleys, Neo Reports (client_error), WTOP (robots_disallowed), bullstory (SERVER_ERROR), 4 de StockAnalysis (PROVENANCE_REQUIRED), 1 búsqueda con allowed_domains (PROXY_REJECTED 400). Sin cierre verificado de COIN, PFE, YPF, GGAL y MELI: no se incluyen
+05:51:46 3) noticias.json validado OK (10 noticias, sin balances nuevos; no se hallaron balances de la lista en los próximos 7 días)
+05:51:46 4) hoja renderizada; Merval -1,28% -> 1 ventana; revisión: corregidos números partidos y signo, re-render OK
+05:51:46 5) copiadas hoja-2026-12-17.png, hoja.png, noticias.json y propuestas/2026-12-17/; borrada hoja-2026-12-09.png; commit y push
