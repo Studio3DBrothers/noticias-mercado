@@ -4,3 +4,4 @@
 05:51:46 3) noticias.json validado OK (10 noticias, sin balances nuevos; no se hallaron balances de la lista en los próximos 7 días)
 05:51:46 4) hoja renderizada; Merval -1,28% -> 1 ventana; revisión: corregidos números partidos y signo, re-render OK
 05:51:46 5) copiadas hoja-2026-12-17.png, hoja.png, noticias.json y propuestas/2026-12-17/; borrada hoja-2026-12-09.png; commit y push
+08:41 corrida de control 8:41: ya publicada (hoja-2026-12-17.png está en origin/main); fin sin cambios
