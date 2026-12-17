@@ -1,7 +1,21 @@
 {
  "formato": "analisis-mercado/1",
- "actualizado": "2026-12-15T15:04:44-03:00",
+ "actualizado": "2026-12-17T19:34:27-03:00",
  "informes": [
+  {
+   "id": "MU-1T-FY27",
+   "ticker": "MU",
+   "nombre": "Micron Technology, Inc.",
+   "trimestre": "1er Trimestre FY27",
+   "fechaBalance": "2026-12-17",
+   "publicado": "2026-12-17",
+   "carpeta": "analisis/MU-1T-FY27/",
+   "pdf": "informe.pdf",
+   "hojas": [
+    "hoja-1.jpg",
+    "hoja-2.jpg"
+   ]
+  },
   {
    "id": "ORCL-2T-FY27",
    "ticker": "ORCL",

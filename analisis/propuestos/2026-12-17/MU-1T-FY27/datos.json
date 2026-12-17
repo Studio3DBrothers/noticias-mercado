@@ -1,0 +1,356 @@
+{
+ "formato": "analisis/1",
+ "ticker": "MU",
+ "nombre": "Micron Technology, Inc.",
+ "trimestre": "1er Trimestre FY27",
+ "periodo": "Septiembre-Noviembre 2026",
+ "fechaBalance": "2026-12-17",
+ "fechaDatos": "2026-12-17",
+ "datosAl": "17/12/26 (último dato de Data912)",
+ "ultimos12MesesHasta": "2026-12-03",
+ "indicadores": {
+  "columnas": [
+   "Hoy",
+   "Prom. 5 años"
+  ],
+  "filas": [
+   [
+    "PER (precio/ganancia)",
+    "7,8",
+    "43,0"
+   ],
+   [
+    "EV/EBITDA",
+    "5,8",
+    "14,5"
+   ],
+   [
+    "EBITDA 12 meses",
+    "US$ 155,9 mil M",
+    "US$ 31,0 mil M"
+   ],
+   [
+    "ROE",
+    "68,9%",
+    "16,6%"
+   ]
+  ],
+  "nota": "Años fiscales 2022 a 2026 (10-K). PER sin 2023 (pérdida); sube por 2024 (135,7)."
+ },
+ "semaforo": [
+  {
+   "id": "valuacion",
+   "nombre": "Valuación",
+   "estado": "verde",
+   "calificacion": "Moderada",
+   "dato": "P/E 12 meses 7,8 (precio US$ 862,19 ÷ ganancia por acción US$ 110,92)"
+  },
+  {
+   "id": "rentabilidad",
+   "nombre": "Rentabilidad",
+   "estado": "verde",
+   "calificacion": "Alta",
+   "dato": "Margen operativo 80% · ROE 69%"
+  },
+  {
+   "id": "balance",
+   "nombre": "Balance",
+   "estado": "verde",
+   "calificacion": "Sólido",
+   "dato": "Más caja que deuda: caja neta de US$ 66,7 mil M, sin contar US$ 47,7 mil M de inversiones de largo plazo"
+  },
+  {
+   "id": "flujo",
+   "nombre": "Flujo de caja",
+   "estado": "verde",
+   "calificacion": "Alto",
+   "dato": "Flujo libre 12 meses US$ 91,0 mil M (50% de los ingresos)"
+  },
+  {
+   "id": "crecimiento",
+   "nombre": "Crecimiento",
+   "estado": "verde",
+   "calificacion": "Alto",
+   "dato": "Ingresos 12 meses US$ 183,2 mil M (+332,9%)"
+  },
+  {
+   "id": "dividendos",
+   "nombre": "Dividendos y recompras",
+   "estado": "rojo",
+   "calificacion": "Bajo",
+   "dato": "Dividendos 0,07% + recompras 0,04% = 0,1% de la capitalización"
+  }
+ ],
+ "notaSalud": null,
+ "margenNombre": "Margen operativo",
+ "fuenteAnual": "informes anuales 10-K ante la SEC",
+ "sankey": {
+  "segmentos": [
+   {
+    "nombre": "Memoria para la nube",
+    "oficial": "Cloud Memory",
+    "valor": 20909000000.0,
+    "var": 295.7
+   },
+   {
+    "nombre": "Centros de datos",
+    "oficial": "Core Data Center",
+    "valor": 20892000000.0,
+    "var": 778.2
+   },
+   {
+    "nombre": "Móviles y PC",
+    "oficial": "Mobile and Client",
+    "valor": 13485000000.0,
+    "var": 216.9
+   },
+   {
+    "nombre": "Autos e integrados",
+    "oficial": "Automotive and Embedded",
+    "valor": 8323000000.0,
+    "var": 383.9
+   }
+  ],
+  "grupo": null,
+  "ingresos": 63613000000.0,
+  "varIngresos": 366.3,
+  "costo": 8448000000.0,
+  "bruta": 55165000000.0,
+  "gastos": [
+   {
+    "nombre": "I+D",
+    "valor": 1855000000.0
+   },
+   {
+    "nombre": "Comerc. y admin.",
+    "valor": 547000000.0
+   }
+  ],
+  "operativa": 52763000000.0,
+  "otros": 2486000000.0,
+  "impuestos": 8038000000.0,
+  "neta": 47211000000.0,
+  "netaConsolidada": 47211000000.0
+ },
+ "nota": "Margen bruto por unidad: nube 83%, centros de datos 90%, móviles y PC 90%, autos e integrados 85%. Comerc. y admin. incluye US$ 3 M de otros gastos. Otros ingresos netos (intereses, participaciones y otros): +2,5 mil M.",
+ "diezAnios": [
+  {
+   "fin": "2017-08-31",
+   "ingresos": 20322000000,
+   "margenOp": 28.9,
+   "margenNeto": 25.0,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2019-10-17",
+   "precioCierre": 31.17
+  },
+  {
+   "fin": "2018-08-30",
+   "ingresos": 30391000000,
+   "margenOp": 49.3,
+   "margenNeto": 46.5,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2020-10-19",
+   "precioCierre": 51.44
+  },
+  {
+   "fin": "2019-08-29",
+   "ingresos": 23406000000,
+   "margenOp": 31.5,
+   "margenNeto": 27.0,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2021-10-08",
+   "precioCierre": 43.55
+  },
+  {
+   "fin": "2020-09-03",
+   "ingresos": 21435000000,
+   "margenOp": 14.0,
+   "margenNeto": 12.5,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2022-10-07",
+   "precioCierre": 45.17
+  },
+  {
+   "fin": "2021-09-02",
+   "ingresos": 27705000000,
+   "margenOp": 22.7,
+   "margenNeto": 21.2,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2023-10-06",
+   "precioCierre": 72.14
+  },
+  {
+   "fin": "2022-09-01",
+   "ingresos": 30758000000,
+   "margenOp": 31.5,
+   "margenNeto": 28.2,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2024-10-04",
+   "precioCierre": 56.2
+  },
+  {
+   "fin": "2023-08-31",
+   "ingresos": 15540000000,
+   "margenOp": -37.0,
+   "margenNeto": -37.5,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2025-10-03",
+   "precioCierre": 69.16
+  },
+  {
+   "fin": "2024-08-29",
+   "ingresos": 25111000000,
+   "margenOp": 5.2,
+   "margenNeto": 3.1,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-10-09",
+   "precioCierre": 94.96
+  },
+  {
+   "fin": "2025-08-28",
+   "ingresos": 37378000000,
+   "margenOp": 26.1,
+   "margenNeto": 22.8,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-10-09",
+   "precioCierre": 121.79
+  },
+  {
+   "fin": "2026-09-03",
+   "ingresos": 133188000000,
+   "margenOp": 74.6,
+   "margenNeto": 63.8,
+   "formulario": "10-K",
+   "ultimaPresentacion": "2026-10-09",
+   "precioCierre": 958.01
+  }
+ ],
+ "ultimoBalance": "Ingresos récord de US$ 63,6 mil M (+366,3%) en el primer trimestre de su año fiscal 2027, 17,3% más que en el trimestre anterior. El margen bruto fue 86,7%, contra 56,0% un año antes. La ganancia operativa llegó a US$ 52,8 mil M y la neta a US$ 47,2 mil M, nueve veces la de un año antes.",
+ "ultimoFilas": {
+  "filas": [
+   [
+    "Ingresos (récord)",
+    "US$ 63,6 mil M",
+    "+366,3%"
+   ],
+   [
+    "Ganancia operativa",
+    "US$ 52,8 mil M",
+    "+759,9%"
+   ],
+   [
+    "Ganancia neta",
+    "US$ 47,2 mil M",
+    "+801,0%"
+   ],
+   [
+    "Margen bruto",
+    "86,7%",
+    "+30,7 pts"
+   ]
+  ],
+  "nota": "Contra el trimestre anterior, los ingresos subieron 17,3%."
+ },
+ "fortalezas": [
+  "Las cuatro unidades crecieron más de 200% interanual; centros de datos (Core Data Center) pasó de US$ 2,4 a US$ 20,9 mil M.",
+  "Margen operativo de 83% en el trimestre, contra 45% un año antes.",
+  "Flujo libre de US$ 91,0 mil M en 12 meses, el 50% de los ingresos, y deuda de solo US$ 4,7 mil M."
+ ],
+ "debilidades": [
+  "Negocio muy cíclico: en el año fiscal 2023 los ingresos cayeron 49,5% y el margen operativo fue de −37%.",
+  "El crecimiento se modera: +17,3% contra el trimestre anterior y +6,9% previsto para el próximo.",
+  "Invirtió US$ 13,2 mil M en el trimestre, 145% más que un año antes; dividendos y recompras suman 0,1% de la capitalización."
+ ],
+ "cedear": {
+  "ticker": "MU",
+  "ratio": "5:1",
+  "precioArs": 298475.0,
+  "dolarImplicito": 1730.91,
+  "fuente": "Data912 (BYMA) y ratio BYMA"
+ },
+ "cotizacion": {
+  "var12m": 282.75,
+  "distMax": -28.93,
+  "precio": 862.19,
+  "variacionDia": 7.53,
+  "rango52": [
+   225.26,
+   1213.18
+  ],
+  "capitalizacion": 975501779154.28,
+  "proximoBalance": null
+ },
+ "prevision": {
+  "periodo": "2do Trimestre FY27 (Diciembre 2026-Febrero 2027)",
+  "items": [
+   {
+    "nombre": "Ingresos",
+    "actual": "US$ 66,5 a 69,5 mil M",
+    "ref": "este trimestre: US$ 63,6 mil M"
+   },
+   {
+    "nombre": "Margen bruto",
+    "actual": "cerca de 87%",
+    "ref": "este trimestre: 86,7%"
+   },
+   {
+    "nombre": "Ganancia por acción",
+    "actual": "US$ 42,15 a 44,15",
+    "ref": "este trimestre: US$ 41,19"
+   }
+  ],
+  "resumen": "Micron espera otro trimestre récord: en el punto medio (US$ 68,0 mil M), los ingresos subirían 6,9% contra este trimestre, que había crecido 17,3% contra el anterior. Son cifras contables. El balance salió después del cierre del 17/12, día en que la acción subió 7,5%, a US$ 862,19 (Data912); la reacción se verá en la rueda del 18/12.",
+  "fuente": null
+ },
+ "conclusion": "Micron multiplicó por más de cuatro sus ingresos de 12 meses, hasta US$ 183,2 mil M, por la demanda de memoria para inteligencia artificial, y convirtió en ganancia operativa el 80% de esas ventas. Tiene más caja que deuda y un flujo libre de US$ 91,0 mil M. La contracara es la historia del sector: el margen operativo pasó de 49% en 2018 a 14% en 2020, y de 32% en 2022 a −37% en 2023. La acción cotiza a 7,8 veces la ganancia de 12 meses, por debajo de su promedio de 43,0, pero ese número se apoya en márgenes que son los más altos de la década. La empresa espera otro récord, con un avance más lento.",
+ "noticiaClave": null,
+ "calculos": {
+  "ingresos": 183158000000.0,
+  "ingresosAnt": 42312000000,
+  "operativa": 145967000000.0,
+  "neta": 126940000000.0,
+  "eps": 110.92,
+  "flujoOperativo": 129512000000.0,
+  "inversiones": 38533000000.0,
+  "dividendos": 651000000.0,
+  "recompras": 350000000.0,
+  "amortizaciones": 9886000000.0,
+  "patrimonio": 184197000000.0,
+  "deuda": 4744000000.0,
+  "deudaDetalle": {
+   "Deuda corriente": 356000000.0,
+   "Deuda no corriente": 4388000000.0
+  },
+  "caja": 71404000000.0,
+  "cajaDetalle": {
+   "Caja y equivalentes": 62493000000.0,
+   "Inversiones de corto plazo": 8911000000.0
+  },
+  "acciones": 1131423212,
+  "fechaAcciones": "2026-10-02",
+  "fechaBalance": "2026-12-03",
+  "como": "Año fiscal FY26 (53 semanas al 3/9/26, 10-K) + 1er trimestre FY27 (al 3/12/26, EX-99.1 del 8-K del 17/12/26) − 1er trimestre FY26 (10-Q); el 10-Q todavía no se presentó. Los últimos 12 meses tienen 53 semanas. Acciones de la portada del 10-K (2/10/26). Recompras del programa, sin las retenidas por impuestos. Caja: equivalentes e inversiones de corto plazo; no incluye US$ 47,7 mil M de inversiones de largo plazo. Inversiones sin restar los incentivos del Estado."
+ },
+ "fuentes": [
+  {
+   "nombre": "Comunicado del balance (SEC, 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "fecha": "2026-12-17"
+  },
+  {
+   "nombre": "SEC XBRL companyfacts",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
+   "fecha": "2026-12-03"
+  },
+  {
+   "nombre": "Data912 (precios)",
+   "url": "https://data912.com/live/usa_stocks",
+   "fecha": "2026-12-17"
+  },
+  {
+   "nombre": "Data912 (CEDEARs en BYMA)",
+   "url": "https://data912.com/live/arg_cedears",
+   "fecha": "2026-12-17"
+  }
+ ]
+}
