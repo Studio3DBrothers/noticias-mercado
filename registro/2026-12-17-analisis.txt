@@ -23,3 +23,4 @@
 19:34 MU-1T-FY27: datos del EX-99.1 + companyfacts; 12 meses = FY26 + 1T FY27 − 1T FY26 (el 10-Q todavía no se presentó). Precio Data912 US$ 862,19 (+7,5%); Yahoo Finance informa un cierre de US$ 859,81 (+7,24%): se usó Data912, como pide la tarea. CEDEAR $ 298.475, ratio 5:1 (de memoria: el catálogo de la app no está en el repo; dólar implícito $ 1.731, coherente con los $ 1.745 de AAPL y MSFT).
 19:34 semáforo: valuación verde (P/E 7,8), rentabilidad verde (80% / ROE 69%), balance verde (caja neta), flujo verde (50%), crecimiento verde (+332,9%), retorno rojo (0,1%). PER promedio sin 2023 (pérdida). Controles OK; 2 hojas revisadas (se acortaron textos para que entre el pie de la hoja 2).
 19:34 publicado: analisis/MU-1T-FY27/ + indice.json (validación OK, 17 informes).
+19:34 commit c72304f subido a main y verificado con git ls-tree (analisis/MU-1T-FY27/ con sus 4 archivos). Fin de la corrida POST.
