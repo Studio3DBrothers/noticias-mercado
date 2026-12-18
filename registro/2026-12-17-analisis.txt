@@ -24,3 +24,9 @@
 19:34 semáforo: valuación verde (P/E 7,8), rentabilidad verde (80% / ROE 69%), balance verde (caja neta), flujo verde (50%), crecimiento verde (+332,9%), retorno rojo (0,1%). PER promedio sin 2023 (pérdida). Controles OK; 2 hojas revisadas (se acortaron textos para que entre el pie de la hoja 2).
 19:34 publicado: analisis/MU-1T-FY27/ + indice.json (validación OK, 17 informes).
 19:34 commit c72304f subido a main y verificado con git ls-tree (analisis/MU-1T-FY27/ con sus 4 archivos). Fin de la corrida POST.
+
+21:31 corrida programada CONTROL (FECHA 2026-12-17)
+21:31 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (7dc7cc4): OK
+21:31 punto 0: propuestos de los últimos 4 días: ORCL-2T-FY27 y MU-1T-FY27 ya figuran en indice.json; nada pendiente.
+21:32 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 16/12: sin balances nuevos. MU 8-K 2.02 (0000723125-26-000042) ya publicado como MU-1T-FY27; AVGO 10-K y COST 10-Q de balances ya publicados; los dos 6-K de BBD son avisos de pago de intereses sobre el capital (ya revisados).
+21:32 no hay informes para armar en este turno. Fin de la corrida CONTROL.
