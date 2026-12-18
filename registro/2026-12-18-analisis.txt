@@ -1,0 +1,6 @@
+
+07:31 corrida programada CONTROL (FECHA 2026-12-18)
+07:31 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (28f291e): OK
+07:31 punto 0: propuestos de los últimos 4 días: ORCL-2T-FY27 y MU-1T-FY27 ya figuran en indice.json; nada pendiente.
+07:32 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 17/12: sin balances nuevos. MU 8-K 2.02 (0000723125-26-000042) ya publicado como MU-1T-FY27; los dos 6-K de BBD (avisos de intereses sobre el capital) ya revisados.
+07:32 no hay informes para armar en este turno. Fin de la corrida CONTROL.
