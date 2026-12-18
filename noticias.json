@@ -1,162 +1,276 @@
 {
  "formato": "noticias-mercado/1",
- "generado": "2026-12-17T05:50:55-03:00",
+ "generado": "2026-12-18T05:51:15-03:00",
  "titular": {
-  "titulo": "Wall Street rebota de la mano de los chips y el Nasdaq sube 1,5%; el Merval cede 1,3% tras cinco alzas y el Ibovespa gana 0,7%",
-  "bajada": "AMD saltó 9,3% tras versiones de que EE.UU. podría exportar más chips a China. En Buenos Aires hubo toma de ganancias en las acciones, pero subieron los bonos y el riesgo país bajó a 877 puntos."
+  "titulo": "Wall Street vuela con los chips: el Nasdaq sube 4,1% y Nvidia casi 12%; el Merval gana 3,8% y el Ibovespa 0,9%",
+  "bajada": "Lutnick dijo en el Senado que no ve a Jensen Huang como amenaza a la seguridad nacional. En Buenos Aires se sumaron el aval del FMI y el swap: el riesgo país bajó a 816 puntos."
  },
  "noticias": [
   {
    "id": "wall-street",
    "seccion": "eeuu",
    "tickers": [
-    "AMD",
-    "TSM",
-    "ASML",
     "NVDA",
-    "META",
+    "AMD",
+    "INTC",
     "AVGO",
-    "GOOGL"
+    "ORCL",
+    "GOOGL",
+    "ANT",
+    "MSFT",
+    "META",
+    "AMZN",
+    "TSLA",
+    "AAPL"
    ],
    "balance": false,
-   "titulo": "Wall Street rebota con los chips: el Nasdaq gana 1,48% y el Dow corta una racha de cinco bajas",
-   "resumen": "China dijo que Trump ofreció exportarle más chips; un funcionario de EE.UU. aclaró que la política no cambió. Apple acordó memorias con Micron por US$ 8.500 M. La Fed sigue con sesgo a subir.",
-   "fuente": "The Motley Fool · ABC News",
-   "fecha": "2026-12-16",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+   "titulo": "Wall Street vuela con los chips: el Nasdaq sube 4,14%, el S&P 500 3,19% y Nvidia casi 12%",
+   "resumen": "Lutnick dijo en el Senado que no ve a Jensen Huang como una amenaza a la seguridad nacional. También pesó la versión de compras de chips de Anthropic. El VIX cayó 14%.",
+   "fuente": "Yahoo Finance · The Motley Fool · TradingKey",
+   "fecha": "2026-12-17",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-220654811.html",
    "cifras": [
     {
      "nombre": "Nasdaq",
-     "valor": "23.448,50",
-     "variacion": "▲ 1,48%",
+     "valor": "24.420,18",
+     "variacion": "▲ 4,14%",
      "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "S&P 500",
-     "valor": "6.974,08",
-     "variacion": "▲ 1,17%",
+     "valor": "7.196,60",
+     "variacion": "▲ 3,19%",
      "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "Russell 2000",
-     "valor": "2.606,77",
-     "variacion": "▲ 0,82%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "Dow Jones",
-     "valor": "47.916,42",
-     "variacion": "▲ 0,43%",
+     "valor": "48.973,79",
+     "variacion": "▲ 2,21%",
      "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.667,86",
+     "variacion": "▲ 2,34%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "Índice de semiconductores",
-     "valor": "9.369,93",
-     "variacion": "▲ 5,99%",
+     "valor": "10.180,03",
+     "variacion": "▲ 8,65%",
      "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "VIX",
-     "valor": "23,77",
-     "variacion": "▼ 6,4%",
+     "valor": "20,38",
+     "variacion": "▼ 14,3%",
      "dir": "down",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "Bono a 10 años",
-     "valor": "4,90%",
-     "variacion": "▲ 6 pb",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "Chances de suba en enero",
-     "valor": "82,7%",
-     "variacion": "",
-     "dir": "flat",
-     "cuando": "futuros de tasas"
-    },
-    {
-     "nombre": "Ventas minoristas",
-     "valor": "0,0%",
-     "variacion": "",
-     "dir": "flat",
-     "cuando": "noviembre; grupo de control: 0,7%"
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "Petróleo WTI",
-     "valor": "US$ 78,34",
-     "variacion": "▲ 3,0%",
+     "valor": "US$ 80,64",
+     "variacion": "▲ 3,5%",
      "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "Oro (futuro)",
-     "valor": "US$ 3.673,50",
-     "variacion": "▼ 1,7%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "AMD",
-     "valor": "",
-     "variacion": "▲ 9,3%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "TSM",
-     "valor": "",
-     "variacion": "▲ 5,0%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "ASML",
-     "valor": "",
-     "variacion": "▲ 4,5%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "NVDA",
-     "valor": "",
-     "variacion": "▲ 3,4%",
+     "valor": "US$ 137,95",
+     "variacion": "▲ 11,8%",
      "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
-     "nombre": "META",
-     "valor": "",
-     "variacion": "▲ 3,1%",
+     "nombre": "AMD",
+     "valor": "US$ 507,18",
+     "variacion": "▲ 11,6%",
      "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "INTC",
+     "valor": "",
+     "variacion": "▲ 9,2%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "AVGO",
-     "valor": "",
-     "variacion": "▲ 3,1%",
+     "valor": "US$ 389,05",
+     "variacion": "▲ 7,9%",
      "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "ORCL",
+     "valor": "",
+     "variacion": "▲ 6,8%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "GOOGL",
      "valor": "",
-     "variacion": "▲ 1,3%",
+     "variacion": "▲ 5,2%",
      "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "ANT",
+     "valor": "",
+     "variacion": "▲ 4,6%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "MSFT",
+     "valor": "",
+     "variacion": "▲ 4,0%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "META",
+     "valor": "",
+     "variacion": "▲ 3,8%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "AMZN",
+     "valor": "",
+     "variacion": "▲ 3,7%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "TSLA",
+     "valor": "",
+     "variacion": "▲ 3,4%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "AAPL",
      "valor": "",
-     "variacion": "▼ 0,3%",
+     "variacion": "▲ 0,7%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "Micron (fuera de hora)",
+     "valor": "",
+     "variacion": "▼ 6,6%",
      "dir": "down",
-     "cuando": "cierre 16/12"
+     "cuando": "after hours 17/12"
+    }
+   ],
+   "fuertes": [],
+   "debiles": []
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "TRAN",
+    "YPFD",
+    "ALUA",
+    "METR",
+    "VIST",
+    "TGSU2",
+    "PAMP",
+    "GGAL",
+    "SUPV"
+   ],
+   "balance": false,
+   "titulo": "El Merval sube 3,79% a 91.207 puntos, su mayor nivel desde el 30 de octubre, y los ADR ganan hasta 8%",
+   "resumen": "Transener lideró en la bolsa porteña y YPF subió casi 7% en Nueva York. Acompañaron el aval del FMI, la extensión del swap con EE.UU. y el rebote de Wall Street.",
+   "fuente": "EFE · Infobae · iProfesional",
+   "fecha": "2026-12-17",
+   "url": "https://www.infobae.com/america/agencias/2026/12/17/la-bolsa-de-buenos-aires-cierra-con-una-subida-del-379/",
+   "cifras": [
+    {
+     "nombre": "Merval",
+     "valor": "91.207",
+     "variacion": "▲ 3,79%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "TRAN",
+     "valor": "",
+     "variacion": "▲ 11,6%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "YPFD",
+     "valor": "",
+     "variacion": "▲ 6,8%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "METR",
+     "valor": "",
+     "variacion": "▼ 0,9%",
+     "dir": "down",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "ALUA",
+     "valor": "",
+     "variacion": "▼ 3,0%",
+     "dir": "down",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "Satellogic (ADR)",
+     "valor": "",
+     "variacion": "▲ 8,0%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "YPF (ADR)",
+     "valor": "US$ 36,02",
+     "variacion": "▲ 6,7%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "VIST (ADR)",
+     "valor": "",
+     "variacion": "▲ 5,8%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "TGS (ADR)",
+     "valor": "",
+     "variacion": "▲ 5,8%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "PAMP (ADR)",
+     "valor": "",
+     "variacion": "▲ 4,9%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "Tenaris (ADR)",
+     "valor": "",
+     "variacion": "▲ 3,5%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
     }
    ],
    "fuertes": [],
@@ -167,148 +281,32 @@
    "seccion": "argentina",
    "tickers": [],
    "balance": false,
-   "titulo": "El riesgo país baja 70 puntos, a 877, el menor nivel desde el 18 de noviembre, y suben los bonos",
-   "resumen": "Los globales más largos ganaron cerca de 2,5% tras la renovación del swap con el Tesoro de EE.UU., el aval del FMI a la tercera revisión y el dato de inflación.",
-   "fuente": "El Cronista · Infobae",
-   "fecha": "2026-12-16",
-   "url": "https://cronista.com/finanzas-mercados/cae-el-riesgo-pais-y-suben-los-bonos-argentinos-tras-guinos-de-bessent-que-espera-ahora-el-mercado",
+   "titulo": "El riesgo país cae 62 puntos, a 816, su menor nivel desde el 2 de noviembre, y los bonos suben 2,1%",
+   "resumen": "Influyeron la aprobación de la tercera revisión del FMI con su desembolso, la extensión del swap con EE.UU., la suspensión de las PASO 2027 y la baja de la inflación.",
+   "fuente": "Infobae · iProfesional",
+   "fecha": "2026-12-17",
+   "url": "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/",
    "cifras": [
     {
      "nombre": "Riesgo país",
-     "valor": "877 pb",
-     "variacion": "▼ 70 pb",
+     "valor": "816 pb",
+     "variacion": "▼ 62 pb",
      "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
-     "nombre": "Global 2041",
+     "nombre": "Bonares y Globales (promedio)",
      "valor": "",
-     "variacion": "▲ 2,6%",
+     "variacion": "▲ 2,1%",
      "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
-     "nombre": "Global 2046",
-     "valor": "",
-     "variacion": "▲ 2,5%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "Global 2035",
-     "valor": "",
-     "variacion": "▲ 2,5%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    }
-   ],
-   "fuertes": [],
-   "debiles": []
-  },
-  {
-   "id": "merval-adr",
-   "seccion": "argentina",
-   "tickers": [
-    "ALUA",
-    "BMA",
-    "TECO2",
-    "BBAR",
-    "CEPU",
-    "IRSA",
-    "EDN",
-    "TRAN",
-    "METR"
-   ],
-   "balance": false,
-   "titulo": "El Merval baja 1,28% por toma de ganancias y corta cinco subas; los ADR cierran mixtos",
-   "resumen": "Había tocado al mediodía su mayor nivel desde el 30 de octubre. Las eléctricas y las gasíferas cayeron más; Aluar y Macro subieron.",
-   "fuente": "Infobae · EFE · Ámbito",
-   "fecha": "2026-12-16",
-   "url": "https://www.infobae.com/economia/2026/12/16/los-bonos-argentinos-rebotaron-hasta-4-y-el-riesgo-pais-cayo-debajo-de-los-900-puntos-basicos/",
-   "cifras": [
-    {
-     "nombre": "Merval",
-     "valor": "88.097",
-     "variacion": "▼ 1,28%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "Merval en dólares",
-     "valor": "",
-     "variacion": "▼ 0,7%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "ALUA",
+     "nombre": "Mayor suba de los bonos",
      "valor": "",
      "variacion": "▲ 2,8%",
      "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "BMA",
-     "valor": "",
-     "variacion": "▲ 1,3%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "EDN",
-     "valor": "",
-     "variacion": "▼ 4,5%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "TRAN",
-     "valor": "",
-     "variacion": "▼ 5,1%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "METR",
-     "valor": "",
-     "variacion": "▼ 5,2%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "BMA (ADR)",
-     "valor": "",
-     "variacion": "▲ 1,9%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "Telecom (ADR)",
-     "valor": "",
-     "variacion": "▲ 1,0%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "BBAR (ADR)",
-     "valor": "",
-     "variacion": "▲ 0,2%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "CEPU (ADR)",
-     "valor": "",
-     "variacion": "▼ 2,4%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "IRSA (ADR)",
-     "valor": "",
-     "variacion": "▼ 2,4%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     }
    ],
    "fuertes": [],
@@ -319,243 +317,103 @@
    "seccion": "argentina",
    "tickers": [],
    "balance": false,
-   "titulo": "Dólar: el mayorista baja a $ 1.618 y el BCRA compra US$ 175 millones, su mayor compra en dos meses",
-   "resumen": "También cedieron el blue, que cortó tres alzas, y los financieros. Las reservas brutas quedaron en el mayor nivel desde el 4 de noviembre.",
+   "titulo": "Dólar: el mayorista cierra en $ 1.619 y las reservas suben a US$ 51.574 M, máximo desde 2019",
+   "resumen": "El BCRA compró US$ 36 millones y suma US$ 506 M en diciembre. Ingresaron US$ 845 M del FMI. El blue bajó $ 5, a $ 1.695.",
    "fuente": "Ámbito · Infobae",
-   "fecha": "2026-12-16",
-   "url": "https://www.ambito.com/finanzas/el-dolar-blue-corto-racha-tres-subas-al-hilo-aunque-se-mantuvo-cerca-su-record-n6356672",
+   "fecha": "2026-12-17",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-17-diciembre-n6357080",
    "cifras": [
     {
      "nombre": "Mayorista",
-     "valor": "$ 1.618",
-     "variacion": "▼ 0,4%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
+     "valor": "$ 1.619",
+     "variacion": "▲ 0,1%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "BNA (venta)",
      "valor": "$ 1.645",
-     "variacion": "▼ 0,3%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
+     "variacion": "= 0,0%",
+     "dir": "flat",
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "Blue (venta)",
-     "valor": "$ 1.700",
+     "valor": "$ 1.695",
      "variacion": "▼ 0,3%",
      "dir": "down",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "MEP",
-     "valor": "$ 1.653,97",
-     "variacion": "▼ 0,4%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
+     "valor": "$ 1.651,38",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "CCL",
-     "valor": "$ 1.751,27",
-     "variacion": "▼ 0,4%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
+     "valor": "$ 1.742,86",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "Brecha CCL",
-     "valor": "8,2%",
+     "valor": "7,7%",
      "variacion": "",
      "dir": "flat",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
-     "nombre": "Compras del BCRA",
-     "valor": "US$ 175 M",
+     "nombre": "Compras BCRA",
+     "valor": "US$ 36 M",
      "variacion": "",
      "dir": "flat",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
-     "nombre": "Reservas",
-     "valor": "US$ 50.248 M",
-     "variacion": "▲ US$ 115 M",
+     "nombre": "Reservas brutas",
+     "valor": "US$ 51.574 M",
+     "variacion": "▲ US$ 1.326 M",
      "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     }
    ],
    "fuertes": [],
    "debiles": []
   },
   {
-   "id": "pbi",
-   "seccion": "argentina",
+   "id": "datos-eeuu",
+   "seccion": "eeuu",
    "tickers": [],
    "balance": false,
-   "titulo": "El PBI argentino cayó 1,6% en el tercer trimestre, segunda baja seguida, según el INDEC",
-   "resumen": "La inversión bajó 11,3% interanual y el consumo privado, 0,8%. Crecieron la minería (10,3%) y la pesca (10,5%); la industria retrocedió 3,7%.",
-   "fuente": "Infobae (INDEC)",
-   "fecha": "2026-12-16",
-   "url": "https://www.infobae.com/economia/2026/12/16/el-indec-confirmo-la-recesion-tecnica-la-economia-se-contrajo-16-en-el-tercer-trimestre/",
+   "titulo": "EE.UU.: los pedidos de subsidio por desempleo bajan a 181.000 y la tasa a 10 años sube a 4,97%",
+   "resumen": "Las solicitudes semanales cayeron 14.000. Las continuas subieron a 1,65 millones. Los bonos del Tesoro se vendieron en una rueda de fuerte apetito por acciones.",
+   "fuente": "Yahoo Finance · Stock Titan",
+   "fecha": "2026-12-17",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
    "cifras": [
     {
-     "nombre": "Contra el trimestre previo",
-     "valor": "",
-     "variacion": "▼ 1,6%",
-     "dir": "down",
-     "cuando": "tercer trimestre"
-    },
-    {
-     "nombre": "Interanual",
-     "valor": "",
-     "variacion": "▼ 1,3%",
-     "dir": "down",
-     "cuando": "tercer trimestre"
-    },
-    {
-     "nombre": "Acumulado del año",
-     "valor": "",
-     "variacion": "▲ 1,0%",
+     "nombre": "Pedidos de subsidio",
+     "valor": "181.000",
+     "variacion": "▼ 14.000",
      "dir": "up",
-     "cuando": "enero a septiembre"
+     "cuando": "semana al 12/12"
     },
     {
-     "nombre": "Inversión interanual",
-     "valor": "",
-     "variacion": "▼ 11,3%",
+     "nombre": "Pedidos continuos",
+     "valor": "1,65 M",
+     "variacion": "▲ 30.000",
      "dir": "down",
-     "cuando": "tercer trimestre"
+     "cuando": "semana al 5/12"
     },
     {
-     "nombre": "Consumo privado interanual",
-     "valor": "",
-     "variacion": "▼ 0,8%",
-     "dir": "down",
-     "cuando": "tercer trimestre"
-    },
-    {
-     "nombre": "Exportaciones interanual",
-     "valor": "",
-     "variacion": "▲ 1,2%",
+     "nombre": "Bono a 10 años",
+     "valor": "4,97%",
+     "variacion": "▲ 8 pb",
      "dir": "up",
-     "cuando": "tercer trimestre"
-    }
-   ],
-   "fuertes": [],
-   "debiles": []
-  },
-  {
-   "id": "coreweave",
-   "seccion": "cartera",
-   "tickers": [
-    "CRWV"
-   ],
-   "balance": false,
-   "titulo": "CoreWeave salta 14,4% con el rebote de las empresas ligadas a la IA",
-   "resumen": "Ayudaron las mejores proyecciones de Jabil. El 14/12 había cerrado un préstamo de US$ 4.300 M. El 21/12 sale del Nasdaq-100.",
-   "fuente": "Yahoo Finance · Benzinga",
-   "fecha": "2026-12-16",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-soars-12-jabil-ai-192826080.html",
-   "cifras": [
-    {
-     "nombre": "CRWV",
-     "valor": "US$ 47,16",
-     "variacion": "▲ 14,4%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    }
-   ],
-   "fuertes": [],
-   "debiles": []
-  },
-  {
-   "id": "anthropic-nvidia",
-   "seccion": "cartera",
-   "tickers": [
-    "ANT",
-    "NVDA"
-   ],
-   "balance": false,
-   "titulo": "Anthropic negocia financiamiento por unos US$ 17.000 millones para comprar chips de Nvidia",
-   "resumen": "Según Bloomberg, trabaja con Apollo, Goldman Sachs y Blackstone para reunir los fondos. Todavía no hay un acuerdo cerrado.",
-   "fuente": "Yahoo Finance (Bloomberg)",
-   "fecha": "2026-12-16",
-   "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html",
-   "cifras": [
-    {
-     "nombre": "ANT",
-     "valor": "US$ 131,40",
-     "variacion": "▲ 1,7%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    }
-   ],
-   "fuertes": [],
-   "debiles": []
-  },
-  {
-   "id": "oracle",
-   "seccion": "cartera",
-   "tickers": [
-    "ORCL"
-   ],
-   "balance": false,
-   "titulo": "Oracle sube 3,8% y suma otra rueda en alza por la demanda de nube para IA",
-   "resumen": "El avance siguió con un volumen 56% mayor al promedio. Prevé invertir entre US$ 90.000 M y US$ 95.000 M en el año fiscal, lo que presiona su flujo de caja.",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-16",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-224045026.html",
-   "cifras": [
-    {
-     "nombre": "ORCL",
-     "valor": "US$ 112,42",
-     "variacion": "▲ 3,79%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    }
-   ],
-   "fuertes": [],
-   "debiles": []
-  },
-  {
-   "id": "bitcoin",
-   "seccion": "cartera",
-   "tickers": [
-    "MSTR",
-    "IBIT"
-   ],
-   "balance": false,
-   "titulo": "Bitcoin perfora los US$ 43.000 y Strategy cae 5,5%, al margen del rebote de las acciones",
-   "resumen": "Pesaron el dólar fuerte y la expectativa de más subas de tasas. Billeteras ligadas a Strategy movieron US$ 1.180 M en bitcoin, sin ventas confirmadas.",
-   "fuente": "The Motley Fool · CoinDesk",
-   "fecha": "2026-12-16",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-strategy-stock-hits-fresh-lows-as-a-usd1-18-billion-bitcoin-transfer-raises-questions/",
-   "cifras": [
-    {
-     "nombre": "Bitcoin",
-     "valor": "≈ US$ 43.360",
-     "variacion": "",
-     "dir": "flat",
-     "cuando": "16/12, 18 h"
-    },
-    {
-     "nombre": "Mínimo del día",
-     "valor": "≈ US$ 42.500",
-     "variacion": "",
-     "dir": "flat",
-     "cuando": "16/12"
-    },
-    {
-     "nombre": "MSTR",
-     "valor": "US$ 53,63",
-     "variacion": "▼ 5,5%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "IBIT",
-     "valor": "US$ 24,76",
-     "variacion": "▼ 3,5%",
-     "dir": "down",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     }
    ],
    "fuertes": [],
@@ -566,60 +424,39 @@
    "seccion": "brasil",
    "tickers": [],
    "balance": false,
-   "titulo": "El Ibovespa sube 0,70% y corta cuatro caídas, con los bancos al frente",
-   "resumen": "Acompañó la recuperación de Wall Street. Banco do Brasil y Bradesco ganaron más de 2%; Vale bajó. El dólar quedó casi sin cambios.",
-   "fuente": "B3 (Bora Investir)",
-   "fecha": "2026-12-16",
-   "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente/",
+   "titulo": "El Ibovespa sube 0,87% a 165.026 puntos con las petroleras y el dólar cae 1,72% en Brasil",
+   "resumen": "Petrobras y Prio ganaron más de 3% por la suba del Brent. El Banco Central de Brasil recortó su proyección de crecimiento 2027 de 1,4% a 0,7%.",
+   "fuente": "B3 (Bora Investir) · Exame · SpaceMoney",
+   "fecha": "2026-12-17",
+   "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567/",
    "cifras": [
     {
      "nombre": "Ibovespa",
-     "valor": "163.610",
-     "variacion": "▲ 0,70%",
+     "valor": "165.026",
+     "variacion": "▲ 0,87%",
      "dir": "up",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
      "nombre": "Dólar / real",
-     "valor": "R$ 5,776",
-     "variacion": "▲ 0,08%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "BBAS3",
-     "valor": "",
-     "variacion": "▲ 2,5%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "BBDC4",
-     "valor": "",
-     "variacion": "▲ 2,4%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "ITUB4",
-     "valor": "",
-     "variacion": "▲ 1,0%",
-     "dir": "up",
-     "cuando": "cierre 16/12"
-    },
-    {
-     "nombre": "VALE3",
-     "valor": "",
-     "variacion": "▼ 1,2%",
+     "valor": "R$ 5,67",
+     "variacion": "▼ 1,72%",
      "dir": "down",
-     "cuando": "cierre 16/12"
+     "cuando": "cierre 17/12"
     },
     {
-     "nombre": "Selic",
-     "valor": "13,75%",
+     "nombre": "Petrobras (PETR4)",
+     "valor": "R$ 40,09",
+     "variacion": "▲ 3,0%",
+     "dir": "up",
+     "cuando": "cierre 17/12"
+    },
+    {
+     "nombre": "PIB 2027 (proyección BCB)",
+     "valor": "0,7%",
      "variacion": "",
      "dir": "flat",
-     "cuando": "cierre 16/12"
+     "cuando": "antes 1,4%"
     }
    ],
    "fuertes": [],
@@ -630,172 +467,104 @@
  "proximosBalances": [],
  "movimientos": [
   {
-   "ticker": "CRWV",
-   "variacion": "▲ 14,4%",
+   "ticker": "NVDA",
+   "variacion": "▲ 11,8%",
    "dir": "up",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "AMD",
-   "variacion": "▲ 9,3%",
-   "dir": "up",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "MSTR",
-   "variacion": "▼ 5,5%",
-   "dir": "down",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "METR",
-   "variacion": "▼ 5,2%",
-   "dir": "down",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
   },
   {
    "ticker": "TRAN",
-   "variacion": "▼ 5,1%",
-   "dir": "down",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "TSM",
-   "variacion": "▲ 5,0%",
+   "variacion": "▲ 11,6%",
    "dir": "up",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
   },
   {
-   "ticker": "EDN",
-   "variacion": "▼ 4,5%",
-   "dir": "down",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "ASML",
-   "variacion": "▲ 4,5%",
+   "ticker": "AMD",
+   "variacion": "▲ 11,6%",
    "dir": "up",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
   },
   {
-   "ticker": "ORCL",
-   "variacion": "▲ 3,8%",
+   "ticker": "INTC",
+   "variacion": "▲ 9,2%",
    "dir": "up",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "IBIT",
-   "variacion": "▼ 3,5%",
-   "dir": "down",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "NVDA",
-   "variacion": "▲ 3,4%",
-   "dir": "up",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "META",
-   "variacion": "▲ 3,1%",
-   "dir": "up",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
   },
   {
    "ticker": "AVGO",
-   "variacion": "▲ 3,1%",
+   "variacion": "▲ 7,9%",
    "dir": "up",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
   },
   {
-   "ticker": "ALUA",
-   "variacion": "▲ 2,8%",
+   "ticker": "YPFD",
+   "variacion": "▲ 6,8%",
    "dir": "up",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
   },
   {
-   "ticker": "CRM",
-   "variacion": "▼ 2,7%",
-   "dir": "down",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "DIS",
-   "variacion": "▼ 2,7%",
-   "dir": "down",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "ANT",
-   "variacion": "▲ 1,7%",
+   "ticker": "ORCL",
+   "variacion": "▲ 6,8%",
    "dir": "up",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
   },
   {
-   "ticker": "ABBV",
-   "variacion": "▲ 1,4%",
+   "ticker": "VIST",
+   "variacion": "▲ 5,8%",
    "dir": "up",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "SPCX",
-   "variacion": "▼ 1,4%",
-   "dir": "down",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
   },
   {
    "ticker": "GOOGL",
-   "variacion": "▲ 1,3%",
+   "variacion": "▲ 5,2%",
    "dir": "up",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
   },
   {
-   "ticker": "BMA",
-   "variacion": "▲ 1,3%",
+   "ticker": "PAMP",
+   "variacion": "▲ 4,9%",
    "dir": "up",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
   },
   {
-   "ticker": "LLY",
-   "variacion": "▼ 1,2%",
-   "dir": "down",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "TSLA",
-   "variacion": "▼ 0,7%",
-   "dir": "down",
-   "cuando": "cierre 16/12"
-  },
-  {
-   "ticker": "BRKB",
-   "variacion": "▲ 0,7%",
+   "ticker": "ANT",
+   "variacion": "▲ 4,6%",
    "dir": "up",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
   },
   {
-   "ticker": "AAPL",
-   "variacion": "▼ 0,3%",
-   "dir": "down",
-   "cuando": "cierre 16/12"
+   "ticker": "MSFT",
+   "variacion": "▲ 4,0%",
+   "dir": "up",
+   "cuando": "cierre 17/12"
   },
   {
-   "ticker": "AMZN",
-   "variacion": "▼ 0,2%",
+   "ticker": "ALUA",
+   "variacion": "▼ 3,0%",
    "dir": "down",
-   "cuando": "cierre 16/12"
+   "cuando": "cierre 17/12"
+  },
+  {
+   "ticker": "METR",
+   "variacion": "▼ 0,9%",
+   "dir": "down",
+   "cuando": "cierre 17/12"
   }
  ],
  "destacados": [
   {
-   "titulo": "Hoy: deciden el BCE, el Banco de Inglaterra y México",
-   "detalle": "A las 10:30 salen los pedidos de desempleo en EE.UU. Después del cierre presentan Micron y Nike."
+   "titulo": "Hoy vencen opciones y futuros trimestrales en Wall Street",
+   "detalle": "Suele sumar volumen y volatilidad en la última rueda de la semana."
   },
   {
-   "titulo": "Viernes: desempleo en Argentina y tasas en Japón y Colombia",
-   "detalle": "En Wall Street vencen opciones y futuros trimestrales. El lunes 21/12 rige la nueva composición del Nasdaq-100."
+   "titulo": "Lunes 21: cambia la composición del Nasdaq-100",
+   "detalle": "Entra Anthropic y sale CoreWeave."
+  },
+  {
+   "titulo": "Viernes 25: Navidad",
+   "detalle": "No operan las bolsas de EE.UU., Argentina ni Brasil."
   }
  ],
- "hoja": "hoja-2026-12-17.png",
- "hojaFecha": "2026-12-17"
+ "hoja": "hoja-2026-12-18.png",
+ "hojaFecha": "2026-12-18"
 }
