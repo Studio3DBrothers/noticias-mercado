@@ -4,3 +4,4 @@
 05:51:36 3) noticias.json validado OK (6 noticias, sin duplicados, dominios permitidos)
 05:51:36 4) hoja renderizada; Merval +3,79% -> 3 ventanas unidas; revisión: corregida etiqueta de Brasil (choque de clase CSS) y título no verificado; re-render OK
 05:51:36 5) copiadas hoja-2026-12-18.png, hoja.png, noticias.json y propuestas/2026-12-18/; borrada hoja-2026-12-10.png; commit y push
+05:51:43 verificado: hoja-2026-12-18.png y noticias.json en origin/main (84292d8)
