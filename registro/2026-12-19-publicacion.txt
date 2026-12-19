@@ -4,3 +4,4 @@
 05:47:04 3) validación noticias.json: OK
 05:47:05 4) hoja renderizada (Merval +2,44% -> 2 ventanas unidas); revisión: corregida tarjeta de riesgo país cortada abajo y etiqueta 'pp' en tasa de Japón; re-render OK
 05:47:05 5) copiadas hoja-2026-12-19.png, hoja.png, noticias.json y propuestas/2026-12-19/; borrada hoja-2026-12-11.png; commit y push
+05:47:11 verificado: hoja-2026-12-19.png y noticias.json en origin/main (6a462d0)
