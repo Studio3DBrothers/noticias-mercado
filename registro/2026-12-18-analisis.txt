@@ -22,3 +22,9 @@
 19:32 punto 0: propuestos de los últimos 4 días (ORCL-2T-FY27, MU-1T-FY27) ya figuran en indice.json; nada pendiente.
 19:34 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 17/12: sin balances nuevos. Nuevos 6-K de hoy revisados: PBR (0001292814-26-005582, laudo arbitral) y BBD (0001292814-26-005590, renuncia del presidente del directorio); ninguno es un balance trimestral. MU ya publicado como MU-1T-FY27.
 19:34 no hay informes para armar en este turno. Fin de la corrida POST.
+
+21:31 corrida programada CONTROL (FECHA 2026-12-18)
+21:31 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (dee81f9): OK
+21:32 punto 0: propuestos de los últimos 4 días (COST-1T-FY27, ORCL-2T-FY27, MU-1T-FY27) ya figuran en indice.json; nada pendiente.
+21:33 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 17/12: sin balances nuevos. Solo el 8-K 2.02 y el 10-Q de MU (ya publicado como MU-1T-FY27) y los 6-K de PBR y BBD ya revisados (ninguno es un balance trimestral).
+21:33 no hay informes para armar en este turno. Fin de la corrida CONTROL.
