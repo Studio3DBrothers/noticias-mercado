@@ -1,0 +1,6 @@
+05:42:07 inicio corrida 5:41
+05:42:07 1) repo ya clonado; rama = origin/main (hoja-2026-12-19.png no estaba: se hace completa)
+05:47:04 2) contenido OK: AP/Yahoo Finance (índices, Anthropic, live blog), The Company Chronicle y Hyperdash (cruce), EFE vía Infobae + Infobae + Perfil + Cadena 3 (Merval 93.240 +2,44%; Infobae 93.155 +2,2%; riesgo país 805), Ámbito (dólar), InfoMoney + Jovem Pan (Ibovespa 165.061). Descartadas notas intradía (iProfesional, BAE, Río Negro, Cronista). Fallaron: swingfolio y ceoeconomy (client_error), cnbc.com nota Anthropic (client_error), 1 búsqueda con allowed_domains (PROXY_REJECTED 400). Sin balances de la lista; sin balances de la lista en próximos 7 días
+05:47:04 3) validación noticias.json: OK
+05:47:05 4) hoja renderizada (Merval +2,44% -> 2 ventanas unidas); revisión: corregida tarjeta de riesgo país cortada abajo y etiqueta 'pp' en tasa de Japón; re-render OK
+05:47:05 5) copiadas hoja-2026-12-19.png, hoja.png, noticias.json y propuestas/2026-12-19/; borrada hoja-2026-12-11.png; commit y push

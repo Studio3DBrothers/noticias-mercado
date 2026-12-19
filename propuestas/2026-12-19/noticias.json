@@ -1,0 +1,509 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-19T05:45:55-03:00",
+ "titular": {
+  "titulo": "Wall Street suma tres subas seguidas y el Nasdaq gana 5,5% en la semana; el Merval sube 2,4% y el Ibovespa queda plano",
+  "bajada": "Anthropic superó los US$ 2 billones de valor y Micron cayó 6% por sus proyecciones. En Buenos Aires el riesgo país bajó a 805 puntos, 135 menos que el viernes pasado."
+ },
+ "noticias": [
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "balance": false,
+   "titulo": "Wall Street sube por tercera rueda: el Nasdaq gana 1,9% y 5,5% en la semana",
+   "resumen": "Subieron las tecnológicas y la ciberseguridad en un día de vencimiento de opciones. Micron cayó 6,2% porque su proyección de ventas decepcionó. El VIX bajó casi 15%.",
+   "fuente": "AP vía Yahoo Finance · Yahoo Finance",
+   "fecha": "2026-12-18",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html",
+   "cifras": [
+    {
+     "nombre": "S&P 500",
+     "valor": "7.301,33",
+     "variacion": "▲ 1,46%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "24.888,18",
+     "variacion": "▲ 1,92%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Dow Jones",
+     "valor": "49.574,63",
+     "variacion": "▲ 1,23%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.687,17",
+     "variacion": "▲ 0,72%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "VIX",
+     "valor": "17,39",
+     "variacion": "▼ 14,7%",
+     "dir": "down",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "S&P 500 en la semana",
+     "valor": "",
+     "variacion": "▲ 3,3%",
+     "dir": "up",
+     "cuando": "semana al 18/12"
+    },
+    {
+     "nombre": "Nasdaq en la semana",
+     "valor": "",
+     "variacion": "▲ 5,5%",
+     "dir": "up",
+     "cuando": "semana al 18/12"
+    },
+    {
+     "nombre": "Micron",
+     "valor": "US$ 806,37",
+     "variacion": "▼ 6,2%",
+     "dir": "down",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "NVDA",
+     "valor": "US$ 141,22",
+     "variacion": "▲ 2,5%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "AMD",
+     "valor": "",
+     "variacion": "▲ 1,1%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    }
+   ]
+  },
+  {
+   "id": "anthropic",
+   "seccion": "cartera",
+   "tickers": [
+    "ANT"
+   ],
+   "balance": false,
+   "titulo": "Anthropic cierra en récord y su valor supera por primera vez los US$ 2 billones",
+   "resumen": "Sumó seis subas seguidas, varios bancos empezaron a cubrirla y el lunes entra al Nasdaq-100. Se informó que negocia deuda por US$ 17.000 M para comprar chips.",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-18",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html",
+   "cifras": [
+    {
+     "nombre": "ANT",
+     "valor": "US$ 155,07",
+     "variacion": "▲ 12,8%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    }
+   ]
+  },
+  {
+   "id": "tasas",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "La tasa a 10 años sigue cerca de 5% y Japón sube su tasa al nivel más alto en 31 años",
+   "resumen": "El Banco de Japón llevó su tasa a 1,5%. En la Fed, Goolsbee habló de riesgo de recalentamiento de la inflación. El oro cayó 1,6%.",
+   "fuente": "Yahoo Finance · Hyperdash",
+   "fecha": "2026-12-18",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+   "cifras": [
+    {
+     "nombre": "Bono 10 años",
+     "valor": "4,98%",
+     "variacion": "▲ 1 pb",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Tasa Banco de Japón",
+     "valor": "1,5%",
+     "variacion": "▲ 0,25 pp",
+     "dir": "up",
+     "cuando": "decisión 18/12"
+    },
+    {
+     "nombre": "Oro",
+     "valor": "US$ 3.675",
+     "variacion": "▼ 1,6%",
+     "dir": "down",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Petróleo WTI",
+     "valor": "US$ 81,05",
+     "variacion": "▲ 0,2%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    }
+   ]
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "EDN",
+    "TECO2",
+    "METR",
+    "TGNO4",
+    "BMA",
+    "GGAL",
+    "BBAR",
+    "ALUA",
+    "VALO"
+   ],
+   "balance": false,
+   "titulo": "El Merval sube 2,4% a 93.240 puntos, su nivel más alto desde octubre, con Edenor arriba 10%",
+   "resumen": "Las acciones siguieron a Wall Street; bancos y energéticas encabezaron. Solo Aluar y Banco de Valores bajaron. En la semana el índice ganó cerca de 9%.",
+   "fuente": "EFE vía Infobae · Infobae · Perfil",
+   "fecha": "2026-12-18",
+   "url": "https://www.infobae.com/america/agencias/2026/12/18/la-bolsa-de-buenos-aires-cierra-la-semana-con-una-subida-del-244/",
+   "cifras": [
+    {
+     "nombre": "S&P Merval",
+     "valor": "93.240",
+     "variacion": "▲ 2,44%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Merval en la semana",
+     "valor": "",
+     "variacion": "▲ 8,9%",
+     "dir": "up",
+     "cuando": "semana al 18/12"
+    },
+    {
+     "nombre": "EDN",
+     "valor": "",
+     "variacion": "▲ 10,0%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "TECO2",
+     "valor": "",
+     "variacion": "▲ 7,4%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "METR",
+     "valor": "",
+     "variacion": "▲ 7,3%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "TGNO4",
+     "valor": "",
+     "variacion": "▲ 6,4%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "BMA",
+     "valor": "",
+     "variacion": "▲ 4,0%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "ALUA",
+     "valor": "",
+     "variacion": "▼ 2,7%",
+     "dir": "down",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "VALO",
+     "valor": "",
+     "variacion": "▼ 1,6%",
+     "dir": "down",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Edenor (ADR)",
+     "valor": "",
+     "variacion": "▲ 9,0%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Galicia (ADR)",
+     "valor": "",
+     "variacion": "▲ 3,9%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Macro (ADR)",
+     "valor": "",
+     "variacion": "▲ 3,6%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "BBVA Argentina (ADR)",
+     "valor": "",
+     "variacion": "▲ 2,4%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    }
+   ]
+  },
+  {
+   "id": "riesgo-pais",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "El riesgo país baja a 805 puntos y cae 135 en la semana",
+   "resumen": "Cuarta baja seguida: tocó 788 en la rueda y es el menor cierre desde noviembre. Los bonos en dólares subieron en las cinco ruedas de la semana.",
+   "fuente": "Infobae · Perfil · Cadena 3",
+   "fecha": "2026-12-18",
+   "url": "https://www.infobae.com/economia/2026/12/18/el-riesgo-pais-cayo-por-cuarto-dia-consecutivo-y-las-acciones-argentinas-repuntaron-con-el-impulso-de-wall-street/",
+   "cifras": [
+    {
+     "nombre": "Riesgo país",
+     "valor": "805 pb",
+     "variacion": "▼ 11 pb",
+     "dir": "down",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Riesgo país en la semana",
+     "valor": "",
+     "variacion": "▼ 135 pb",
+     "dir": "down",
+     "cuando": "semana al 18/12"
+    },
+    {
+     "nombre": "Bonos en dólares (promedio)",
+     "valor": "",
+     "variacion": "▲ 0,5%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    }
+   ]
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el mayorista cierra en $ 1.625 y las compras del BCRA en el año superan los US$ 17.000 M",
+   "resumen": "El BCRA compró US$ 36 M y las reservas llegaron al nivel más alto desde 2019. El mayorista y el oficial tuvieron su primera baja semanal en más de un mes.",
+   "fuente": "Ámbito · Infobae · Perfil",
+   "fecha": "2026-12-18",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-viernes-18-diciembre-n6357523",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.625",
+     "variacion": "▲ 0,4%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Oficial BNA (venta)",
+     "valor": "$ 1.650",
+     "variacion": "▲ $ 5",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.656,48",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "CCL",
+     "valor": "$ 1.749,90",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Blue",
+     "valor": "$ 1.690",
+     "variacion": "▼ $ 5",
+     "dir": "down",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Brecha CCL",
+     "valor": "7,7%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Compras BCRA",
+     "valor": "US$ 36 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Reservas",
+     "valor": "US$ 51.822 M",
+     "variacion": "▲ US$ 248 M",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    }
+   ]
+  },
+  {
+   "id": "ibovespa",
+   "seccion": "brasil",
+   "tickers": [],
+   "balance": false,
+   "titulo": "El Ibovespa cierra estable y suma su tercera semana en baja",
+   "resumen": "Petrobras subió con el petróleo y MRV cayó 6,8%. Pesaron el ajuste tras las subas recientes y la cautela fiscal con el Presupuesto 2027 aprobado.",
+   "fuente": "InfoMoney · Jovem Pan · Agência Brasil",
+   "fecha": "2026-12-18",
+   "url": "https://infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda",
+   "cifras": [
+    {
+     "nombre": "Ibovespa",
+     "valor": "165.061",
+     "variacion": "▲ 0,02%",
+     "dir": "flat",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Ibovespa en la semana",
+     "valor": "",
+     "variacion": "▼ 0,07%",
+     "dir": "flat",
+     "cuando": "semana al 18/12"
+    },
+    {
+     "nombre": "Dólar / real",
+     "valor": "R$ 5,66",
+     "variacion": "▼ 0,31%",
+     "dir": "down",
+     "cuando": "cierre 18/12"
+    },
+    {
+     "nombre": "Petrobras PN",
+     "valor": "",
+     "variacion": "▲ 1,5%",
+     "dir": "up",
+     "cuando": "cierre 18/12"
+    }
+   ]
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [],
+ "movimientos": [
+  {
+   "ticker": "ANT",
+   "variacion": "▲ 12,8%",
+   "dir": "up",
+   "cuando": "cierre 18/12"
+  },
+  {
+   "ticker": "EDN",
+   "variacion": "▲ 10,0%",
+   "dir": "up",
+   "cuando": "cierre 18/12"
+  },
+  {
+   "ticker": "TECO2",
+   "variacion": "▲ 7,4%",
+   "dir": "up",
+   "cuando": "cierre 18/12"
+  },
+  {
+   "ticker": "METR",
+   "variacion": "▲ 7,3%",
+   "dir": "up",
+   "cuando": "cierre 18/12"
+  },
+  {
+   "ticker": "TGNO4",
+   "variacion": "▲ 6,4%",
+   "dir": "up",
+   "cuando": "cierre 18/12"
+  },
+  {
+   "ticker": "BMA",
+   "variacion": "▲ 4,0%",
+   "dir": "up",
+   "cuando": "cierre 18/12"
+  },
+  {
+   "ticker": "GGAL",
+   "variacion": "▲ 3,9%",
+   "dir": "up",
+   "cuando": "cierre 18/12"
+  },
+  {
+   "ticker": "NVDA",
+   "variacion": "▲ 2,5%",
+   "dir": "up",
+   "cuando": "cierre 18/12"
+  },
+  {
+   "ticker": "BBAR",
+   "variacion": "▲ 2,4%",
+   "dir": "up",
+   "cuando": "cierre 18/12"
+  },
+  {
+   "ticker": "AMD",
+   "variacion": "▲ 1,1%",
+   "dir": "up",
+   "cuando": "cierre 18/12"
+  },
+  {
+   "ticker": "ALUA",
+   "variacion": "▼ 2,7%",
+   "dir": "down",
+   "cuando": "cierre 18/12"
+  },
+  {
+   "ticker": "VALO",
+   "variacion": "▼ 1,6%",
+   "dir": "down",
+   "cuando": "cierre 18/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Jueves 24: Wall Street cierra temprano",
+   "detalle": "Las bolsas de Nueva York operan media jornada en Nochebuena."
+  },
+  {
+   "titulo": "Viernes 25: Navidad",
+   "detalle": "No operan las bolsas de EE.UU., Argentina ni Brasil."
+  },
+  {
+   "titulo": "Sin balances de la lista en los próximos 7 días",
+   "detalle": "Semana corta de fiestas, sin presentaciones previstas."
+  }
+ ],
+ "hoja": "hoja-2026-12-19.png",
+ "hojaFecha": "2026-12-19"
+}
