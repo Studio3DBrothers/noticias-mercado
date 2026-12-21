@@ -15,3 +15,9 @@
 15:31 punto 0: propuestos de los últimos 4 días (MU-1T-FY27) ya figuran en indice.json; nada pendiente.
 15:31 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 17/12: sin balances nuevos ni presentaciones de hoy. Solo el 8-K 2.02 y el 10-Q de MU (ya publicado como MU-1T-FY27) y los 6-K de PBR y BBD ya revisados el viernes (ninguno es un balance trimestral).
 15:31 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+
+19:31 corrida programada POST (FECHA 2026-12-21)
+19:31 repo: ya clonado (add_repo no disponible); git fetch + reset a origin/main (cf2848f): OK
+19:31 punto 0: propuestos de los últimos 4 días (MU-1T-FY27) ya figuran en indice.json; nada pendiente.
+19:32 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 18/12: sin 8-K Item 2.02 ni 6-K de resultados después del cierre de hoy. Solo formularios 3/4/144, 13D/A (BRK-B), S-3ASR (IBM, MU), 424B2/FWP (BAC) y los 6-K de PBR y BBD del viernes ya revisados.
+19:32 no hay informes para armar en este turno. Fin de la corrida POST.
