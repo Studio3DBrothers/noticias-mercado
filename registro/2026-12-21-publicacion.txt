@@ -1,0 +1,5 @@
+05:42:04 Inicio corrida 5:41. Repo ya clonado, hoja-2026-12-21.png no está en origin/main: hago todo.
+05:54:16 2) investigación hecha: Infobae (semana financiera, Caputo/enero), La Nación (riesgo país, dólar, bitcoin), Reuters vía Yahoo Finance (Asia lunes), Reuters vía Investing.com (Senado, chips), Benzinga + Yahoo + The Glass Desk (semana Wall Street), InfoMoney + Exame (Ibovespa), Bloomberg Línea + Rio Times + INDEC (agenda), Rava (histórico Merval). Fallaron: elboletin.com, cnbc.com (client_error), investinglive y mlq.ai (SERVER_ERROR), nasdaq.com (RATE_LIMIT_EXCEEDED x2), nota Ámbito del viernes (PROVENANCE_REQUIRED)
+05:56:00 3) noticias.json validado OK (10 noticias, sin balances, sin duplicados)
+05:56:00 4) hoja renderizada (lunes, LA SEMANA QUE EMPIEZA; Merval +2,44% -> 2 ventanas unidas); revisión: corregidas tarjeta de Brasil cortada y variación del riesgo país desbordada; re-render OK
+05:56:00 5) copiadas hoja-2026-12-21.png, hoja.png, noticias.json y propuestas/2026-12-21/; borrada hoja-2026-12-12.png; commit y push
