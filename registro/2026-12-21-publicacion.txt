@@ -3,3 +3,4 @@
 05:56:00 3) noticias.json validado OK (10 noticias, sin balances, sin duplicados)
 05:56:00 4) hoja renderizada (lunes, LA SEMANA QUE EMPIEZA; Merval +2,44% -> 2 ventanas unidas); revisión: corregidas tarjeta de Brasil cortada y variación del riesgo país desbordada; re-render OK
 05:56:00 5) copiadas hoja-2026-12-21.png, hoja.png, noticias.json y propuestas/2026-12-21/; borrada hoja-2026-12-12.png; commit y push
+05:56:03 verificado: hoja-2026-12-21.png y noticias.json en origin/main (5f5c3ee)
