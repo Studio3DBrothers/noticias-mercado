@@ -5,3 +5,4 @@
 05:52 4) hoja renderizada (Merval +2,4% -> 2 ventanas unidas: Merval/ADR + riesgo país/swap); revisión: corregidos logos de ticker desbordados, etiqueta de Brasil partida y fuente de agenda con línea; re-render OK (1080 px, x2)
 05:52 5) copiadas hoja-2026-12-22.png, hoja.png, noticias.json y propuestas/2026-12-22/; borradas hojas de más de 7 días: hoja-2026-12-14.png; commit y push
 05:52 verificado: hoja-2026-12-22.png y noticias.json en origin/main (a0ccecf)
+08:41 corrida de control 8:41: hoja-2026-12-22.png ya está en origin/main → ya publicada, sin cambios.
