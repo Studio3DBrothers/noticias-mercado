@@ -1,0 +1,6 @@
+05:41 Inicio corrida 5:41 — hoja-2026-12-22.png no está en origin/main, se arma completa
+05:41 1) Repo ya clonado, actualizado a origin/main (e6290b0)
+05:50 2) investigación: AP vía Yahoo (índices EE.UU.), Yahoo Finance (Anthropic), AP vía clickondetroit (cierre, chips, Asia), Benzinga (tasas, mediodía), Yahoo/AP (ley de chips 331-0), Infobae (Merval, riesgo país, dólar, swap China), iProfesional y El Cronista (intradía), Rosario Finanzas (cruce riesgo país/Merval), Ámbito (dólar cierre), InfoMoney + SpaceMoney (Ibovespa, CSN), CoinCentral (agenda). Fallaron: ceoeconomy.com y cnbc.com y moneytimes (client_error), infomoney/lanacion URL armadas (PROVENANCE_REQUIRED), WebSearch con allowed_domains (PROXY_REJECTED HTTP 400) varias veces
+05:52 3) noticias.json validado OK (8 noticias, sin balances, sin duplicados, urls permitidas)
+05:52 4) hoja renderizada (Merval +2,4% -> 2 ventanas unidas: Merval/ADR + riesgo país/swap); revisión: corregidos logos de ticker desbordados, etiqueta de Brasil partida y fuente de agenda con línea; re-render OK (1080 px, x2)
+05:52 5) copiadas hoja-2026-12-22.png, hoja.png, noticias.json y propuestas/2026-12-22/; borradas hojas de más de 7 días: hoja-2026-12-14.png; commit y push
