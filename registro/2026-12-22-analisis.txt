@@ -16,3 +16,9 @@
 15:32 punto 0: no hay carpetas en analisis/propuestos/ de los últimos 4 días (la última es 2026-12-17, ya en indice.json); nada pendiente.
 15:32 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 21/12: sin 8-K, 6-K, 10-Q, 10-K ni 20-F presentados. Sin balances trimestrales nuevos.
 15:32 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+
+19:31 corrida programada POST (FECHA 2026-12-22)
+19:31 repo: ya clonado (add_repo no disponible); git fetch + reset a origin/main (65c583d): OK
+19:31 punto 0: no hay carpetas en analisis/propuestos/ de los últimos 4 días (la última es 2026-12-17, ya en indice.json); nada pendiente.
+19:32 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 21/12: solo PBR 6-K del 22/12 (0001292814-26-005600, extensión del período de medición de la estrategia comercial de diésel y nafta): no es balance trimestral. Sin balances trimestrales nuevos.
+19:32 no hay informes para armar en este turno. Fin de la corrida POST.
