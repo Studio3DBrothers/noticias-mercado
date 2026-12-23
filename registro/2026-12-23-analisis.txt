@@ -4,3 +4,9 @@
 07:31 punto 0: no hay carpetas en analisis/propuestos/ de los últimos 4 días (la última es 2026-12-17, ya en indice.json); nada pendiente.
 07:32 SEC submissions (49 de 49 empresas, User-Agent autorizado; MSFT respondió 429 en el primer intento y se reintentó con éxito) desde el 22/12: solo PBR 6-K del 22/12 (0001292814-26-005600, ya revisado el 22/12: no es balance trimestral). Sin balances trimestrales nuevos.
 07:32 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+
+13:31 corrida programada PRE (FECHA 2026-12-23)
+13:31 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (dc5ef46): OK
+13:31 punto 0: no hay carpetas en analisis/propuestos/ de los últimos 4 días (la última es 2026-12-17, ya en indice.json); nada pendiente.
+13:33 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 22/12: solo PBR 6-K (0001292814-26-005600 del 22/12, ya revisado; 0001292814-26-005606 compra de Tartaruga Verde y Espadarte Módulo III; 0001292814-26-005609 elección de director de Transición Energética; 0001292814-26-005610 contrato del FPSO P-88 para Albacora): ninguno es balance trimestral. Sin balances trimestrales nuevos.
+13:33 no hay informes para armar en este turno. Fin de la corrida PRE.
