@@ -4,3 +4,4 @@
 05:45 4) hoja renderizada (Merval +0,6% -> 1 ventana); revisión: título de cabecera partido en dos líneas y barras angostas, corregido; re-render OK (1080 px, x2)
 05:45 5) copiadas hoja-2026-12-23.png, hoja.png, noticias.json y propuestas/2026-12-23/; borradas hojas de más de 7 días: hoja-2026-12-15.png; commit y push
 05:45 verificado: hoja-2026-12-23.png y noticias.json en origin/main (77df2f6)
+08:41 corrida 8:41 (control): hoja-2026-12-23.png ya está en origin/main → ya publicada, sin cambios
