@@ -1,0 +1,322 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-23T05:45:46-03:00",
+ "titular": {
+  "titulo": "Los chips cortan la racha de Wall Street: el Nasdaq cae 1,1% con Nvidia; el Merval suma su cuarta suba y el Ibovespa cede 0,9%",
+  "bajada": "S&P Global bajó la calificación de Nvidia (−4,6%) un día después de la ley que limita la venta de chips a China, y el petróleo saltó más de 3%. Acá, el Merval cerró en su nivel más alto desde octubre."
+ },
+ "noticias": [
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Wall Street corta cuatro subas seguidas por la baja de los chips",
+   "resumen": "El Nasdaq perdió 1,1% y el S&P 500 0,4%, mientras el Dow cerró casi sin cambios. La confianza del consumidor de diciembre cayó a 92,2 puntos.",
+   "fuente": "StockTitan",
+   "fecha": "2026-12-22",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+   "cifras": [
+    {
+     "nombre": "Nasdaq",
+     "valor": "24.745,98",
+     "variacion": "▼ 1,08%",
+     "dir": "down",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "S&P 500",
+     "valor": "7.318,07",
+     "variacion": "▼ 0,42%",
+     "dir": "down",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "Dow Jones",
+     "valor": "49.781,23",
+     "variacion": "▼ 0,04%",
+     "dir": "down",
+     "cuando": "cierre 22/12"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-chips",
+   "seccion": "cartera",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "ANT"
+   ],
+   "balance": false,
+   "titulo": "S&P Global baja la nota de Nvidia y arrastra a los fabricantes de chips",
+   "resumen": "La calificadora pasó a Nvidia de AA a AA− con perspectiva negativa por posibles violaciones a los controles de exportación. Cayeron también AMD, Broadcom y Anthropic.",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-22",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+   "cifras": [
+    {
+     "nombre": "NVDA",
+     "valor": "US$ 134,93",
+     "variacion": "▼ 4,6%",
+     "dir": "down",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "AMD",
+     "valor": "",
+     "variacion": "▼ 5,8%",
+     "dir": "down",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "ANT",
+     "valor": "",
+     "variacion": "▼ 7,2%",
+     "dir": "down",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "AVGO",
+     "valor": "",
+     "variacion": "▼ 2,7%",
+     "dir": "down",
+     "cuando": "cierre 22/12"
+    }
+   ],
+   "motivo": "Recorte de calificación de S&P Global por riesgos de control de exportaciones y la ley de chips aprobada por el Congreso de EE.UU."
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "CEPU",
+    "YPFD",
+    "VIST"
+   ],
+   "balance": false,
+   "titulo": "El Merval sube por cuarta rueda y el riesgo país vuelve a 793 puntos",
+   "resumen": "El índice ganó 0,6% y acumula 9,2% en cuatro ruedas. En Nueva York lideraron Central Puerto, YPF y Vista; los bonos en dólares operaron dispares.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22",
+   "url": "https://www.infobae.com/economia/2026/12/22/el-riesgo-pais-volvio-a-acercarse-a-los-800-puntos-y-las-acciones-argentinas-extendieron-su-racha-alcista/",
+   "cifras": [
+    {
+     "nombre": "S&P Merval",
+     "valor": "96.080",
+     "variacion": "▲ 0,6%",
+     "dir": "up",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "Riesgo país",
+     "valor": "793 pb",
+     "variacion": "▲ 8 pb",
+     "dir": "up",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "CEPU (ADR)",
+     "valor": "",
+     "variacion": "▲ 4,0%",
+     "dir": "up",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "YPFD (ADR)",
+     "valor": "US$ 38,70",
+     "variacion": "▲ 3,9%",
+     "dir": "up",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "VIST",
+     "valor": "",
+     "variacion": "▲ 3,3%",
+     "dir": "up",
+     "cuando": "cierre 22/12"
+    }
+   ]
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el oficial y el mayorista quedan sin cambios y el BCRA compra US$ 17 M",
+   "resumen": "El blue se sostuvo arriba de $1.700 y los financieros bajaron levemente. Las reservas cayeron por primera vez en 12 ruedas.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-22",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-martes-22-diciembre-n6358742",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.628",
+     "variacion": "=",
+     "dir": "flat",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "BNA (venta)",
+     "valor": "$ 1.655",
+     "variacion": "=",
+     "dir": "flat",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "Blue (venta)",
+     "valor": "$ 1.705",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.664,97",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "CCL",
+     "valor": "$ 1.760,96",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "Brecha CCL",
+     "valor": "8,2%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "Reservas",
+     "valor": "US$ 52.105 M",
+     "variacion": "▼ US$ 23 M",
+     "dir": "down",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "Compras BCRA",
+     "valor": "US$ 17 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 22/12"
+    }
+   ]
+  },
+  {
+   "id": "ibovespa",
+   "seccion": "brasil",
+   "tickers": [],
+   "balance": false,
+   "titulo": "El Ibovespa corta cuatro subas, con Vale y los bancos en baja",
+   "resumen": "El mineral de hierro tocó su menor nivel desde 2022 y pesó sobre Vale; Petrobras subió con el petróleo. El real cerró estable.",
+   "fuente": "InfoMoney",
+   "fecha": "2026-12-22",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
+   "cifras": [
+    {
+     "nombre": "Ibovespa",
+     "valor": "165.944,87",
+     "variacion": "▼ 0,86%",
+     "dir": "down",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "Dólar / real",
+     "valor": "R$ 5,655",
+     "variacion": "▼ 0,02%",
+     "dir": "flat",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "Banco do Brasil",
+     "valor": "",
+     "variacion": "▼ 2,88%",
+     "dir": "down",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "Vale",
+     "valor": "",
+     "variacion": "▼ 1,45%",
+     "dir": "down",
+     "cuando": "cierre 22/12"
+    },
+    {
+     "nombre": "Petrobras PN",
+     "valor": "",
+     "variacion": "▲ 0,72%",
+     "dir": "up",
+     "cuando": "cierre 22/12"
+    }
+   ]
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [],
+ "movimientos": [
+  {
+   "ticker": "ANT",
+   "variacion": "▼ 7,2%",
+   "dir": "down",
+   "cuando": "cierre 22/12"
+  },
+  {
+   "ticker": "AMD",
+   "variacion": "▼ 5,8%",
+   "dir": "down",
+   "cuando": "cierre 22/12"
+  },
+  {
+   "ticker": "NVDA",
+   "variacion": "▼ 4,6%",
+   "dir": "down",
+   "cuando": "cierre 22/12"
+  },
+  {
+   "ticker": "CEPU",
+   "variacion": "▲ 4,0%",
+   "dir": "up",
+   "cuando": "cierre 22/12"
+  },
+  {
+   "ticker": "YPFD",
+   "variacion": "▲ 3,9%",
+   "dir": "up",
+   "cuando": "cierre 22/12"
+  },
+  {
+   "ticker": "VIST",
+   "variacion": "▲ 3,3%",
+   "dir": "up",
+   "cuando": "cierre 22/12"
+  },
+  {
+   "ticker": "AVGO",
+   "variacion": "▼ 2,7%",
+   "dir": "down",
+   "cuando": "cierre 22/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Petróleo: el Brent sube 3,6%, a US$ 93,90",
+   "detalle": "El WTI ganó 3,4%, a US$ 84,34, por ataques a buques petroleros en el Golfo (cierre 22/12)."
+  },
+  {
+   "titulo": "Agenda: inflación PCE y PIB de EE.UU. hoy a las 10:30",
+   "detalle": "Jueves 24: Wall Street cierra a las 15 (hora argentina). Viernes 25: Navidad, sin mercados."
+  },
+  {
+   "titulo": "Bitcoin: US$ 45.219 en Binance",
+   "detalle": "Cotización al cierre de la plaza local del 22/12, según Ámbito."
+  }
+ ],
+ "hoja": "hoja-2026-12-23.png",
+ "hojaFecha": "2026-12-23"
+}
