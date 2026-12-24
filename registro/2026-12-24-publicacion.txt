@@ -3,3 +3,4 @@
 05:44 3) noticias.json validado OK (6 noticias, 3 destacados, sin balances ni balances próximos, sin duplicados, urls permitidas)
 05:45 4) hoja renderizada (Merval -0,9% -> 1 ventana); revisión: título de Nvidia con 'M' partida, '▲ 0,9%' partido y barras angostas, corregido; re-render OK (1080 px, x2)
 05:45 5) copiadas hoja-2026-12-24.png, hoja.png, noticias.json y propuestas/2026-12-24/; borrada hoja-2026-12-16.png (más de 7 días); commit y push
+05:45 verificado: hoja-2026-12-24.png y noticias.json en origin/main (5d0e92f)
