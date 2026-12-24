@@ -22,3 +22,9 @@
 19:31 punto 0: no hay carpetas en analisis/propuestos/ de los últimos 4 días (la última es 2026-12-17, ya en indice.json); nada pendiente.
 19:32 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 22/12: CRWD 8-K 0001104659-26-140602 (Items 5.02 y 9.01, cambio de directivos, no 2.02); PBR 6-K 0001292814-26-005612 (alianza con EDF power solutions para una planta eólica en Bahía); más los 4 6-K de PBR ya revisados. Ninguno es balance trimestral. Sin balances trimestrales nuevos.
 19:32 no hay informes para armar en este turno. Fin de la corrida POST.
+
+21:31 corrida programada CONTROL (FECHA 2026-12-23)
+21:31 repo: ya clonado (add_repo no disponible); git fetch + checkout de origin/main (e015864): OK
+21:31 punto 0: no hay carpetas en analisis/propuestos/ de los últimos 4 días (la última es 2026-12-17, ya en indice.json); nada pendiente.
+21:33 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 22/12: CRWD 8-K 0001104659-26-140602 (Items 5.02 y 9.01, ya revisado) y los 5 6-K de PBR ya revisados (005600, 005606, 005609, 005610, 005612). Ninguno es balance trimestral. Sin balances trimestrales nuevos.
+21:33 no hay informes para armar en este turno. Fin de la corrida CONTROL.
