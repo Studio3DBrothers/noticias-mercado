@@ -1,0 +1,5 @@
+05:41 inicio corrida 5:41: hoja-2026-12-24.png no está en origin/main, se hace completa
+05:44 2) investigación: Infobae (Merval, riesgo país, ADR, reservas, dólar), Ámbito (dólar cierre; nota Merval de media rueda), Yahoo/Investing y Motley Fool (Wall Street, tregua EE.UU.-China, Nvidia), TheStreet y StockTitan (PCE, PIB, VIX, petróleo), InfoMoney + Suno + SpaceMoney (Ibovespa). Fallaron: cnbc.com y moneytimes.com.br (client_error), WebSearch con allowed_domains (PROXY_REJECTED HTTP 400)
+05:44 3) noticias.json validado OK (6 noticias, 3 destacados, sin balances ni balances próximos, sin duplicados, urls permitidas)
+05:45 4) hoja renderizada (Merval -0,9% -> 1 ventana); revisión: título de Nvidia con 'M' partida, '▲ 0,9%' partido y barras angostas, corregido; re-render OK (1080 px, x2)
+05:45 5) copiadas hoja-2026-12-24.png, hoja.png, noticias.json y propuestas/2026-12-24/; borrada hoja-2026-12-16.png (más de 7 días); commit y push
