@@ -4,3 +4,8 @@
 07:31 punto 0: no hay carpetas en analisis/propuestos/ de los últimos 4 días (la última es 2026-12-17, ya en indice.json); nada pendiente.
 07:32 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 23/12 (día hábil anterior): CRWD 8-K 0001104659-26-140602 (Items 5.02 y 9.01, ya revisado) y los 4 6-K de PBR del 23/12 ya revisados (005606, 005609, 005610, 005612). Ninguno es balance trimestral. Sin balances trimestrales nuevos.
 07:32 no hay informes para armar en este turno. Fin de la corrida CONTROL.
+13:31 corrida programada PRE (FECHA 2026-12-24)
+13:31 repo: ya clonado (add_repo no disponible); git fetch + reset a origin/main (f6baabd): OK
+13:31 punto 0: no hay carpetas en analisis/propuestos/ de los últimos 4 días (la última es 2026-12-17, ya en indice.json); nada pendiente.
+13:33 SEC submissions (49 de 49 empresas, User-Agent autorizado) desde el 23/12: solo CRWD 8-K 0001104659-26-140602 (Items 5.02 y 9.01) y los 4 6-K de PBR del 23/12, ya revisados a las 07:32. Ninguno es balance trimestral. Nada presentado hoy antes de la apertura.
+13:33 no hay informes para armar en este turno. Fin de la corrida PRE.
