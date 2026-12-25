@@ -2,3 +2,7 @@
 [07:32 CONTROL] Punto 0: no hay carpetas en analisis/propuestos/ de los últimos 4 días sin publicar. Nada pendiente.
 [07:32 CONTROL] Punto 2: revisadas las 49 empresas de lista.json en data.sec.gov (submissions). Desde el día hábil anterior (24/12) no hay 8-K Item 2.02 ni 6-K con resultados trimestrales (25/12 feriado en EE.UU.). Sin balances nuevos.
 [07:32 CONTROL] Fin sin informes.
+[13:33 PRE] Repo actualizado (origin/main 8cde1e1).
+[13:33 PRE] Punto 0: no hay carpetas en analisis/propuestos/ de los últimos 4 días (22-25/12) sin publicar. Nada pendiente.
+[13:35 PRE] Punto 2: revisadas las 49 empresas de lista.json en data.sec.gov (submissions; un primer intento dio HTTP 429, se reintentó más despacio y anduvo). Sin 8-K ni 6-K desde el 24/12 (25/12 feriado en EE.UU.). Sin balances nuevos.
+[13:35 PRE] Fin sin informes.
