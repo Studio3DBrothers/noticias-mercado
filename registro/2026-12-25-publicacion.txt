@@ -1,0 +1,5 @@
+05:41 inicio corrida 5:41: hoja-2026-12-25.png no está en origin/main, se hace completa
+05:44 2) investigación: Reuters vía Investing.com y MetaTradingClub (Wall Street media rueda 24/12), Infobae + Infobae/EFE + La Nación + iProfesional (Merval, ADR, riesgo país, reservas), Ámbito (dólar cierre y nota BCRA), B3 (feriados). B3 sin rueda el 24/12. WebSearch con allowed_domains: PROXY_REJECTED HTTP 400. Nivel del Merval difiere entre fuentes (95.678 Infobae / 95.538 EFE): se publica solo la variación
+05:44 3) noticias.json validado OK (4 noticias, 3 destacados, sin balances, sin duplicados, urls permitidas)
+05:45 4) hoja renderizada (Merval +0,4% -> 1 ventana); revisión: barras sin %, nombres cortados y datos de una fuente fuera de la lista (MSFT, GOOGL, AMD, precio NVDA) quitados; re-render OK (1080 px, x2)
+05:45 5) copiadas hoja-2026-12-25.png, hoja.png, noticias.json y propuestas/2026-12-25/; borrada hoja-2026-12-17.png (más de 7 días); commit y push
