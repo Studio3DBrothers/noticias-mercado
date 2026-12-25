@@ -1,0 +1,4 @@
+[07:32 CONTROL] Repo actualizado (origin/main 00e7035).
+[07:32 CONTROL] Punto 0: no hay carpetas en analisis/propuestos/ de los últimos 4 días sin publicar. Nada pendiente.
+[07:32 CONTROL] Punto 2: revisadas las 49 empresas de lista.json en data.sec.gov (submissions). Desde el día hábil anterior (24/12) no hay 8-K Item 2.02 ni 6-K con resultados trimestrales (25/12 feriado en EE.UU.). Sin balances nuevos.
+[07:32 CONTROL] Fin sin informes.
