@@ -1,74 +1,97 @@
 {
  "formato": "noticias-mercado/1",
- "generado": "2026-12-25T05:58:00-03:00",
+ "generado": "2026-12-26T06:10:00-03:00",
  "titular": {
-  "titulo": "Wall Street sube en la rueda corta de Nochebuena con la tregua con China; el Merval gana 0,4% y la B3 no operó",
-  "bajada": "El Dow sumó 0,9% y superó los 50.500 puntos en una sesión de media jornada, con Strategy en alza de 7,3%. Acá, la bolsa subió en una rueda reducida hasta las 15 y las reservas rozaron los US$ 53.000 millones."
+  "titulo": "Wall Street cierra una semana corta con subas de hasta 1,9% y el Merval gana 2,4%; el Ibovespa suma 1,2% con el nuevo equipo económico",
+  "bajada": "El Dow ganó 1,9% y el S&P 500 1,8% en cuatro ruedas, pese a una inflación PCE más alta y al bono a 10 años sobre 5%. En Buenos Aires el riesgo país bajó a 791 puntos y las reservas tocaron máximos desde 2019."
  },
  "noticias": [
   {
    "id": "wall-street",
    "seccion": "eeuu",
-   "tickers": [
-    "MSTR",
-    "ANT",
-    "NVDA"
-   ],
+   "tickers": [],
    "balance": false,
-   "titulo": "Wall Street cierra en alza la media rueda de Nochebuena, impulsada por la tregua con China",
-   "resumen": "Los tres índices subieron en la sesión que terminó a las 13 de Nueva York, con las grandes tecnológicas en alza. El bono a 10 años quedó en 5,03% y el mercado descuenta subas de tasas de la Fed.",
-   "fuente": "Reuters (vía Investing.com)",
+   "titulo": "Wall Street cierra la semana de Navidad en alza: el Dow sube 1,9% y el S&P 500 1,8%",
+   "resumen": "En cuatro ruedas, con media sesión el jueves 24 y feriado el 25, los tres índices subieron. El S&P 500 acumula 8,6% en 2026 y quedó a menos de 5% de su récord.",
+   "fuente": "AP (vía La Nación)",
    "fecha": "2026-12-24",
-   "url": "https://investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/",
    "cifras": [
     {
      "nombre": "S&P 500",
      "valor": "7.430,93",
-     "variacion": "▲ 0,71%",
+     "variacion": "▲ 1,8%",
      "dir": "up",
-     "cuando": "cierre 24/12"
-    },
-    {
-     "nombre": "Nasdaq",
-     "valor": "25.187,15",
-     "variacion": "▲ 0,63%",
-     "dir": "up",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
     },
     {
      "nombre": "Dow Jones",
      "valor": "50.539,15",
-     "variacion": "▲ 0,86%",
+     "variacion": "▲ 1,9%",
      "dir": "up",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "25.187,15",
+     "variacion": "▲ 1,2%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.701,40",
+     "variacion": "▲ 0,5%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    }
+   ]
+  },
+  {
+   "id": "fed-tasas",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "La inflación PCE subyacente sube a 3,4% y el bono a 10 años cierra la semana sobre 5%",
+   "resumen": "El índice que sigue la Fed marcó su nivel más alto desde 2023. La tasa de la Fed está en 4%-4,25% tras la suba del 9/12; las minutas de esa reunión salen el miércoles 30.",
+   "fuente": "Stock Titan · Yahoo Finance",
+   "fecha": "2026-12-23",
+   "url": "https://www.stocktitan.net/articles/november-2026-pce-inflation-report",
+   "cifras": [
+    {
+     "nombre": "PCE subyacente (interanual)",
+     "valor": "3,4%",
+     "variacion": "▲ 0,1 pp",
+     "dir": "up",
+     "cuando": "dato nov., publ. 23/12"
+    },
+    {
+     "nombre": "PCE general (interanual)",
+     "valor": "3,8%",
+     "variacion": "▼ 0,1 pp",
+     "dir": "down",
+     "cuando": "dato nov., publ. 23/12"
     },
     {
      "nombre": "Bono 10 años",
-     "valor": "5,03%",
-     "variacion": "sin cambios",
+     "valor": "5,02%",
+     "variacion": "▲ 6 pb",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Bono 2 años",
+     "valor": "4,86%",
+     "variacion": "▲ 4 pb",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Tasa de la Fed",
+     "valor": "4%-4,25%",
+     "variacion": "",
      "dir": "flat",
-     "cuando": "cierre 24/12"
-    },
-    {
-     "nombre": "MSTR",
-     "valor": "",
-     "variacion": "▲ 7,3%",
-     "dir": "up",
-     "cuando": "cierre 24/12"
-    },
-    {
-     "nombre": "ANT",
-     "valor": "",
-     "variacion": "▲ 2,7%",
-     "dir": "up",
-     "cuando": "cierre 24/12"
-    },
-    {
-     "nombre": "NVDA",
-     "valor": "",
-     "variacion": "▲ 0,7%",
-     "dir": "up",
-     "cuando": "cierre 24/12"
+     "cuando": "desde 9/12"
     }
    ]
   },
@@ -76,82 +99,89 @@
    "id": "merval-adr",
    "seccion": "argentina",
    "tickers": [
-    "GLOB",
-    "VIST",
     "MELI",
-    "BYMA",
-    "TGNO4",
-    "SUPV"
+    "YPFD",
+    "PAMP",
+    "VIST",
+    "GGAL",
+    "EDN"
    ],
    "balance": false,
-   "titulo": "El Merval sube 0,4% en una rueda reducida por Nochebuena y los bonos ganan 0,2%",
-   "resumen": "BYMA operó hasta las 15. Los ADR cerraron dispares, con subas de Globant, Vista y Mercado Libre; el riesgo país quedó cerca de 790 puntos.",
+   "titulo": "El Merval sube 2,4% en la semana y acumula 11,2% en diciembre; YPF gana 4,6% en Nueva York",
+   "resumen": "El índice superó los 96.000 puntos el martes, su nivel más alto desde octubre. Los bonos en dólares subieron 1% en promedio y el riesgo país bajó 14 puntos.",
    "fuente": "Infobae",
-   "fecha": "2026-12-24",
-   "url": "https://www.infobae.com/economia/2026/12/24/la-bolsa-portena-subio-en-una-rueda-reducida-y-las-reservas-rozaron-los-usd-53000-millones-por-primera-vez-desde-2019/",
+   "fecha": "2026-12-26",
+   "url": "https://www.infobae.com/economia/2026/12/26/semana-financiera-los-activos-argentinos-consolidaron-una-recuperacion-de-fin-de-ano/",
    "cifras": [
     {
      "nombre": "Merval",
      "valor": "",
-     "variacion": "▲ 0,4%",
+     "variacion": "▲ 2,4%",
      "dir": "up",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Merval en diciembre",
+     "valor": "",
+     "variacion": "▲ 11,2%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
     },
     {
      "nombre": "Riesgo país",
      "valor": "791 pb",
-     "variacion": "",
-     "dir": "flat",
-     "cuando": "cierre 24/12"
+     "variacion": "▼ 14 pb",
+     "dir": "down",
+     "cuando": "semana al 24/12"
     },
     {
      "nombre": "Bonos en dólares",
      "valor": "",
-     "variacion": "▲ 0,2%",
-     "dir": "up",
-     "cuando": "cierre 24/12"
-    },
-    {
-     "nombre": "GLOB (ADR)",
-     "valor": "",
-     "variacion": "▲ 1,5%",
-     "dir": "up",
-     "cuando": "cierre 24/12"
-    },
-    {
-     "nombre": "VIST (ADR)",
-     "valor": "",
      "variacion": "▲ 1,0%",
      "dir": "up",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
     },
     {
      "nombre": "MELI",
      "valor": "",
-     "variacion": "▲ 0,9%",
+     "variacion": "▲ 5,0%",
      "dir": "up",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
     },
     {
-     "nombre": "BYMA",
-     "valor": "",
-     "variacion": "▲ 2,2%",
+     "nombre": "YPFD (ADR YPF)",
+     "valor": "US$ 37,77",
+     "variacion": "▲ 4,6%",
      "dir": "up",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
     },
     {
-     "nombre": "TGNO4",
+     "nombre": "PAMP (ADR)",
      "valor": "",
-     "variacion": "▲ 1,9%",
+     "variacion": "▲ 3,7%",
      "dir": "up",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
     },
     {
-     "nombre": "SUPV",
+     "nombre": "VIST",
      "valor": "",
-     "variacion": "▼ 1,1%",
+     "variacion": "▲ 3,0%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "GGAL (ADR)",
+     "valor": "",
+     "variacion": "▼ 0,1%",
      "dir": "down",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "EDN (ADR)",
+     "valor": "",
+     "variacion": "▼ 2,7%",
+     "dir": "down",
+     "cuando": "semana al 24/12"
     }
    ]
   },
@@ -160,50 +190,43 @@
    "seccion": "argentina",
    "tickers": [],
    "balance": false,
-   "titulo": "Dólar: el mayorista toca $1.630 y las reservas quedan cerca de US$ 53.000 millones",
-   "resumen": "El BCRA no compró divisas y cortó una racha de siete ruedas con compras. Las reservas subieron US$ 306 millones y quedaron en el nivel más alto desde 2019.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-24",
-   "url": "https://www.ambito.com/finanzas/dolar-pese-nulas-compras-del-bcra-el-oficial-alcanzo-los-1630-y-las-reservas-rozaron-los-us53000-millones-n6359585",
+   "titulo": "Dólar: el mayorista sube $6 en la semana a $1.630 y las reservas llegan a US$ 52.978 M",
+   "resumen": "El mayorista cerró en un máximo nominal, 24% debajo del techo de la banda. Las reservas sumaron US$ 1.156 M en la semana y el BCRA lleva compras por US$ 651 M en diciembre.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-25",
+   "url": "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/",
    "cifras": [
     {
      "nombre": "Mayorista",
      "valor": "$ 1.630",
-     "variacion": "▲ $1",
+     "variacion": "▲ 0,4%",
      "dir": "up",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
     },
     {
      "nombre": "Oficial BNA (venta)",
      "valor": "$ 1.655",
      "variacion": "= 0%",
      "dir": "flat",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
     },
     {
      "nombre": "Blue (venta)",
      "valor": "$ 1.705",
-     "variacion": "= 0%",
-     "dir": "flat",
-     "cuando": "cierre 24/12"
+     "variacion": "▲ 0,9%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
     },
     {
      "nombre": "MEP",
      "valor": "$ 1.664,79",
-     "variacion": "▲ 0,1%",
+     "variacion": "▲ 0,3%",
      "dir": "up",
      "cuando": "cierre 24/12"
     },
     {
-     "nombre": "CCL",
-     "valor": "$ 1.750,97",
-     "variacion": "▼ 0,1%",
-     "dir": "down",
-     "cuando": "cierre 24/12"
-    },
-    {
-     "nombre": "Brecha CCL",
-     "valor": "7,4%",
+     "nombre": "Techo de la banda",
+     "valor": "$ 2.022,91",
      "variacion": "",
      "dir": "flat",
      "cuando": "cierre 24/12"
@@ -211,36 +234,43 @@
     {
      "nombre": "Reservas BCRA",
      "valor": "US$ 52.978 M",
-     "variacion": "▲ US$ 306 M",
+     "variacion": "▲ US$ 1.156 M",
      "dir": "up",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
     },
     {
-     "nombre": "Compras BCRA",
-     "valor": "US$ 0",
+     "nombre": "Compras BCRA en diciembre",
+     "valor": "US$ 651 M",
      "variacion": "",
      "dir": "flat",
-     "cuando": "cierre 24/12"
+     "cuando": "semana al 24/12"
     }
    ]
   },
   {
-   "id": "b3-feriado",
+   "id": "ibovespa",
    "seccion": "brasil",
    "tickers": [],
    "balance": false,
-   "titulo": "La B3 no operó el 24/12 por Nochebuena y vuelve el lunes 28",
-   "resumen": "La bolsa paulista tampoco abre el 25/12 ni el 31/12 y 1/1. El último cierre del Ibovespa sigue siendo el del miércoles 23.",
-   "fuente": "B3",
-   "fecha": "2026-12-02",
-   "url": "https://www.b3.com.br/pt_br/noticias/confira-o-funcionamento-da-b3-nos-feriados-de-natal-e-ano-novo.htm",
+   "titulo": "El Ibovespa sube 1,2% en la semana con la confirmación del equipo económico de Trabuco",
+   "resumen": "La bolsa paulista cerró el miércoles 23 su última rueda antes de Navidad y el real se apreció. La B3 vuelve a operar el lunes 28 y no abre el 31/12 ni el 1/1.",
+   "fuente": "Money Times",
+   "fecha": "2026-12-23",
+   "url": "https://www.moneytimes.com.br/ibovespa-23-12-26-lils/",
    "cifras": [
     {
      "nombre": "Ibovespa",
      "valor": "166.987",
-     "variacion": "▲ 0,63%",
+     "variacion": "▲ 1,16%",
      "dir": "up",
-     "cuando": "cierre 23/12"
+     "cuando": "semana al 23/12"
+    },
+    {
+     "nombre": "Dólar / real",
+     "valor": "R$ 5,6476",
+     "variacion": "▼ 0,22%",
+     "dir": "down",
+     "cuando": "semana al 23/12"
     }
    ]
   }
@@ -249,80 +279,56 @@
  "proximosBalances": [],
  "movimientos": [
   {
-   "ticker": "MSTR",
-   "variacion": "▲ 7,3%",
+   "ticker": "MELI",
+   "variacion": "▲ 5,0%",
    "dir": "up",
-   "cuando": "cierre 24/12"
+   "cuando": "semana al 24/12"
   },
   {
-   "ticker": "ANT",
-   "variacion": "▲ 2,7%",
+   "ticker": "YPFD",
+   "variacion": "▲ 4,6%",
    "dir": "up",
-   "cuando": "cierre 24/12"
+   "cuando": "semana al 24/12"
   },
   {
-   "ticker": "BYMA",
-   "variacion": "▲ 2,2%",
+   "ticker": "PAMP",
+   "variacion": "▲ 3,7%",
    "dir": "up",
-   "cuando": "cierre 24/12"
-  },
-  {
-   "ticker": "TGNO4",
-   "variacion": "▲ 1,9%",
-   "dir": "up",
-   "cuando": "cierre 24/12"
-  },
-  {
-   "ticker": "GLOB",
-   "variacion": "▲ 1,5%",
-   "dir": "up",
-   "cuando": "cierre 24/12"
-  },
-  {
-   "ticker": "SUPV",
-   "variacion": "▼ 1,1%",
-   "dir": "down",
-   "cuando": "cierre 24/12"
+   "cuando": "semana al 24/12"
   },
   {
    "ticker": "VIST",
-   "variacion": "▲ 1,0%",
+   "variacion": "▲ 3,0%",
    "dir": "up",
-   "cuando": "cierre 24/12"
+   "cuando": "semana al 24/12"
   },
   {
-   "ticker": "MELI",
-   "variacion": "▲ 0,9%",
-   "dir": "up",
-   "cuando": "cierre 24/12"
+   "ticker": "GGAL",
+   "variacion": "▼ 0,1%",
+   "dir": "down",
+   "cuando": "semana al 24/12"
   },
   {
-   "ticker": "SPY",
-   "variacion": "▲ 0,7%",
-   "dir": "up",
-   "cuando": "cierre 24/12"
-  },
-  {
-   "ticker": "NVDA",
-   "variacion": "▲ 0,7%",
-   "dir": "up",
-   "cuando": "cierre 24/12"
+   "ticker": "EDN",
+   "variacion": "▼ 2,7%",
+   "dir": "down",
+   "cuando": "semana al 24/12"
   }
  ],
  "destacados": [
   {
-   "titulo": "VIX: 14,82, baja de 5,5%",
-   "detalle": "El índice de volatilidad siguió cayendo en la media rueda (cierre 24/12)."
+   "titulo": "Jueves 31: sin rueda en BYMA ni en la B3",
+   "detalle": "Wall Street opera en horario normal; los bonos de EE.UU. cierran temprano."
   },
   {
-   "titulo": "Petróleo y oro: WTI a US$ 80,63 (▼ 0,8%)",
-   "detalle": "El oro subió cerca de 0,8%, a unos US$ 3.650 la onza (cierre 24/12)."
+   "titulo": "Viernes 1/1: Año Nuevo",
+   "detalle": "No operan las bolsas de EE.UU., Argentina ni Brasil."
   },
   {
-   "titulo": "Agenda: mercados cerrados hoy por Navidad",
-   "detalle": "Wall Street y BYMA reabren el lunes 28. En enero el Tesoro enfrenta pagos de deuda por US$ 4.370 millones."
+   "titulo": "Sin balances de la lista en los próximos 7 días",
+   "detalle": "Semana corta de fin de año, sin presentaciones previstas."
   }
  ],
- "hoja": "hoja-2026-12-25.png",
- "hojaFecha": "2026-12-25"
+ "hoja": "hoja-2026-12-26.png",
+ "hojaFecha": "2026-12-26"
 }

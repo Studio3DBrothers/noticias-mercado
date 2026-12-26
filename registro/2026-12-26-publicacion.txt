@@ -1,0 +1,5 @@
+05:42 inicio corrida 5:41: hoja-2026-12-26.png no está en origin/main, se hace completa (repo ya clonado, fetch OK)
+05:49 2) investigación: AP vía La Nación (Wall Street semana), Yahoo Finance + Stock Titan (PCE, bono 10a, Fed), Infobae 25/12 y 26/12 + La Nación (Merval, ADR, bonos, riesgo país, dólar, reservas), Money Times + Estadão vía O Povo + BB (Ibovespa semana), Ámbito (feriados BYMA). Nivel del Merval difiere (95.438 Infobae / 95.538 La Nación) y CCL difiere (1.763,74 LN / 1.750,97 Ámbito): se publican solo variación del Merval y se omite CCL/brecha. Bono 10a 5,02% (Yahoo) vs 5,03% (Reuters): se usa 5,02%
+05:51 3) noticias.json validado OK (5 noticias, 3 destacados, sin balances, sin duplicados, urls permitidas)
+05:51 4) hoja renderizada (semana: Merval +2,4% -> 2 ventanas unidas); revisión: nombre M. Libre cortado y colores de flechas inconsistentes, corregidos; re-render OK (1080 px, x2)
+05:51 5) copiadas hoja-2026-12-26.png, hoja.png, noticias.json y propuestas/2026-12-26/; borrada hoja-2026-12-18.png (más de 7 días); commit y push

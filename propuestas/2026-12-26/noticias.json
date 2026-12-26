@@ -1,0 +1,334 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-26T06:10:00-03:00",
+ "titular": {
+  "titulo": "Wall Street cierra una semana corta con subas de hasta 1,9% y el Merval gana 2,4%; el Ibovespa suma 1,2% con el nuevo equipo económico",
+  "bajada": "El Dow ganó 1,9% y el S&P 500 1,8% en cuatro ruedas, pese a una inflación PCE más alta y al bono a 10 años sobre 5%. En Buenos Aires el riesgo país bajó a 791 puntos y las reservas tocaron máximos desde 2019."
+ },
+ "noticias": [
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Wall Street cierra la semana de Navidad en alza: el Dow sube 1,9% y el S&P 500 1,8%",
+   "resumen": "En cuatro ruedas, con media sesión el jueves 24 y feriado el 25, los tres índices subieron. El S&P 500 acumula 8,6% en 2026 y quedó a menos de 5% de su récord.",
+   "fuente": "AP (vía La Nación)",
+   "fecha": "2026-12-24",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/",
+   "cifras": [
+    {
+     "nombre": "S&P 500",
+     "valor": "7.430,93",
+     "variacion": "▲ 1,8%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Dow Jones",
+     "valor": "50.539,15",
+     "variacion": "▲ 1,9%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "25.187,15",
+     "variacion": "▲ 1,2%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.701,40",
+     "variacion": "▲ 0,5%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    }
+   ]
+  },
+  {
+   "id": "fed-tasas",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "La inflación PCE subyacente sube a 3,4% y el bono a 10 años cierra la semana sobre 5%",
+   "resumen": "El índice que sigue la Fed marcó su nivel más alto desde 2023. La tasa de la Fed está en 4%-4,25% tras la suba del 9/12; las minutas de esa reunión salen el miércoles 30.",
+   "fuente": "Stock Titan · Yahoo Finance",
+   "fecha": "2026-12-23",
+   "url": "https://www.stocktitan.net/articles/november-2026-pce-inflation-report",
+   "cifras": [
+    {
+     "nombre": "PCE subyacente (interanual)",
+     "valor": "3,4%",
+     "variacion": "▲ 0,1 pp",
+     "dir": "up",
+     "cuando": "dato nov., publ. 23/12"
+    },
+    {
+     "nombre": "PCE general (interanual)",
+     "valor": "3,8%",
+     "variacion": "▼ 0,1 pp",
+     "dir": "down",
+     "cuando": "dato nov., publ. 23/12"
+    },
+    {
+     "nombre": "Bono 10 años",
+     "valor": "5,02%",
+     "variacion": "▲ 6 pb",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Bono 2 años",
+     "valor": "4,86%",
+     "variacion": "▲ 4 pb",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Tasa de la Fed",
+     "valor": "4%-4,25%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "desde 9/12"
+    }
+   ]
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "MELI",
+    "YPFD",
+    "PAMP",
+    "VIST",
+    "GGAL",
+    "EDN"
+   ],
+   "balance": false,
+   "titulo": "El Merval sube 2,4% en la semana y acumula 11,2% en diciembre; YPF gana 4,6% en Nueva York",
+   "resumen": "El índice superó los 96.000 puntos el martes, su nivel más alto desde octubre. Los bonos en dólares subieron 1% en promedio y el riesgo país bajó 14 puntos.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-26",
+   "url": "https://www.infobae.com/economia/2026/12/26/semana-financiera-los-activos-argentinos-consolidaron-una-recuperacion-de-fin-de-ano/",
+   "cifras": [
+    {
+     "nombre": "Merval",
+     "valor": "",
+     "variacion": "▲ 2,4%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Merval en diciembre",
+     "valor": "",
+     "variacion": "▲ 11,2%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Riesgo país",
+     "valor": "791 pb",
+     "variacion": "▼ 14 pb",
+     "dir": "down",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Bonos en dólares",
+     "valor": "",
+     "variacion": "▲ 1,0%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "MELI",
+     "valor": "",
+     "variacion": "▲ 5,0%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "YPFD (ADR YPF)",
+     "valor": "US$ 37,77",
+     "variacion": "▲ 4,6%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "PAMP (ADR)",
+     "valor": "",
+     "variacion": "▲ 3,7%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "VIST",
+     "valor": "",
+     "variacion": "▲ 3,0%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "GGAL (ADR)",
+     "valor": "",
+     "variacion": "▼ 0,1%",
+     "dir": "down",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "EDN (ADR)",
+     "valor": "",
+     "variacion": "▼ 2,7%",
+     "dir": "down",
+     "cuando": "semana al 24/12"
+    }
+   ]
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el mayorista sube $6 en la semana a $1.630 y las reservas llegan a US$ 52.978 M",
+   "resumen": "El mayorista cerró en un máximo nominal, 24% debajo del techo de la banda. Las reservas sumaron US$ 1.156 M en la semana y el BCRA lleva compras por US$ 651 M en diciembre.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-25",
+   "url": "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.630",
+     "variacion": "▲ 0,4%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Oficial BNA (venta)",
+     "valor": "$ 1.655",
+     "variacion": "= 0%",
+     "dir": "flat",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Blue (venta)",
+     "valor": "$ 1.705",
+     "variacion": "▲ 0,9%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.664,79",
+     "variacion": "▲ 0,3%",
+     "dir": "up",
+     "cuando": "cierre 24/12"
+    },
+    {
+     "nombre": "Techo de la banda",
+     "valor": "$ 2.022,91",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 24/12"
+    },
+    {
+     "nombre": "Reservas BCRA",
+     "valor": "US$ 52.978 M",
+     "variacion": "▲ US$ 1.156 M",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    },
+    {
+     "nombre": "Compras BCRA en diciembre",
+     "valor": "US$ 651 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "semana al 24/12"
+    }
+   ]
+  },
+  {
+   "id": "ibovespa",
+   "seccion": "brasil",
+   "tickers": [],
+   "balance": false,
+   "titulo": "El Ibovespa sube 1,2% en la semana con la confirmación del equipo económico de Trabuco",
+   "resumen": "La bolsa paulista cerró el miércoles 23 su última rueda antes de Navidad y el real se apreció. La B3 vuelve a operar el lunes 28 y no abre el 31/12 ni el 1/1.",
+   "fuente": "Money Times",
+   "fecha": "2026-12-23",
+   "url": "https://www.moneytimes.com.br/ibovespa-23-12-26-lils/",
+   "cifras": [
+    {
+     "nombre": "Ibovespa",
+     "valor": "166.987",
+     "variacion": "▲ 1,16%",
+     "dir": "up",
+     "cuando": "semana al 23/12"
+    },
+    {
+     "nombre": "Dólar / real",
+     "valor": "R$ 5,6476",
+     "variacion": "▼ 0,22%",
+     "dir": "down",
+     "cuando": "semana al 23/12"
+    }
+   ]
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [],
+ "movimientos": [
+  {
+   "ticker": "MELI",
+   "variacion": "▲ 5,0%",
+   "dir": "up",
+   "cuando": "semana al 24/12"
+  },
+  {
+   "ticker": "YPFD",
+   "variacion": "▲ 4,6%",
+   "dir": "up",
+   "cuando": "semana al 24/12"
+  },
+  {
+   "ticker": "PAMP",
+   "variacion": "▲ 3,7%",
+   "dir": "up",
+   "cuando": "semana al 24/12"
+  },
+  {
+   "ticker": "VIST",
+   "variacion": "▲ 3,0%",
+   "dir": "up",
+   "cuando": "semana al 24/12"
+  },
+  {
+   "ticker": "GGAL",
+   "variacion": "▼ 0,1%",
+   "dir": "down",
+   "cuando": "semana al 24/12"
+  },
+  {
+   "ticker": "EDN",
+   "variacion": "▼ 2,7%",
+   "dir": "down",
+   "cuando": "semana al 24/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Jueves 31: sin rueda en BYMA ni en la B3",
+   "detalle": "Wall Street opera en horario normal; los bonos de EE.UU. cierran temprano."
+  },
+  {
+   "titulo": "Viernes 1/1: Año Nuevo",
+   "detalle": "No operan las bolsas de EE.UU., Argentina ni Brasil."
+  },
+  {
+   "titulo": "Sin balances de la lista en los próximos 7 días",
+   "detalle": "Semana corta de fin de año, sin presentaciones previstas."
+  }
+ ],
+ "hoja": "hoja-2026-12-26.png",
+ "hojaFecha": "2026-12-26"
+}
