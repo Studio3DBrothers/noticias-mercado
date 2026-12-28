@@ -4,3 +4,4 @@
 05:48:38 4) hoja renderizada (lunes con LA SEMANA QUE EMPIEZA; sin rueda nueva, Merval tranquilo -> 1 ventana); revisión: título de cabecera partido en dos líneas y fecha cortada, corregidos; re-render OK (1080 px, x2)
 05:48:38 5) copiadas hoja-2026-12-28.png, hoja.png, noticias.json y propuestas/2026-12-28/; borradas: hoja-2026-12-19.png; commit y push
 05:48:46 verificado: hoja-2026-12-28.png y noticias.json en origin/main (92149a2)
+2026-12-28 08:42 corrida 8:41 (control): hoja-2026-12-28.png ya está en origin/main — ya publicada, sin cambios.
