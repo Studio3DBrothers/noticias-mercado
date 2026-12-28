@@ -1,0 +1,346 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-28T06:20:00-03:00",
+ "titular": {
+  "titulo": "Las bolsas arrancan la última semana del año en baja: Asia cae hasta 2,1% y los futuros de Wall Street retroceden por la ley de chips y Cuba",
+  "bajada": "Trump dejará que entre en vigor la ley que limita los chips a China y anunció un ataque en La Habana. Semana corta: minutas de la Fed el miércoles, y el jueves 31 no operan BYMA ni la B3."
+ },
+ "noticias": [
+  {
+   "id": "bolsas-chips",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "La ley de chips contra China tira a Asia y a los futuros de Wall Street en el arranque de la semana",
+   "resumen": "Trump dijo que no firmará la ley que limita la venta de chips de IA a China, pero tampoco la vetará: entraría en vigor a comienzos de enero. Pekín anticipó represalias.",
+   "fuente": "AP (vía Yahoo Finance) · EFE (vía Infobae)",
+   "fecha": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+   "cifras": [
+    {
+     "nombre": "Kospi (Corea)",
+     "valor": "5.139,09",
+     "variacion": "▼ 2,1%",
+     "dir": "down",
+     "cuando": "cierre 28/12"
+    },
+    {
+     "nombre": "Hang Seng (Hong Kong)",
+     "valor": "22.396,63",
+     "variacion": "▼ 1,3%",
+     "dir": "down",
+     "cuando": "cierre 28/12"
+    },
+    {
+     "nombre": "Nikkei (Tokio)",
+     "valor": "59.947,27",
+     "variacion": "▼ 0,5%",
+     "dir": "down",
+     "cuando": "cierre 28/12"
+    },
+    {
+     "nombre": "Taiex (Taiwán)",
+     "valor": "",
+     "variacion": "▼ 0,5%",
+     "dir": "down",
+     "cuando": "cierre 28/12"
+    },
+    {
+     "nombre": "Shanghai",
+     "valor": "3.553,67",
+     "variacion": "▼ 0,1%",
+     "dir": "down",
+     "cuando": "cierre 28/12"
+    },
+    {
+     "nombre": "Futuros S&P 500",
+     "valor": "",
+     "variacion": "▼ 0,4%",
+     "dir": "down",
+     "cuando": "lunes 28, madrugada"
+    },
+    {
+     "nombre": "Futuros Dow Jones",
+     "valor": "",
+     "variacion": "▼ 0,1%",
+     "dir": "down",
+     "cuando": "lunes 28, madrugada"
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "EE.UU. atacó una instalación militar en el puerto de La Habana y suma tensión a los mercados",
+   "resumen": "Trump informó un ataque contra un astillero y una base donde, según dijo, Cuba fabricaba drones y misiles. Se conoció de madrugada, con los futuros ya en baja por los chips.",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-28",
+   "url": "https://www.bloomberglinea.com/mundo/estados-unidos/trump-afirma-que-eeuu-lanzo-un-ataque-contra-cuba-y-destruyo-instalaciones-en-la-habana/",
+   "cifras": []
+  },
+  {
+   "id": "fed-tasas",
+   "seccion": "eeuu",
+   "tickers": [],
+   "balance": false,
+   "titulo": "La Fed publica el miércoles las minutas de su última suba de tasas",
+   "resumen": "La Fed subió dos veces en 2026 y el mercado descuenta al menos dos subas más en 2027, una ya en enero. El S&P 500 va a cerrar el año con cerca de 8% de suba, 5% debajo de su récord.",
+   "fuente": "Reuters (vía Yahoo Finance)",
+   "fecha": "2026-12-24",
+   "url": "https://finance.yahoo.com/economy/policy/articles/investors-eye-fed-minutes-close-012835991.html",
+   "cifras": [
+    {
+     "nombre": "Tasa de la Fed",
+     "valor": "4%-4,25%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "desde 9/12"
+    },
+    {
+     "nombre": "Subas en 2026",
+     "valor": "2",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "año 2026"
+    },
+    {
+     "nombre": "S&P 500 en 2026",
+     "valor": "",
+     "variacion": "▲ 8%",
+     "dir": "up",
+     "cuando": "aprox., al 24/12"
+    },
+    {
+     "nombre": "Bono 10 años",
+     "valor": "5,02%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 24/12"
+    }
+   ]
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "TECO2",
+    "TGSU2",
+    "YPFD",
+    "PAMP",
+    "LOMA",
+    "CEPU"
+   ],
+   "balance": false,
+   "titulo": "Acciones y bonos argentinos cierran 2026 en baja pese al rebote de diciembre",
+   "resumen": "El Merval en dólares pierde 26,4% en el año y los bonos 17,2%, aunque en diciembre el índice sube 11,2% y el riesgo país volvió debajo de 800 puntos.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-25",
+   "url": "https://www.infobae.com/economia/2026/12/25/acciones-y-bonos-cierran-un-ano-para-el-olvido-cuales-son-las-chances-de-recuperacion-en-2027/",
+   "cifras": [
+    {
+     "nombre": "Merval en dólares (2026)",
+     "valor": "",
+     "variacion": "▼ 26,4%",
+     "dir": "down",
+     "cuando": "año al 24/12"
+    },
+    {
+     "nombre": "Bonos en dólares (2026)",
+     "valor": "",
+     "variacion": "▼ 17,2%",
+     "dir": "down",
+     "cuando": "año al 24/12"
+    },
+    {
+     "nombre": "Merval en diciembre",
+     "valor": "",
+     "variacion": "▲ 11,2%",
+     "dir": "up",
+     "cuando": "mes al 24/12"
+    },
+    {
+     "nombre": "Riesgo país",
+     "valor": "791 pb",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 24/12"
+    },
+    {
+     "nombre": "TECO2 (ADR Telecom)",
+     "valor": "",
+     "variacion": "▲ 15,7%",
+     "dir": "up",
+     "cuando": "diciembre al 24/12"
+    },
+    {
+     "nombre": "TGSU2 (ADR TGS)",
+     "valor": "",
+     "variacion": "▲ 15,6%",
+     "dir": "up",
+     "cuando": "diciembre al 24/12"
+    },
+    {
+     "nombre": "YPFD (ADR YPF)",
+     "valor": "",
+     "variacion": "▲ 14,1%",
+     "dir": "up",
+     "cuando": "diciembre al 24/12"
+    },
+    {
+     "nombre": "PAMP (ADR Pampa)",
+     "valor": "",
+     "variacion": "▲ 11,8%",
+     "dir": "up",
+     "cuando": "diciembre al 24/12"
+    },
+    {
+     "nombre": "LOMA (ADR)",
+     "valor": "",
+     "variacion": "▲ 11,0%",
+     "dir": "up",
+     "cuando": "diciembre al 24/12"
+    },
+    {
+     "nombre": "CEPU (ADR)",
+     "valor": "",
+     "variacion": "▲ 10,8%",
+     "dir": "up",
+     "cuando": "diciembre al 24/12"
+    }
+   ]
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el mayorista abre la semana en $1.630 y el 31 no habrá bancos ni bolsa",
+   "resumen": "Las cotizaciones llegan sin cambios desde Nochebuena. El BCRA dio asueto el 31/12: no abren los bancos y BYMA no opera; quedan tres ruedas en el año.",
+   "fuente": "Ámbito · Infobae",
+   "fecha": "2026-12-28",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-28-diciembre-n6360095",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.630",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 24/12"
+    },
+    {
+     "nombre": "Oficial BNA (venta)",
+     "valor": "$ 1.655",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 24/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.664,79",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 24/12"
+    },
+    {
+     "nombre": "Blue (venta)",
+     "valor": "$ 1.705",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 24/12"
+    },
+    {
+     "nombre": "Reservas BCRA",
+     "valor": "US$ 52.978 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 24/12"
+    }
+   ]
+  },
+  {
+   "id": "brasil",
+   "seccion": "brasil",
+   "tickers": [],
+   "balance": false,
+   "titulo": "La B3 tiene solo tres ruedas en el año: Focus, IGP-M y desempleo marcan la semana",
+   "resumen": "El Ibovespa llega a la última semana de 2026 tras subir 1,17% en la de Navidad. La bolsa no opera el 31/12 ni el 1/1.",
+   "fuente": "InfoMoney",
+   "fecha": "2026-12-27",
+   "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/",
+   "cifras": [
+    {
+     "nombre": "Ibovespa",
+     "valor": "166.987",
+     "variacion": "▲ 0,6%",
+     "dir": "up",
+     "cuando": "cierre 24/12"
+    },
+    {
+     "nombre": "Ibovespa en la semana",
+     "valor": "",
+     "variacion": "▲ 1,17%",
+     "dir": "up",
+     "cuando": "semana al 24/12"
+    }
+   ]
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [],
+ "movimientos": [
+  {
+   "ticker": "TECO2",
+   "variacion": "▲ 15,7%",
+   "dir": "up",
+   "cuando": "diciembre al 24/12"
+  },
+  {
+   "ticker": "TGSU2",
+   "variacion": "▲ 15,6%",
+   "dir": "up",
+   "cuando": "diciembre al 24/12"
+  },
+  {
+   "ticker": "YPFD",
+   "variacion": "▲ 14,1%",
+   "dir": "up",
+   "cuando": "diciembre al 24/12"
+  },
+  {
+   "ticker": "PAMP",
+   "variacion": "▲ 11,8%",
+   "dir": "up",
+   "cuando": "diciembre al 24/12"
+  },
+  {
+   "ticker": "LOMA",
+   "variacion": "▲ 11,0%",
+   "dir": "up",
+   "cuando": "diciembre al 24/12"
+  },
+  {
+   "ticker": "CEPU",
+   "variacion": "▲ 10,8%",
+   "dir": "up",
+   "cuando": "diciembre al 24/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Bitcoin cae 3,9%, a unos US$ 47.700",
+   "detalle": "Baja el lunes 28 de madrugada, mientras el dólar se fortalece frente a otras monedas."
+  },
+  {
+   "titulo": "Petróleo: Brent a US$ 88,49 (▲ 0,3%)",
+   "detalle": "El WTI sube a US$ 81,18; el crudo sigue por encima de los US$ 72 previos al ataque a Irán de febrero (lunes 28, temprano)."
+  },
+  {
+   "titulo": "Sin balances de la lista hasta el 4/1",
+   "detalle": "La temporada de resultados del cuarto trimestre arranca a mediados de enero."
+  }
+ ],
+ "hoja": "hoja-2026-12-28.png",
+ "hojaFecha": "2026-12-28"
+}
