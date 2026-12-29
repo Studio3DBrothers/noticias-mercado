@@ -4,3 +4,4 @@
 05:51:41 4) hoja renderizada (martes; Merval ▼1,9% -> 2 unidades; 1080 px x2); revisión: etiqueta de Brasil partida, dato de Telecom repetido en la ventana del Merval y monto cortado en bonos, corregidos; re-render OK (queda un espacio de más en la etiqueta de Brasil, menor)
 05:51:41 5) copiadas hoja-2026-12-29.png, hoja.png, noticias.json y propuestas/2026-12-29/; borradas: hoja-2026-12-21.png; commit y push
 05:51:48 verificado: hoja-2026-12-29.png y noticias.json en origin/main (55afa72)
+08:42 corrida 8:41 (control): hoja-2026-12-29.png ya está en origin/main — ya publicada, sin cambios
