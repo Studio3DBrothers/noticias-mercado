@@ -1,3 +1,6 @@
 [07:31] Turno CONTROL. Repo actualizado (origin/main 749093e).
 [07:31] Punto 0: sin carpetas en analisis/propuestos/ de los últimos 4 días (25-29/12): nada pendiente de publicar.
 [07:33] Punto 2: consultadas en data.sec.gov las 49 empresas de lista.json (8-K/6-K/10-Q/10-K/20-F desde 2026-12-26; un 429 inicial de la SEC, resuelto con reintento): ninguna presentó resultados. Sin informes nuevos.
+[13:31] Turno PRE. Repo actualizado (origin/main b3bd298).
+[13:31] Punto 0: sin carpetas en analisis/propuestos/ de los últimos 4 días (25-29/12): nada pendiente de publicar.
+[13:31] Punto 2: consultadas en data.sec.gov las 49 empresas de lista.json (8-K/6-K/10-Q/10-K/20-F desde 2026-12-28). Único hallazgo: GOOGL 8-K del 29/12 con Item 1.05 (no es Item 2.02, no son resultados). Sin informes nuevos.
