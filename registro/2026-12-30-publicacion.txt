@@ -4,3 +4,4 @@
 05:45:47 4) hoja renderizada (miércoles; Merval ▼0,3% -> 1 unidad; 1080 px x2); revisión: barras de ADR casi invisibles y montos de US$ partidos en bonos, corregidos; re-render OK
 05:45:47 5) copiadas hoja-2026-12-30.png, hoja.png, noticias.json y propuestas/2026-12-30/; borradas: hoja-2026-12-22.png; commit y push
 05:45:54 verificado: hoja-2026-12-30.png y noticias.json en origin/main (8c91c81)
+08:41 corrida 8:41 (control): hoja-2026-12-30.png ya está en origin/main → ya publicada, no se hace nada.
