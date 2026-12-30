@@ -1,0 +1,5 @@
+05:41:57 inicio corrida 5:41
+05:43:55 2) investigación: AP vía Yahoo Finance (cierres Wall St 29/12) cruzado con Motley Fool y StockTitan; Infobae (Merval ▼0,1% 93.366, riesgo país 803, BCRA, reservas, dólar) vs EFE vía Infobae (Merval ▼0,33% 93.027): discrepan, se usa ▼0,3% sin nivel; Cronista (riesgo país 803, ADR, MEP/CCL cierre), BAE (intradía, decretos BO US$ 1.937,8 M), Ámbito (blue); B3 Bora Investir (Ibovespa 168.224,93 ▲0,74%, real) cruzado con Metrópoles. Fallaron: spacemoney.com.br (client_error). Subasta a 7 años descartada (cifras contradictorias)
+05:45:47 3) noticias.json validado OK (5 noticias, 3 destacados, 8 movimientos, sin balances, sin duplicados, urls permitidas). MEP/CCL de El Cronista (cierre); BAE daba valores intradía distintos
+05:45:47 4) hoja renderizada (miércoles; Merval ▼0,3% -> 1 unidad; 1080 px x2); revisión: barras de ADR casi invisibles y montos de US$ partidos en bonos, corregidos; re-render OK
+05:45:47 5) copiadas hoja-2026-12-30.png, hoja.png, noticias.json y propuestas/2026-12-30/; borradas: hoja-2026-12-22.png; commit y push

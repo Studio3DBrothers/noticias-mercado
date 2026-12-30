@@ -1,0 +1,399 @@
+{
+ "formato": "noticias-mercado/1",
+ "generado": "2026-12-30T06:15:00-03:00",
+ "titular": {
+  "titulo": "Wall Street baja por segundo día con la tecnología y la tasa a 10 años en 5,06%; el Merval cede 0,3% y el Ibovespa sube 0,74%",
+  "bajada": "Pesaron la restricción de chips a China, el robo de código de IA a Alphabet y Cuba: el Nasdaq cayó 0,61%. El riesgo país volvió a 803 puntos y en San Pablo empujaron Petrobras y Banco do Brasil."
+ },
+ "noticias": [
+  {
+   "id": "wall-street",
+   "seccion": "eeuu",
+   "tickers": [
+    "GOOGL",
+    "NVDA"
+   ],
+   "balance": false,
+   "titulo": "Wall Street cae por segunda rueda arrastrada por las tecnológicas y la suba de tasas",
+   "resumen": "Las grandes tecnológicas y los chips llevaron al Nasdaq a la baja; pesaron los límites a la venta de chips a China, Cuba y el bono a 10 años en 5,06%. Hoy salen las minutas de la Fed.",
+   "fuente": "AP · Yahoo Finance",
+   "fecha": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
+   "cifras": [
+    {
+     "nombre": "S&P 500",
+     "valor": "7.393,40",
+     "variacion": "▼ 0,34%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Dow Jones",
+     "valor": "50.455,94",
+     "variacion": "▼ 0,05%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Nasdaq",
+     "valor": "24.936,33",
+     "variacion": "▼ 0,61%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.686,33",
+     "variacion": "▼ 0,22%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Bono 10 años",
+     "valor": "5,06%",
+     "variacion": "▲ 3 pb",
+     "dir": "up",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "S&P 500 en 2026",
+     "valor": "",
+     "variacion": "▲ 8,0%",
+     "dir": "up",
+     "cuando": "año al 29/12"
+    }
+   ]
+  },
+  {
+   "id": "merval-adr",
+   "seccion": "argentina",
+   "tickers": [
+    "TRAN",
+    "METR",
+    "YPFD",
+    "GLOB",
+    "MELI",
+    "EDN",
+    "ALUA"
+   ],
+   "balance": false,
+   "titulo": "El Merval cede 0,3% en una rueda mixta: Metrogas sube 5% y Transener cae 4,3%",
+   "resumen": "Segunda baja seguida del índice en una rueda de poco volumen. En Nueva York los ADR terminaron mixtos: subieron YPF, Vista y Globant y bajaron Mercado Libre y Edenor.",
+   "fuente": "EFE · Infobae · El Cronista",
+   "fecha": "2026-12-29",
+   "url": "https://www.infobae.com/america/agencias/2026/12/29/la-bolsa-de-buenos-aires-cierra-con-una-bajada-del-033/",
+   "cifras": [
+    {
+     "nombre": "MSCI Merval",
+     "valor": "",
+     "variacion": "▼ 0,3%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Metrogas",
+     "valor": "",
+     "variacion": "▲ 5,0%",
+     "dir": "up",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Transener",
+     "valor": "",
+     "variacion": "▼ 4,3%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Comercial del Plata",
+     "valor": "",
+     "variacion": "▼ 2,9%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Aluar",
+     "valor": "",
+     "variacion": "▼ 1,6%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "GLOB (Globant)",
+     "valor": "",
+     "variacion": "▲ 1,5%",
+     "dir": "up",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "YPF (ADR)",
+     "valor": "US$ 38,08",
+     "variacion": "▲ 0,9%",
+     "dir": "up",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "VIST (Vista)",
+     "valor": "",
+     "variacion": "▲ 0,7%",
+     "dir": "up",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "MELI (Mercado Libre)",
+     "valor": "",
+     "variacion": "▼ 1,4%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "EDN (ADR Edenor)",
+     "valor": "",
+     "variacion": "▼ 1,3%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    }
+   ]
+  },
+  {
+   "id": "bonos-riesgo",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "El riesgo país vuelve a 803 puntos, el nivel más alto desde el 17/12",
+   "resumen": "Los bonos en dólares bajaron en promedio por la tasa de EE.UU. y la tensión global. El Boletín Oficial autorizó créditos de organismos por US$ 1.937,8 M de cara al pago del 9/1.",
+   "fuente": "Infobae · El Cronista · BAE Negocios",
+   "fecha": "2026-12-29",
+   "url": "https://www.cronista.com/finanzas-mercados/el-riesgo-pais-supero-los-800-puntos-y-acumula-una-suba-de-40-en-2026/",
+   "cifras": [
+    {
+     "nombre": "Riesgo país",
+     "valor": "803 pb",
+     "variacion": "▲ 7 pb",
+     "dir": "up",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Bonares y Globales (prom.)",
+     "valor": "",
+     "variacion": "▼ 0,2%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "GD41",
+     "valor": "",
+     "variacion": "▼ 0,48%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "GD46",
+     "valor": "",
+     "variacion": "▼ 0,47%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "AL29",
+     "valor": "",
+     "variacion": "▲ 2,2%",
+     "dir": "up",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Pago de bonos",
+     "valor": "US$ 4.400 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "vence 9/1"
+    }
+   ]
+  },
+  {
+   "id": "dolar",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Dólar: el mayorista baja $ 1 y el BCRA suma tres ruedas sin comprar",
+   "resumen": "El blue y el oficial minorista no se movieron, el MEP bajó y el CCL quedó estable. Las reservas subieron US$ 16 millones.",
+   "fuente": "Infobae · El Cronista",
+   "fecha": "2026-12-29",
+   "url": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-volvio-a-superar-los-800-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/",
+   "cifras": [
+    {
+     "nombre": "Mayorista",
+     "valor": "$ 1.629",
+     "variacion": "▼ $ 1",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Oficial BNA (venta)",
+     "valor": "$ 1.655",
+     "variacion": "=",
+     "dir": "flat",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Blue (venta)",
+     "valor": "$ 1.720",
+     "variacion": "=",
+     "dir": "flat",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "MEP",
+     "valor": "$ 1.643,30",
+     "variacion": "▼ 0,6%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "CCL",
+     "valor": "$ 1.742,50",
+     "variacion": "=",
+     "dir": "flat",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Brecha blue/mayorista",
+     "valor": "5,6%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Reservas BCRA",
+     "valor": "US$ 52.775 M",
+     "variacion": "▲ US$ 16 M",
+     "dir": "up",
+     "cuando": "cierre 29/12"
+    }
+   ]
+  },
+  {
+   "id": "brasil",
+   "seccion": "brasil",
+   "tickers": [],
+   "balance": false,
+   "titulo": "El Ibovespa sube 0,74% con Petrobras y Banco do Brasil; el dólar baja a R$ 5,67",
+   "resumen": "Banco do Brasil ganó 2,5% tras la nominación de su nuevo presidente. El desempleo bajó a 5% en el trimestre a noviembre, el menor de la serie iniciada en 2012.",
+   "fuente": "B3 (Bora Investir)",
+   "fecha": "2026-12-29",
+   "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-074-com-altas-de-petrobras-e-banco-do-brasil-dolar-cai-a-r-567/",
+   "cifras": [
+    {
+     "nombre": "Ibovespa",
+     "valor": "168.224,93",
+     "variacion": "▲ 0,74%",
+     "dir": "up",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Dólar / real",
+     "valor": "R$ 5,67",
+     "variacion": "▼ 0,07%",
+     "dir": "down",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Banco do Brasil (BBAS3)",
+     "valor": "",
+     "variacion": "▲ 2,54%",
+     "dir": "up",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Petrobras (PETR4)",
+     "valor": "",
+     "variacion": "▲ 1,15%",
+     "dir": "up",
+     "cuando": "cierre 29/12"
+    },
+    {
+     "nombre": "Desempleo (trim. a nov.)",
+     "valor": "5,0%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "IBGE 29/12"
+    },
+    {
+     "nombre": "IGP-M diciembre",
+     "valor": "0,43%",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "FGV 29/12"
+    }
+   ]
+  }
+ ],
+ "balancesHoy": [],
+ "proximosBalances": [],
+ "movimientos": [
+  {
+   "ticker": "TRAN",
+   "variacion": "▼ 4,3%",
+   "dir": "down",
+   "cuando": "cierre 29/12"
+  },
+  {
+   "ticker": "GOOGL",
+   "variacion": "▼ 1,6%",
+   "dir": "down",
+   "cuando": "cierre 29/12"
+  },
+  {
+   "ticker": "GLOB",
+   "variacion": "▲ 1,5%",
+   "dir": "up",
+   "cuando": "cierre 29/12"
+  },
+  {
+   "ticker": "MELI",
+   "variacion": "▼ 1,4%",
+   "dir": "down",
+   "cuando": "cierre 29/12"
+  },
+  {
+   "ticker": "EDN",
+   "variacion": "▼ 1,3%",
+   "dir": "down",
+   "cuando": "cierre 29/12"
+  },
+  {
+   "ticker": "NVDA",
+   "variacion": "▼ 1,2%",
+   "dir": "down",
+   "cuando": "cierre 29/12"
+  },
+  {
+   "ticker": "YPFD",
+   "variacion": "▲ 0,9%",
+   "dir": "up",
+   "cuando": "cierre 29/12"
+  },
+  {
+   "ticker": "VIST",
+   "variacion": "▲ 0,7%",
+   "dir": "up",
+   "cuando": "cierre 29/12"
+  }
+ ],
+ "destacados": [
+  {
+   "titulo": "Oro: baja 1,4% a US$ 3.553,50",
+   "detalle": "Cayó en la rueda del martes mientras subían las tasas del Tesoro (Motley Fool)."
+  },
+  {
+   "titulo": "Micron cae 4,5% y arrastra a la memoria",
+   "detalle": "El sector temió más competencia china tras un cambio del Pentágono sobre CXMT (StockTitan)."
+  },
+  {
+   "titulo": "Sin balances de la lista hasta el 6/1",
+   "detalle": "La temporada de resultados del cuarto trimestre arranca a mediados de enero."
+  }
+ ],
+ "hoja": "hoja-2026-12-30.png",
+ "hojaFecha": "2026-12-30"
+}
