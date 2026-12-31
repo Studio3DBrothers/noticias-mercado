@@ -3,3 +3,4 @@
 05:52:15 3) noticias.json validado OK (6 noticias, 3 destacados, 8 movimientos, sin balances, sin duplicados, urls permitidas)
 05:52:15 4) hoja renderizada (jueves; Merval ▼0,1% -> 1 unidad; 1080 px x2); revisión: 'Grupo Valores ▲1,3%' cortado y columna derecha desbalanceada, corregidos; re-render OK
 05:52:15 5) copiadas hoja-2026-12-31.png, hoja.png, noticias.json y propuestas/2026-12-31/; borradas: hoja-2026-12-23.png; commit y push
+05:52:23 verificado: hoja-2026-12-31.png y noticias.json en origin/main (47eaa33)
