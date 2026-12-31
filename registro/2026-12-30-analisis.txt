@@ -10,3 +10,6 @@
 [19:31] Turno POST. Repo actualizado (origin/main aa3cdce).
 [19:31] Punto 0: sin carpetas en analisis/propuestos/ de los últimos 4 días (26-30/12) fuera de indice.json: nada pendiente de publicar.
 [19:34] Punto 2: consultadas en data.sec.gov las 49 empresas de lista.json (8-K/6-K/10-Q/10-K/20-F desde 2026-12-29; un 429 transitorio de la SEC resuelto con reintento). Hallazgos: GOOGL 8-K del 29/12 con Item 1.05 (no es Item 2.02); PBR dos 6-K del 30/12 (compra de parte del campo Argonauta y cobro de subvenciones al diésel), no son resultados trimestrales. Sin informes nuevos.
+[21:31] Turno CONTROL. Repo actualizado (origin/main 0346251).
+[21:31] Punto 0: sin carpetas en analisis/propuestos/ de los últimos 4 días (26-30/12) fuera de indice.json: nada pendiente de publicar.
+[21:33] Punto 2: consultadas en data.sec.gov las 49 empresas de lista.json (8-K/6-K/10-Q/10-K/20-F desde 2026-12-29). Hallazgos: GOOGL 8-K del 29/12 con Item 1.05 (no es Item 2.02); PBR dos 6-K del 30/12 ya revisados en POST (no son resultados trimestrales). Sin informes nuevos.
