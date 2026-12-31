@@ -1,0 +1,5 @@
+05:42:03 inicio corrida 5:41 (FECHA 2026-12-31, datos cierre mié 30/12)
+05:50:17 2) investigación: Yahoo Finance (cierres Wall St 30/12 y minutas Fed) cruzado con financeintime (AP) y Times Brasil; Infobae (dólar, BCRA, balance anual) cruzado con Canal 26; EFE vía Infobae (Merval ▼0,08% 92.944) vs Infobae (▲0,2% 93.414): discrepan, se usa ▼0,1% sin nivel; riesgo país 810 (Infobae) vs 801 (Canal 26/iProfesional): discrepan, se usa solo +250 pb en el año; InfoMoney (mediodía) + Suno/Times Brasil (Ibovespa 168.104,04 ▼0,07%, dólar R$ 5,73). Fallaron: moneytimes.com.br (client_error), cnbc.com (client_error), infomoney ao-vivo (permiso no respondido). c5n descartado (datos 2025). Sin balances de la lista ni en los próximos 7 días.
+05:52:15 3) noticias.json validado OK (6 noticias, 3 destacados, 8 movimientos, sin balances, sin duplicados, urls permitidas)
+05:52:15 4) hoja renderizada (jueves; Merval ▼0,1% -> 1 unidad; 1080 px x2); revisión: 'Grupo Valores ▲1,3%' cortado y columna derecha desbalanceada, corregidos; re-render OK
+05:52:15 5) copiadas hoja-2026-12-31.png, hoja.png, noticias.json y propuestas/2026-12-31/; borradas: hoja-2026-12-23.png; commit y push
