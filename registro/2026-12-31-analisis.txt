@@ -4,3 +4,6 @@
 [13:31] Turno PRE. Repo actualizado (origin/main 7c4797f).
 [13:31] Punto 0: sin carpetas en analisis/propuestos/ de los últimos 4 días (27-31/12) fuera de indice.json: nada pendiente de publicar.
 [13:32] Punto 2: consultadas en data.sec.gov las 49 empresas de lista.json (8-K/6-K/10-Q/10-K/20-F desde 2026-12-30). Único hallazgo: PBR dos 6-K del 30/12 ya revisados (no son resultados trimestrales). Sin informes nuevos.
+[15:31] Turno CONTROL. Repo actualizado (origin/main ca275ff).
+[15:31] Punto 0: sin carpetas en analisis/propuestos/ de los últimos 4 días (27-31/12) fuera de indice.json: nada pendiente de publicar.
+[15:31] Punto 2: consultadas en data.sec.gov las 49 empresas de lista.json (8-K/6-K/10-Q/10-K/20-F desde 2026-12-30). Único hallazgo: PBR dos 6-K del 30/12 ya revisados (no son resultados trimestrales). Sin informes nuevos.
