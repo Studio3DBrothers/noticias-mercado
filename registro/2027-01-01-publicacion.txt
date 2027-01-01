@@ -4,3 +4,4 @@
 2027-01-01 05:50:47 4) hoja renderizada (viernes feriado; BYMA sin rueda -> ventana Merval única con ADR; 1080 px x2); revisión: texto en negrita por choque de clase CSS y suba del bono en rojo, corregidos; re-render OK
 2027-01-01 05:50:47 5) copiadas hoja-2027-01-01.png, hoja.png, noticias.json y propuestas/2027-01-01/; borradas: hoja-2026-12-24.png; commit y push
 2027-01-01 05:50:52 verificado: hoja-2027-01-01.png y noticias.json en origin/main (75592b6)
+2027-01-01 08:42:16 corrida 8:41 (control): hoja-2027-01-01.png ya está en origin/main — ya publicada, sin cambios.
