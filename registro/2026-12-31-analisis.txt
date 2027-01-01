@@ -10,3 +10,6 @@
 [19:31] Turno POST. Repo actualizado (origin/main 5c158a0).
 [19:31] Punto 0: sin carpetas en analisis/propuestos/ de los últimos 4 días (27-31/12) fuera de indice.json: nada pendiente de publicar.
 [19:33] Punto 2: consultadas en data.sec.gov las 49 empresas de lista.json (8-K/6-K/10-Q/10-K/20-F desde 2026-12-30). Hallazgos: INTC 8-K del 31/12 Item 5.02 (cambio de directivos, no resultados); PBR dos 6-K del 30/12 ya revisados. Sin informes nuevos.
+[21:31] Turno CONTROL. Repo actualizado (origin/main 40a240d).
+[21:31] Punto 0: sin carpetas en analisis/propuestos/ de los últimos 4 días (28-31/12) fuera de indice.json: nada pendiente de publicar.
+[21:33] Punto 2: consultadas en data.sec.gov las 49 empresas de lista.json (8-K/6-K/10-Q/10-K/20-F desde 2026-12-30). Hallazgos: INTC 8-K del 31/12 Item 5.02 (no resultados); PBR dos 6-K del 30/12 ya revisados. Sin informes nuevos.
