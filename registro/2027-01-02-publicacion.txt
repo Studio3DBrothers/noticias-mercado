@@ -4,3 +4,4 @@
 2027-01-02 05:51:16 4) hoja renderizada (sábado: semana y año; Merval: 2 ventanas unidas; 1080 px x2); revisión: barras de ADR colapsadas y % cortados, flechas con color heredado y riesgo país en verde, corregidos; re-render OK
 2027-01-02 05:51:16 5) copiadas hoja-2027-01-02.png, hoja.png, noticias.json y propuestas/2027-01-02/; borradas: hoja-2026-12-25.png; commit y push
 2027-01-02 05:51:23 verificado: hoja-2027-01-02.png y noticias.json en origin/main (338046f)
+08:42 corrida 8:41: hoja-2027-01-02.png ya está en origin/main — ya publicada, sin cambios
