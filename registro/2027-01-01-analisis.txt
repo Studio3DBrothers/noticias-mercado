@@ -10,3 +10,6 @@
 [19:31] Turno POST. Repo actualizado (origin/main 49d523c).
 [19:32] Punto 0: sin carpetas en analisis/propuestos/ de los últimos 4 días fuera de indice.json: nada pendiente de publicar.
 [19:33] Punto 2: consultadas en data.sec.gov las 49 empresas de lista.json (8-K/6-K/10-Q/10-K/20-F desde 2026-12-31). Único hallazgo: INTC 8-K del 31/12 Item 5.02 (no resultados). Feriado de Año Nuevo en EE.UU. Sin informes nuevos.
+[21:31] Turno CONTROL. Repo actualizado (origin/main ffbee27).
+[21:31] Punto 0: sin carpetas en analisis/propuestos/ de los últimos 4 días fuera de indice.json: nada pendiente de publicar.
+[21:33] Punto 2: consultadas en data.sec.gov las 49 empresas de lista.json (8-K/6-K/10-Q/10-K/20-F desde 2026-12-31). Único hallazgo: INTC 8-K del 31/12 Item 5.02 (no resultados). Feriado de Año Nuevo en EE.UU. Sin informes nuevos.
