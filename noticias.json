@@ -1,146 +1,106 @@
 {
  "formato": "noticias-mercado/1",
- "generado": "2027-01-01T06:15:00-03:00",
+ "generado": "2027-01-02T06:20:00-03:00",
  "titular": {
-  "titulo": "Wall Street cierra 2026 con cuatro bajas seguidas por el salto del petróleo y de las tasas; el S&P 500 gana 6,1% en el año",
-  "bajada": "En la última rueda el Dow cayó 0,88% y el Nasdaq 0,96%, con los chips y Anthropic en baja y el bono a 10 años en 5,21%. Con BYMA y B3 cerrados, los ADR argentinos operaron mixtos. Hoy no hay mercados por Año Nuevo."
+  "titulo": "Wall Street cierra 2026 con una semana en baja de hasta 2,8% por el petróleo y las tasas; el Merval perdió 24% en dólares en el año",
+  "bajada": "El S&P 500 cayó 2,2% en la semana pero ganó 6,1% en 2026, con el bono a 10 años en 5,20%. En Buenos Aires el riesgo país terminó en 801 puntos y el Ibovespa cerró en 168.104. Los mercados reabren el lunes 4/1."
  },
  "noticias": [
   {
    "id": "wall-street",
    "seccion": "eeuu",
    "tickers": [
-    "ANT",
-    "NVDA",
-    "AVGO",
-    "AMD",
-    "MSTR",
-    "XOM",
-    "CVX"
+    "NVDA"
    ],
    "balance": false,
-   "titulo": "Wall Street cierra 2026 con cuatro bajas seguidas: pesan el petróleo, las tasas y los chips",
-   "resumen": "Las tres bolsas cayeron casi 1% en la última rueda del año. Anthropic, Broadcom, AMD y Nvidia bajaron; las petroleras y las mineras de cobre subieron. El S&P 500 ganó 6,1% en 2026.",
-   "fuente": "Stock Titan · Motley Fool",
+   "titulo": "Wall Street cierra la última semana de 2026 con bajas de 2% a 2,8%",
+   "resumen": "Cuatro ruedas seguidas en rojo por el salto del petróleo y de las tasas. Aun así el S&P 500 ganó 6,1% en el año; Nvidia cayó más de 27% en 2026 y perdió el primer puesto por valor.",
+   "fuente": "AP (La Nación)",
    "fecha": "2026-12-31",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12312026-nid31122026/",
    "cifras": [
     {
      "nombre": "S&P 500",
      "valor": "7.265,61",
-     "variacion": "▼ 0,90%",
+     "variacion": "▼ 2,2%",
      "dir": "down",
-     "cuando": "cierre 31/12"
+     "cuando": "semana al 31/12"
     },
     {
      "nombre": "Dow Jones",
      "valor": "49.520,78",
-     "variacion": "▼ 0,88%",
+     "variacion": "▼ 2,0%",
      "dir": "down",
-     "cuando": "cierre 31/12"
+     "cuando": "semana al 31/12"
     },
     {
      "nombre": "Nasdaq",
      "valor": "24.493,17",
-     "variacion": "▼ 0,96%",
+     "variacion": "▼ 2,8%",
      "dir": "down",
-     "cuando": "cierre 31/12"
+     "cuando": "semana al 31/12"
+    },
+    {
+     "nombre": "Russell 2000",
+     "valor": "2.621,44",
+     "variacion": "▼ 3,0%",
+     "dir": "down",
+     "cuando": "semana al 31/12"
     },
     {
      "nombre": "S&P 500 en 2026",
      "valor": "",
-     "variacion": "▲ 6,14%",
+     "variacion": "▲ 6,1%",
      "dir": "up",
      "cuando": "año al 31/12"
     },
     {
      "nombre": "Nasdaq en 2026",
      "valor": "",
-     "variacion": "▲ 5,38%",
+     "variacion": "▲ 5,4%",
      "dir": "up",
      "cuando": "año al 31/12"
     },
     {
      "nombre": "Dow Jones en 2026",
      "valor": "",
-     "variacion": "▲ 3,03%",
+     "variacion": "▲ 3,0%",
      "dir": "up",
      "cuando": "año al 31/12"
     }
    ]
   },
   {
-   "id": "fed-tasas",
+   "id": "tasas",
    "seccion": "eeuu",
    "tickers": [],
    "balance": false,
-   "titulo": "El bono a 10 años de EE.UU. sube a 5,21% en el último día del año",
-   "resumen": "El rendimiento saltó unos 15 puntos básicos tras las minutas de la Fed, que anticipan más subas de tasas en 2027 por riesgo inflacionario. A fines de 2025 estaba en 4,18%.",
-   "fuente": "Yahoo Finance · Stock Titan",
+   "titulo": "El bono a 10 años cierra 2026 en 5,20%, el nivel de fin de año más alto desde 1999",
+   "resumen": "La tasa subió 12 puntos básicos en la última rueda, empujada por el petróleo y por más apuestas a subas de la Fed. En el año avanzó cerca de un punto desde 4,16%.",
+   "fuente": "TheStreet · NBC",
    "fecha": "2026-12-31",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+   "url": "https://pro.thestreet.com/stock-market-today/the-10-year-yield-is-headed-for-its-highest-year-end-close-since-1999",
    "cifras": [
     {
      "nombre": "Bono 10 años",
-     "valor": "5,21%",
-     "variacion": "▲ 15 pb",
+     "valor": "5,20%",
+     "variacion": "▲ 12 pb",
      "dir": "up",
      "cuando": "cierre 31/12"
     },
     {
      "nombre": "Bono 10 años fin de 2025",
-     "valor": "4,18%",
+     "valor": "4,16%",
      "variacion": "",
      "dir": "flat",
      "cuando": "cierre 2025"
-    }
-   ]
-  },
-  {
-   "id": "petroleo-cobre",
-   "seccion": "eeuu",
-   "tickers": [],
-   "balance": false,
-   "titulo": "El petróleo salta 7% por temor a ataques a Irán y el cobre se dispara por un arancel de 15%",
-   "resumen": "El crudo subió por versiones de nuevos ataques de EE.UU. a Irán y golpeó a aerolíneas y cruceros. Desde el 1/1 rige un arancel de 15% al cobre refinado importado, que impulsó a las mineras.",
-   "fuente": "Motley Fool · Stock Titan",
-   "fecha": "2026-12-31",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
-   "cifras": [
-    {
-     "nombre": "Brent (marzo)",
-     "valor": "US$ 90,33",
-     "variacion": "▲ 7,13%",
-     "dir": "up",
-     "cuando": "cierre 31/12"
     },
     {
-     "nombre": "WTI (febrero)",
+     "nombre": "WTI",
      "valor": "US$ 80,87",
-     "variacion": "▲ 5,91%",
+     "variacion": "▲ 5,9%",
      "dir": "up",
      "cuando": "cierre 31/12"
-    },
-    {
-     "nombre": "Freeport-McMoRan",
-     "valor": "",
-     "variacion": "▲ 12,53%",
-     "dir": "up",
-     "cuando": "cierre 31/12"
-    },
-    {
-     "nombre": "JetBlue",
-     "valor": "",
-     "variacion": "▼ 13,13%",
-     "dir": "down",
-     "cuando": "cierre 31/12"
-    },
-    {
-     "nombre": "Brent en 2026",
-     "valor": "",
-     "variacion": "▲ 48%",
-     "dir": "up",
-     "cuando": "año al 31/12"
     }
    ]
   },
@@ -149,80 +109,81 @@
    "seccion": "argentina",
    "tickers": [
     "YPFD",
-    "MELI",
-    "TGSU2",
-    "GGAL",
-    "EDN"
+    "TECO2",
+    "TRAN",
+    "SUPV",
+    "EDN",
+    "BBAR"
    ],
    "balance": false,
-   "titulo": "Con BYMA cerrado, los ADR argentinos operan mixtos en Nueva York y cierran un año de bajas",
-   "resumen": "Subieron YPF, Mercado Libre y TGS; cayeron Bioceres, Galicia y Edenor. En 2026 el Merval perdió cerca de 25% en dólares y los bonos soberanos unos 17%. El riesgo país terminó en 801 puntos.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-31",
-   "url": "https://www.ambito.com/finanzas/las-acciones-argentinas-operan-volatilidad-wall-street-y-cierran-un-ano-bajas-n6361575",
+   "titulo": "El Merval cerró 2026 con una caída de 24,1% en dólares pese al rebote de diciembre",
+   "resumen": "En diciembre el índice subió 9,1% en dólares y el riesgo país bajó 184 puntos, pero en el año subió 230 hasta 801. YPF y Telecom lideraron las subas; Supervielle y Edenor, las caídas.",
+   "fuente": "La Nación · Infobae",
+   "fecha": "2026-12-30",
+   "url": "https://lanacion.com.ar/economia/el-riesgo-pais-trepo-un-40-mientras-que-el-dolar-subio-por-debajo-de-la-inflacion-nid30122026",
    "cifras": [
     {
-     "nombre": "YPF (ADR)",
+     "nombre": "Merval en dólares en 2026",
      "valor": "",
-     "variacion": "▲ 1,0%",
-     "dir": "up",
-     "cuando": "cierre 31/12"
-    },
-    {
-     "nombre": "Mercado Libre",
-     "valor": "",
-     "variacion": "▲ 0,9%",
-     "dir": "up",
-     "cuando": "cierre 31/12"
-    },
-    {
-     "nombre": "TGS (ADR)",
-     "valor": "",
-     "variacion": "▲ 0,63%",
-     "dir": "up",
-     "cuando": "cierre 31/12"
-    },
-    {
-     "nombre": "Galicia (ADR)",
-     "valor": "",
-     "variacion": "▼ 1,3%",
+     "variacion": "▼ 24,1%",
      "dir": "down",
-     "cuando": "cierre 31/12"
+     "cuando": "año al 30/12"
     },
     {
-     "nombre": "Edenor (ADR)",
+     "nombre": "Merval en dólares en diciembre",
      "valor": "",
-     "variacion": "▼ 1,1%",
-     "dir": "down",
-     "cuando": "cierre 31/12"
-    },
-    {
-     "nombre": "Bioceres",
-     "valor": "",
-     "variacion": "▼ 10%",
-     "dir": "down",
-     "cuando": "cierre 31/12"
+     "variacion": "▲ 9,1%",
+     "dir": "up",
+     "cuando": "mes al 30/12"
     },
     {
      "nombre": "Riesgo país",
      "valor": "801 pb",
-     "variacion": "",
-     "dir": "flat",
+     "variacion": "▲ 230 en el año",
+     "dir": "up",
      "cuando": "cierre 30/12"
     },
     {
-     "nombre": "Merval en dólares en 2026",
+     "nombre": "YPF (BYMA)",
      "valor": "",
-     "variacion": "▼ 25%",
-     "dir": "down",
-     "cuando": "año, aprox."
+     "variacion": "▲ 22,4%",
+     "dir": "up",
+     "cuando": "año 2026"
     },
     {
-     "nombre": "Bonos soberanos en 2026",
+     "nombre": "Telecom (BYMA)",
      "valor": "",
-     "variacion": "▼ 17%",
+     "variacion": "▲ 19,6%",
+     "dir": "up",
+     "cuando": "año 2026"
+    },
+    {
+     "nombre": "Supervielle (ADR)",
+     "valor": "",
+     "variacion": "▼ 54,1%",
      "dir": "down",
-     "cuando": "promedio del año"
+     "cuando": "año 2026"
+    },
+    {
+     "nombre": "Edenor (ADR)",
+     "valor": "",
+     "variacion": "▼ 52,5%",
+     "dir": "down",
+     "cuando": "año 2026"
+    },
+    {
+     "nombre": "BBVA Argentina (ADR)",
+     "valor": "",
+     "variacion": "▼ 45,3%",
+     "dir": "down",
+     "cuando": "año 2026"
+    },
+    {
+     "nombre": "YPF (ADR)",
+     "valor": "",
+     "variacion": "▲ 5,2%",
+     "dir": "up",
+     "cuando": "año 2026"
     }
    ]
   },
@@ -231,17 +192,17 @@
    "seccion": "argentina",
    "tickers": [],
    "balance": false,
-   "titulo": "Dólar: el mayorista cerró 2026 en $ 1.630, con una suba de 12% en el año",
-   "resumen": "Avanzó menos que la inflación, cercana a 30%. El oficial minorista quedó en $ 1.655 y el blue en $ 1.715; el CCL marca una brecha de 8,1%. El mercado cambiario vuelve a operar el 4/1.",
-   "fuente": "Ámbito · Infobae · El Cronista",
-   "fecha": "2026-12-31",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-31-diciembre-n6361549",
+   "titulo": "Dólar: el mayorista terminó 2026 en $ 1.630, con una suba de 11,9% en el año",
+   "resumen": "Subió menos que la inflación, estimada cerca de 30%. El BCRA no compró divisas en las últimas cuatro ruedas y cerró diciembre con absorción neta de US$ 651 millones. El cambio reabre el 4/1.",
+   "fuente": "Infobae · La Nación",
+   "fecha": "2026-12-30",
+   "url": "https://www.infobae.com/economia/2026/12/30/el-riesgo-pais-subio-250-puntos-en-2026-y-los-activos-argentinos-cerraron-el-ano-con-caidas/",
    "cifras": [
     {
      "nombre": "Mayorista",
      "valor": "$ 1.630",
-     "variacion": "",
-     "dir": "flat",
+     "variacion": "▲ 11,9% en el año",
+     "dir": "up",
      "cuando": "cierre 30/12"
     },
     {
@@ -249,49 +210,83 @@
      "valor": "$ 1.655",
      "variacion": "",
      "dir": "flat",
-     "cuando": "al 31/12"
+     "cuando": "cierre 30/12"
     },
     {
      "nombre": "Blue (venta)",
      "valor": "$ 1.715",
      "variacion": "",
      "dir": "flat",
-     "cuando": "al 31/12"
+     "cuando": "cierre 30/12"
     },
     {
      "nombre": "MEP",
      "valor": "$ 1.662,32",
      "variacion": "",
      "dir": "flat",
-     "cuando": "al 31/12"
+     "cuando": "cierre 30/12"
     },
     {
      "nombre": "CCL",
      "valor": "$ 1.762,29",
      "variacion": "",
      "dir": "flat",
-     "cuando": "al 31/12"
+     "cuando": "cierre 30/12"
     },
     {
      "nombre": "Brecha CCL",
      "valor": "8,1%",
      "variacion": "",
      "dir": "flat",
-     "cuando": "al 31/12"
+     "cuando": "cierre 30/12"
     },
     {
-     "nombre": "Mayorista en 2026",
-     "valor": "",
-     "variacion": "▲ 12%",
-     "dir": "up",
-     "cuando": "año"
-    },
-    {
-     "nombre": "Reservas BCRA",
-     "valor": "US$ 50.359 M",
+     "nombre": "Absorción neta BCRA",
+     "valor": "US$ 651 M",
      "variacion": "",
      "dir": "flat",
-     "cuando": "último dato"
+     "cuando": "diciembre"
+    }
+   ]
+  },
+  {
+   "id": "retenciones",
+   "seccion": "argentina",
+   "tickers": [],
+   "balance": false,
+   "titulo": "Desde el 1/1 rige la baja gradual de retenciones: la soja pasa de 24% a 23,75%",
+   "resumen": "El cronograma del Decreto 423/2026 recorta la soja 0,25 puntos por mes hasta 21% en diciembre; maíz y sorgo bajan a 8,25% y girasol a 4,25%. El costo fiscal estimado para 2027 es US$ 415 millones.",
+   "fuente": "Ámbito · Bloomberg Línea",
+   "fecha": "2026-12-29",
+   "url": "https://www.ambito.com/economia/comienza-enero-la-reduccion-retenciones-al-campo-asi-quedan-las-nuevas-alicuotas-n6360527",
+   "cifras": [
+    {
+     "nombre": "Soja",
+     "valor": "23,75%",
+     "variacion": "▼ 0,25 pp",
+     "dir": "down",
+     "cuando": "desde 1/1"
+    },
+    {
+     "nombre": "Maíz y sorgo",
+     "valor": "8,25%",
+     "variacion": "▼ 0,25 pp",
+     "dir": "down",
+     "cuando": "desde 1/1"
+    },
+    {
+     "nombre": "Girasol",
+     "valor": "4,25%",
+     "variacion": "▼ 0,25 pp",
+     "dir": "down",
+     "cuando": "desde 1/1"
+    },
+    {
+     "nombre": "Costo fiscal 2027",
+     "valor": "US$ 415 M",
+     "variacion": "",
+     "dir": "flat",
+     "cuando": "estimado"
     }
    ]
   },
@@ -300,38 +295,24 @@
    "seccion": "brasil",
    "tickers": [],
    "balance": false,
-   "titulo": "Ibovespa: un 2026 con máximo de 209.605 puntos y un circuit breaker en octubre",
-   "resumen": "El índice superó por primera vez los 200.000 puntos el 5/10 y tres semanas después activó un circuit breaker tras las elecciones. La Selic quedó en 13,75%. La B3 vuelve el 4/1.",
-   "fuente": "InfoMoney · Infobae",
-   "fecha": "2026-12-28",
-   "url": "https://infomoney.com.br/mercados/da-euforia-ao-circuit-breaker-os-momentos-que-marcaram-o-ibovespa-em-2026",
+   "titulo": "El Ibovespa despidió 2026 en 168.104 puntos, casi sin cambios en la última rueda",
+   "resumen": "El índice cedió 0,07% el 30/12 y cerró el año en alza. El dólar subió 0,89% a R$ 5,72. La B3 vuelve a operar el lunes 4/1.",
+   "fuente": "B3 · BB Investalk",
+   "fecha": "2026-12-30",
+   "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-fica-perto-da-estabilidade-no-ultimo-pregao-do-ano-e-fecha-2026-com-valorizacao-de-471-dolar-vai-a-r-572/",
    "cifras": [
     {
-     "nombre": "Máximo intradía",
-     "valor": "209.605",
-     "variacion": "",
-     "dir": "flat",
-     "cuando": "5/10"
-    },
-    {
-     "nombre": "Caída del 26/10",
-     "valor": "",
-     "variacion": "▼ 13,88%",
+     "nombre": "Ibovespa",
+     "valor": "168.104",
+     "variacion": "▼ 0,07%",
      "dir": "down",
-     "cuando": "cierre 26/10"
-    },
-    {
-     "nombre": "Selic",
-     "valor": "13,75%",
-     "variacion": "=",
-     "dir": "flat",
-     "cuando": "diciembre"
+     "cuando": "cierre 30/12"
     },
     {
      "nombre": "Dólar / real",
      "valor": "R$ 5,72",
-     "variacion": "",
-     "dir": "flat",
+     "variacion": "▲ 0,89%",
+     "dir": "up",
      "cuando": "cierre 30/12"
     }
    ]
@@ -341,80 +322,68 @@
  "proximosBalances": [],
  "movimientos": [
   {
-   "ticker": "ANT",
-   "variacion": "▼ 5,65%",
+   "ticker": "COIN",
+   "variacion": "▼ 58,7%",
    "dir": "down",
-   "cuando": "cierre 31/12"
+   "cuando": "año 2026"
   },
   {
-   "ticker": "MSTR",
-   "variacion": "▲ 2,69%",
-   "dir": "up",
-   "cuando": "cierre 31/12"
+   "ticker": "SUPV",
+   "variacion": "▼ 54,1%",
+   "dir": "down",
+   "cuando": "año 2026"
   },
   {
-   "ticker": "AVGO",
-   "variacion": "▼ 1,74%",
+   "ticker": "EDN",
+   "variacion": "▼ 52,5%",
    "dir": "down",
-   "cuando": "cierre 31/12"
+   "cuando": "año 2026"
   },
   {
-   "ticker": "AMD",
-   "variacion": "▼ 1,41%",
+   "ticker": "BBAR",
+   "variacion": "▼ 45,3%",
    "dir": "down",
-   "cuando": "cierre 31/12"
+   "cuando": "año 2026"
   },
   {
    "ticker": "NVDA",
-   "variacion": "▼ 1,33%",
+   "variacion": "▼ 27%",
    "dir": "down",
-   "cuando": "cierre 31/12"
-  },
-  {
-   "ticker": "GGAL",
-   "variacion": "▼ 1,3%",
-   "dir": "down",
-   "cuando": "cierre 31/12"
-  },
-  {
-   "ticker": "CVX",
-   "variacion": "▲ 1,29%",
-   "dir": "up",
-   "cuando": "cierre 31/12"
-  },
-  {
-   "ticker": "XOM",
-   "variacion": "▲ 1,19%",
-   "dir": "up",
-   "cuando": "cierre 31/12"
+   "cuando": "año 2026"
   },
   {
    "ticker": "YPFD",
-   "variacion": "▲ 1,0%",
+   "variacion": "▲ 22,4%",
    "dir": "up",
-   "cuando": "cierre 31/12"
+   "cuando": "año 2026"
   },
   {
-   "ticker": "MELI",
-   "variacion": "▲ 0,9%",
+   "ticker": "TECO2",
+   "variacion": "▲ 19,6%",
    "dir": "up",
-   "cuando": "cierre 31/12"
+   "cuando": "año 2026"
+  },
+  {
+   "ticker": "TRAN",
+   "variacion": "▲ 8,5%",
+   "dir": "up",
+   "cuando": "año 2026"
   }
  ],
  "destacados": [
   {
-   "titulo": "Semana de empleo en EE.UU.",
-   "detalle": "ISM manufacturero y JOLTS el martes 5/1, ADP el miércoles 6/1, ISM de servicios el jueves 7/1 y el informe de empleo el viernes 8/1 (Earnings Whispers)."
+   "titulo": "Vuelven los mercados el lunes 4/1",
+   "detalle": "BYMA, B3, Wall Street y el mercado de cambios retoman la operatoria tras el feriado de Año Nuevo."
   },
   {
-   "titulo": "Sin balances de la lista hasta el 8/1",
+   "titulo": "Informe de empleo de EE.UU. el viernes 8/1",
+   "detalle": "Antes: ISM manufacturero y JOLTS el martes 5/1, ADP el miércoles 6/1 e ISM de servicios el jueves 7/1 (Earnings Whispers)."
+  },
+  {
+   "titulo": "Sin balances de la lista hasta el 9/1",
    "detalle": "La primera semana de enero no trae resultados de empresas seguidas por la app."
-  },
-  {
-   "titulo": "Año Nuevo: mercados cerrados",
-   "detalle": "Wall Street, BYMA y B3 no operan el viernes 1/1 y vuelven el lunes 4/1."
   }
  ],
- "hoja": "hoja-2027-01-01.png",
- "hojaFecha": "2027-01-01"
+ "hoja": "hoja-2027-01-02.png",
+ "hojaFecha": "2027-01-02"
 }
